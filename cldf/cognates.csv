@@ -1,1 +1,691 @@
-ID,Form_ID,Cognateset_ID,Segment_Slice,Alignment,Alignment_Method,Doubt,Comment,Source
+ID,Form_ID,Cognateset_ID,Segment_Slice,Transmission,Alignment,Alignment_Method,Doubt,Comment,Source
+cog-0000001,form-00000019,cogset-000001,,inherited,à è,manual,false,,Schrock2026
+cog-0000002,form-00005444,cogset-000001,,inherited,à -,manual,false,,Schrock2026
+cog-0000003,form-00000030,cogset-000002,,inherited,à k á,manual,false,,Schrock2026
+cog-0000004,form-00005476,cogset-000002,,inherited,á k -,manual,false,,Schrock2026
+cog-0000005,form-00005486,cogset-000002,1:3,inherited,á k ɛ̂,manual,false,Final -k likely fossilized case suffix.,Schrock2026
+cog-0000006,form-00000045,cogset-000003,,inherited,à kʼ ɔ́,manual,false,,Schrock2026
+cog-0000007,form-00005464,cogset-000003,,inherited,à ɠ -,manual,false,,Schrock2026
+cog-0000008,form-00000036,cogset-000004,,inherited,à k ɪ́ n ɔ́,manual,false,,Schrock2026
+cog-0000009,form-00005870,cogset-000004,,inherited,ɛ̀ k ɛ́ n -,manual,false,,Schrock2026
+cog-0000010,form-00000038,cogset-000005,4:6,unknown,k ú r,manual,false,Partial reduplication of root in likely sound-symbolism; identity of initial à- yet unknown.,Schrock2026
+cog-0000011,form-00000046,cogset-000005,4:6,unknown,kʼ ʊ́ r,manual,false,Partial reduplication of root in likely sound-symbolism; identity of initial à- yet unknown.,Schrock2026
+cog-0000012,form-00006331,cogset-000005,,unknown,k ù r,manual,false,,Schrock2026
+cog-0000013,form-00000073,cogset-000006,,inherited,à r ɪ́ ɛ́,manual,false,,Schrock2026
+cog-0000014,form-00005525,cogset-000006,,inherited,à r ɪ̀ -,manual,false,,Schrock2026
+cog-0000015,form-00000080,cogset-000007,,inherited,à s à k à,manual,false,,Schrock2026
+cog-0000016,form-00005900,cogset-000007,1:4,inherited,ɛ́ s - k ɛ̀,manual,false,Syncope of V2. Final -k likely fossilized case suffix.,Schrock2026
+cog-0000017,form-00000083,cogset-000008,,inherited,à s ɪ́,manual,false,,Schrock2026
+cog-0000018,form-00005530,cogset-000008,,inherited,á s -,manual,false,,Schrock2026
+cog-0000019,form-00000090,cogset-000009,,inherited,á tsʼ,manual,false,,Schrock2026
+cog-0000020,form-00005472,cogset-000009,1:2,inherited,à ʄ,manual,false,Likely reduplication of root.,Schrock2026
+cog-0000021,form-00000089,cogset-000010,,inherited,à ts,manual,false,,Schrock2026
+cog-0000022,form-00005454,cogset-000010,,inherited,à c,manual,false,,Schrock2026
+cog-0000023,form-00000099,cogset-000011,,inherited,à w á,manual,false,,Schrock2026
+cog-0000024,form-00005844,cogset-000011,,inherited,é ù -,manual,false,,Schrock2026
+cog-0000025,form-00000302,cogset-000012,,inherited,ɓ à r,manual,false,,Schrock2026
+cog-0000026,form-00005616,cogset-000012,,inherited,ɓ à r,manual,false,,Schrock2026
+cog-0000027,form-00000231,cogset-000013,,inherited,b ɔ̀ n,manual,false,,Schrock2026
+cog-0000028,form-00005600,cogset-000013,,inherited,b ɔ̀ n,manual,false,,Schrock2026
+cog-0000029,form-00000313,cogset-000014,,inherited,ɓ è tsʼ,manual,false,,Schrock2026
+cog-0000030,form-00000330,cogset-000014,1:3,inherited,ɓ ɛ̀ tsʼ,manual,false,"After ɓɛ̀tsʼ-, the morphological composition is unclear.",Schrock2026
+cog-0000031,form-00000798,cogset-000014,1:3,inherited,f è t,manual,false,Noun root-final vowel excluded to align with verbs in set.,Schrock2026
+cog-0000032,form-00005618,cogset-000014,,inherited,ɓ ɛ̀ ʄ,manual,false,,Schrock2026
+cog-0000033,form-00000324,cogset-000015,,inherited,ɓ ɛ̀ kʼ,manual,false,,Schrock2026
+cog-0000034,form-00006669,cogset-000015,,unknown,- ò ɡ,manual,true,,Schrock2026
+cog-0000035,form-00000147,cogset-000016,,inherited,b è ts í n,manual,false,,Schrock2026
+cog-0000036,form-00005563,cogset-000016,,inherited,b è c ì n,manual,false,,Schrock2026
+cog-0000037,form-00000163,cogset-000017,,inherited,b ɛ̀ r,manual,false,,Schrock2026
+cog-0000038,form-00005571,cogset-000017,,inherited,b ɛ̀ r,manual,false,,Schrock2026
+cog-0000039,form-00000166,cogset-000018,,inherited,b ì,manual,false,,Schrock2026
+cog-0000040,form-00005574,cogset-000018,,inherited,b ì,manual,false,,Schrock2026
+cog-0000041,form-00000180,cogset-000019,,unknown,b ɪ̀ ɲ ɪ̀,manual,false,,Schrock2026
+cog-0000042,form-00005579,cogset-000019,1:4,borrowed,b ɪ̀ ɲ ɪ̀,manual,false,Possible partial reduplication of root.,Schrock2026
+cog-0000043,form-00000184,cogset-000020,,inherited,b ɪ̀ r á,manual,false,,Schrock2026
+cog-0000044,form-00005580,cogset-000020,,inherited,b ɪ̀ r -,manual,false,,Schrock2026
+cog-0000045,form-00000170,cogset-000021,,inherited,b ì t ì,manual,false,,Schrock2026
+cog-0000046,form-00005577,cogset-000021,1:4,inherited,b ì t ì,manual,false,Final -à possibly fossilized case suffix.,Schrock2026
+cog-0000047,form-00000350,cogset-000022,1:4,inherited,ɓ ò l ó,manual,false,,Schrock2026
+cog-0000048,form-00005599,cogset-000022,1:4,inherited,b ɔ̀ l ɔ̀,manual,false,Final -k likely fossilized case suffix.,Schrock2026
+cog-0000049,form-00000203,cogset-000023,,unknown,b ó s -,manual,false,,Schrock2026
+cog-0000050,form-00005611,cogset-000023,,unknown,b ù s è,manual,false,,Schrock2026
+cog-0000051,form-00000204,cogset-000024,,inherited,b ò s ì,manual,false,,Schrock2026
+cog-0000052,form-00005565,cogset-000024,,inherited,b è s -,manual,false,,Schrock2026
+cog-0000053,form-00000249,cogset-000025,1:2,unknown,b ú,manual,false,,Schrock2026
+cog-0000054,form-00005608,cogset-000025,1:2,unknown,b ù,manual,false,,Schrock2026
+cog-0000055,form-00000254,cogset-000026,,inherited,b ù d,manual,false,,Schrock2026
+cog-0000056,form-00000255,cogset-000026,,inherited,b ú d,manual,false,,Schrock2026
+cog-0000057,form-00003148,cogset-000026,,inherited,m ù ɗ,manual,false,,Schrock2026
+cog-0000058,form-00005605,cogset-000026,,inherited,b ù d,manual,false,,Schrock2026
+cog-0000059,form-00000282,cogset-000027,,unknown,b ù r ù k ù ts ì,manual,false,,Schrock2026
+cog-0000060,form-00005610,cogset-000027,,unknown,b ú r - k ú c -,manual,false,,Schrock2026
+cog-0000061,form-00000385,cogset-000028,,inherited,tʃ è í m á,manual,false,,Schrock2026
+cog-0000062,form-00005956,cogset-000028,,inherited,ɠ - í m à,manual,false,,Schrock2026
+cog-0000063,form-00000390,cogset-000029,,inherited,tʃ ɛ̀ -,manual,true,,Schrock2026
+cog-0000064,form-00006231,cogset-000029,,inherited,k ɛ̀ n,manual,false,,Schrock2026
+cog-0000065,form-00000397,cogset-000030,,inherited,tʃ ɛ̀ m,manual,false,,Schrock2026
+cog-0000066,form-00006227,cogset-000030,,inherited,k ɛ̀ m,manual,false,,Schrock2026
+cog-0000067,form-00000409,cogset-000031,,unknown,tʃ ò ò k -,manual,false,Likely palatalization with compensatory lengthening: *kɪ̀àk(w) > tʃòòk. The initial /k/ may be a relic of a South Nilotic infinitive prefix.,Schrock2026
+cog-0000068,form-00006074,cogset-000031,,unknown,- ɪ̀ à k w,manual,false,,Schrock2026
+cog-0000069,form-00006093,cogset-000031,,unknown,- ɪ́ - k -,manual,false,,Schrock2026
+cog-0000070,form-00006097,cogset-000031,,unknown,- ɪ́ - k w,manual,false,,Schrock2026
+cog-0000071,form-00000410,cogset-000032,,unknown,tʃ ò - ò r í,manual,true,Possible elision of C2 or different root altogether.,Schrock2026
+cog-0000072,form-00005687,cogset-000032,,unknown,c ó ɡ - r -,manual,true,V2 syncopated in singulative form. Cf. Ikizu ɛ-tɔɡɔrɔ 'ankle bell'.,Schrock2026
+cog-0000073,form-00000414,cogset-000033,,inherited,tʃ ù tʃ ù é,manual,false,,Schrock2026
+cog-0000074,form-00005680,cogset-000033,,inherited,c ì k ó -,manual,false,,Schrock2026
+cog-0000075,form-00000416,cogset-000034,,inherited,tʃ ù é,manual,false,,Schrock2026
+cog-0000076,form-00006359,cogset-000034,,inherited,k w ɛ́,manual,false,,Schrock2026
+cog-0000077,form-00000418,cogset-000035,,unknown,tʃ ú r ú k ù,manual,false,,Schrock2026
+cog-0000078,form-00006241,cogset-000035,,unknown,k í - - k -,manual,false,,Schrock2026
+cog-0000079,form-00000428,cogset-000036,1:3,inherited,d à d,manual,false,Final -(á)ŋɪ̀ is an archaic 1.SG possessive suffix.,Schrock2026
+cog-0000080,form-00000431,cogset-000036,1:3,inherited,d á d,manual,false,Final -(à)tì is an archaic 3.SG possessive suffix.,Schrock2026
+cog-0000081,form-00000432,cogset-000036,1:3,inherited,d á d,manual,false,Final -(ò)ò is an archaic 2.SG possessive suffix.,Schrock2026
+cog-0000082,form-00005719,cogset-000036,1:3,inherited,d à d,manual,false,,Schrock2026
+cog-0000083,form-00005725,cogset-000036,1:3,inherited,d é d,manual,false,,Schrock2026
+cog-0000084,form-00000438,cogset-000037,,inherited,d à k ú,manual,false,(Fire)wood > 'fire' is mirrored by 'fire' > (fire)wood'.,Schrock2026
+cog-0000085,form-00005721,cogset-000037,,inherited,d á k -,manual,false,,Schrock2026
+cog-0000086,form-00000547,cogset-000038,,inherited,ɗ à m ʊ́,manual,false,,Schrock2026
+cog-0000087,form-00005775,cogset-000038,,inherited,ɗ á m -,manual,false,,Schrock2026
+cog-0000088,form-00000625,cogset-000039,,inherited,ɗ ɔ̀ - à n ɪ́,manual,false,,Schrock2026
+cog-0000089,form-00005792,cogset-000039,,inherited,ɗ ɔ́ ɛ̀ à n -,manual,false,,Schrock2026
+cog-0000090,form-00000630,cogset-000040,,inherited,ɗ ɔ̀ kʼ,manual,false,,Schrock2026
+cog-0000091,form-00005794,cogset-000040,,inherited,ɗ ɔ̀ ɠ,manual,false,,Schrock2026
+cog-0000092,form-00000503,cogset-000041,,inherited,d ɔ́ b à,manual,false,,Schrock2026
+cog-0000093,form-00006969,cogset-000041,,inherited,t ó b é,manual,false,,Schrock2026
+cog-0000094,form-00000446,cogset-000042,,inherited,d è kʼ ù,manual,false,,Schrock2026
+cog-0000095,form-00007097,cogset-000042,,inherited,ɗ ɛ̀ ɠ -,manual,true,,Schrock2026
+cog-0000096,form-00000448,cogset-000043,1:1,inherited,d -,manual,false,Historical *dì-et 'bring-VEN' lexicalized as dèt-.,Schrock2026
+cog-0000097,form-00000510,cogset-000043,1:1,inherited,d -,manual,false,Historical *dì-ukʼ 'bring-AND' lexicalized as dùkʼ.,Schrock2026
+cog-0000098,form-00005736,cogset-000043,,inherited,d ì,manual,false,,Schrock2026
+cog-0000099,form-00000450,cogset-000044,,inherited,d ɛ̀ - á,manual,false,,Schrock2026
+cog-0000100,form-00004573,cogset-000044,,inherited,s ɔ̀ k ɔ́,manual,false,,Schrock2026
+cog-0000101,form-00006939,cogset-000044,,inherited,t ɛ́ ɠ -,manual,false,,Schrock2026
+cog-0000102,form-00006981,cogset-000044,,inherited,t ɔ̀ ɡ ɔ̀,manual,false,,Schrock2026
+cog-0000103,form-00000472,cogset-000045,,inherited,d ì k w á,manual,false,,Schrock2026
+cog-0000104,form-00005769,cogset-000045,,inherited,d ú ɡ - -,manual,false,,Schrock2026
+cog-0000105,form-00000477,cogset-000046,,inherited,d ì m,manual,false,,Schrock2026
+cog-0000106,form-00005743,cogset-000046,,inherited,d ì m,manual,false,,Schrock2026
+cog-0000107,form-00000594,cogset-000047,,inherited,ɗ ì w,manual,false,,Schrock2026
+cog-0000108,form-00005767,cogset-000047,,inherited,d ù -,manual,false,,Schrock2026
+cog-0000109,form-00000488,cogset-000048,,inherited,d ó d,manual,false,,Schrock2026
+cog-0000110,form-00005760,cogset-000048,,inherited,d ò d,manual,false,,Schrock2026
+cog-0000111,form-00000607,cogset-000049,,inherited,ɗ ó ɗ,manual,false,,Schrock2026
+cog-0000112,form-00005791,cogset-000049,,inherited,ɗ ɔ̀ ɗ,manual,false,,Schrock2026
+cog-0000113,form-00000500,cogset-000050,,inherited,d ó m á,manual,false,,Schrock2026
+cog-0000114,form-00005762,cogset-000050,,inherited,d ô m -,manual,false,,Schrock2026
+cog-0000115,form-00000618,cogset-000051,,inherited,ɗ ò r ó ɡ è,manual,false,,Schrock2026
+cog-0000116,form-00005172,cogset-000051,,unknown,ts à r ʊ́ k ʊ́,manual,false,,Schrock2026
+cog-0000117,form-00004417,cogset-000051,,unknown,- - r ɔ́ ɡ ɛ̀,manual,true,,Schrock2026
+cog-0000118,form-00006148,cogset-000051,,inherited,ʄ ó r ó ɠ -,manual,false,,Schrock2026
+cog-0000119,form-00000525,cogset-000052,,inherited,d ʊ̀ b,manual,false,,Schrock2026
+cog-0000120,form-00005757,cogset-000052,,inherited,d ò b,manual,false,,Schrock2026
+cog-0000121,form-00000669,cogset-000053,,inherited,dz à kʼ à,manual,false,,Schrock2026
+cog-0000122,form-00005697,cogset-000053,,inherited,c ɔ́ c -,manual,false,,Schrock2026
+cog-0000123,form-00000675,cogset-000054,,inherited,dz ì b é r í,manual,false,,Schrock2026
+cog-0000124,form-00005995,cogset-000054,,inherited,- ì b é r -,manual,false,,Schrock2026
+cog-0000125,form-00005852,cogset-000054,,inherited,- ɛ̀ b ɛ́ r -,manual,false,,Schrock2026
+cog-0000126,form-00000696,cogset-000055,,inherited,é d,manual,false,,Schrock2026
+cog-0000127,form-00005797,cogset-000055,,inherited,è d,manual,false,,Schrock2026
+cog-0000128,form-00000697,cogset-000056,,inherited,- é d ì,manual,false,,Schrock2026
+cog-0000129,form-00006126,cogset-000056,,inherited,j é d -,manual,false,,Schrock2026
+cog-0000130,form-00000698,cogset-000057,,inherited,- è ɗ í,manual,false,,Schrock2026
+cog-0000131,form-00006125,cogset-000057,,inherited,j é d -,manual,false,,Schrock2026
+cog-0000132,form-00000702,cogset-000058,,inherited,è í,manual,false,Meat > 'chyme' via intermediary like 'entrails'?,Schrock2026
+cog-0000133,form-00005804,cogset-000058,,inherited,è j,manual,false,,Schrock2026
+cog-0000134,form-00000706,cogset-000059,,inherited,è k ú,manual,false,,Schrock2026
+cog-0000135,form-00005868,cogset-000059,,inherited,ɛ́ k -,manual,false,,Schrock2026
+cog-0000136,form-00000711,cogset-000060,,inherited,è m,manual,false,,Schrock2026
+cog-0000137,form-00005882,cogset-000060,,inherited,ɛ̀ m,manual,false,,Schrock2026
+cog-0000138,form-00000716,cogset-000061,,inherited,è m ì n,manual,false,,Schrock2026
+cog-0000139,form-00006040,cogset-000061,,inherited,ì m ì n,manual,false,,Schrock2026
+cog-0000140,form-00000718,cogset-000062,,unknown,è m ù s ì à,manual,false,,Schrock2026
+cog-0000141,form-00007035,cogset-000062,,unknown,ù m ú s - -,manual,false,,Schrock2026
+cog-0000142,form-00000721,cogset-000063,,unknown,- è n,manual,false,,Schrock2026
+cog-0000143,form-00006647,cogset-000063,,unknown,ŋ ɛ̀ n,manual,false,,Schrock2026
+cog-0000144,form-00000745,cogset-000064,,inherited,è s è t,manual,false,,Schrock2026
+cog-0000145,form-00005834,cogset-000064,,inherited,é s è t,manual,false,,Schrock2026
+cog-0000146,form-00000746,cogset-000065,,inherited,è tsʼ í,manual,false,,Schrock2026
+cog-0000147,form-00006085,cogset-000065,,inherited,ɪ́ ʄ -,manual,false,,Schrock2026
+cog-0000148,form-00000754,cogset-000066,,inherited,ɛ́ b à,manual,false,,Schrock2026
+cog-0000149,form-00005849,cogset-000066,,inherited,ɛ̀ b -,manual,false,,Schrock2026
+cog-0000150,form-00000758,cogset-000067,,inherited,ɛ̀ b,manual,false,,Schrock2026
+cog-0000151,form-00005848,cogset-000067,,inherited,ɛ́ b,manual,false,,Schrock2026
+cog-0000152,form-00000761,cogset-000068,,inherited,ɛ̀ ɗ á,manual,false,,Schrock2026
+cog-0000153,form-00005856,cogset-000068,,inherited,ɛ̀ ɗ -,manual,false,,Schrock2026
+cog-0000154,form-00000768,cogset-000069,,inherited,ɛ̀ k w,manual,false,,Schrock2026
+cog-0000155,form-00005877,cogset-000069,,inherited,ɛ̀ k w,manual,false,,Schrock2026
+cog-0000156,form-00000776,cogset-000070,,inherited,ɛ́ s á,manual,true,,Schrock2026
+cog-0000157,form-00005879,cogset-000070,,inherited,ɛ̂ l -,manual,false,,Schrock2026
+cog-0000158,form-00000781,cogset-000071,,inherited,f à ɗ,manual,false,,Schrock2026
+cog-0000159,form-00006720,cogset-000071,,inherited,p à d,manual,false,,Schrock2026
+cog-0000160,form-00000790,cogset-000072,,inherited,f é,manual,false,,Schrock2026
+cog-0000161,form-00006814,cogset-000072,,inherited,s è,manual,false,,Schrock2026
+cog-0000162,form-00000794,cogset-000073,,inherited,f è n í,manual,false,,Schrock2026
+cog-0000163,form-00006841,cogset-000073,,inherited,s ɛ́ n -,manual,false,,Schrock2026
+cog-0000164,form-00000793,cogset-000074,,inherited,f è n,manual,false,,Schrock2026
+cog-0000165,form-00000800,cogset-000074,1:3,inherited,f ɛ̀ n,manual,false,,Schrock2026
+cog-0000166,form-00006742,cogset-000074,,inherited,p ɪ̀ n,manual,false,,Schrock2026
+cog-0000167,form-00000808,cogset-000075,,inherited,f í t,manual,false,,Schrock2026
+cog-0000168,form-00006829,cogset-000075,,inherited,s è t,manual,false,,Schrock2026
+cog-0000169,form-00000810,cogset-000076,,inherited,f ó ʄ,manual,false,,Schrock2026
+cog-0000170,form-00006745,cogset-000076,,inherited,p ò ʄ,manual,false,,Schrock2026
+cog-0000171,form-00000860,cogset-000077,1:4,inherited,ɡ à s ò,manual,false,,Schrock2026
+cog-0000172,form-00006588,cogset-000077,3:5,inherited,w ɛ́ s -,manual,false,Initial nà- possibly a Teso-Turkana gender prefix.,Schrock2026
+cog-0000173,form-00007080,cogset-000077,,inherited,w è s -,manual,false,,Schrock2026
+cog-0000174,form-00000863,cogset-000078,,inherited,ɡ á ʒ à d ɪ̀,manual,false,,Schrock2026
+cog-0000175,form-00000854,cogset-000078,,inherited,ɡ á ɬ à ɗ ɪ̀,manual,false,,Schrock2026
+cog-0000176,form-00005909,cogset-000078,,inherited,ɡ ɛ́ l ɛ̀ d -,manual,false,,Schrock2026
+cog-0000177,form-00000876,cogset-000079,,inherited,ɡ - ɪ́ ʄ,manual,false,,Schrock2026
+cog-0000178,form-00005973,cogset-000079,,inherited,ɠ - ʊ̀ ʄ,manual,false,,Schrock2026
+cog-0000179,form-00005989,cogset-000079,,inherited,ɠ w ɪ̀ ʄ,manual,false,,Schrock2026
+cog-0000180,form-00000891,cogset-000080,1:5,inherited,ɡ ò m ò ʄ,manual,false,Likely partial reduplication of root.,Schrock2026
+cog-0000181,form-00005915,cogset-000080,,inherited,ɡ ò m ó ʄ,manual,false,,Schrock2026
+cog-0000182,form-00000894,cogset-000081,,inherited,ɡ ò n è,manual,false,,Schrock2026
+cog-0000183,form-00005926,cogset-000081,,inherited,ɡ ú n -,manual,false,,Schrock2026
+cog-0000184,form-00000895,cogset-000082,,unknown,ɡ ó ó z,manual,false,,Schrock2026
+cog-0000185,form-00006122,cogset-000082,,unknown,j à - s,manual,false,,Schrock2026
+cog-0000186,form-00006128,cogset-000082,,unknown,j ɛ̀ - s,manual,false,,Schrock2026
+cog-0000187,form-00000919,cogset-000083,,inherited,ɡ ù f á,manual,false,,Schrock2026
+cog-0000188,form-00005917,cogset-000083,,inherited,ɡ ù b -,manual,false,,Schrock2026
+cog-0000189,form-00006342,cogset-000083,,inherited,k ʊ́ b -,manual,false,,Schrock2026
+cog-0000190,form-00000928,cogset-000084,,inherited,ɡ ʊ̀ r à,manual,false,,Schrock2026
+cog-0000191,form-00005916,cogset-000084,,inherited,ɡ ó r -,manual,false,,Schrock2026
+cog-0000192,form-00000924,cogset-000085,,inherited,ɡ ú r ó,manual,false,,Schrock2026
+cog-0000193,form-00005607,cogset-000085,3:5,inherited,ɡ ù r -,manual,true,,Schrock2026
+cog-0000194,form-00000931,cogset-000086,,inherited,ɡ w à á,manual,false,,Schrock2026
+cog-0000195,form-00005929,cogset-000086,1:3,inherited,ɡ w é -,manual,false,Final -k likely fossilized case suffix.,Schrock2026
+cog-0000196,form-00000935,cogset-000087,,inherited,ɡ w à ɪ́ tsʼ ɪ́,manual,false,,Schrock2026
+cog-0000197,form-00005986,cogset-000087,,inherited,ɠ w ɛ́ - ʄ -,manual,false,,Schrock2026
+cog-0000198,form-00000948,cogset-000088,,inherited,ɡ w à s á,manual,false,Metathesis (direction unknown): *sáɡwà <> ɡwàsá.,Schrock2026
+cog-0000199,form-00002631,cogset-000088,,inherited,k w à r á,manual,false,,Schrock2026
+cog-0000200,form-00006875,cogset-000088,,inherited,s ó ɡ - -,manual,false,Metathesis (direction unknown): *ɡòsá <> sóɡ(à).,Schrock2026
+cog-0000201,form-00000960,cogset-000089,,inherited,h á b,manual,false,,Schrock2026
+cog-0000202,form-00005446,cogset-000089,,inherited,- à b,manual,false,,Schrock2026
+cog-0000203,form-00000977,cogset-000090,,inherited,h à r ɪ́ t -,manual,false,,Schrock2026
+cog-0000204,form-00005526,cogset-000090,,inherited,- à r ɪ̀ t -,manual,false,,Schrock2026
+cog-0000205,form-00005832,cogset-000090,,inherited,- è r ì t ì,manual,false,,Schrock2026
+cog-0000206,form-00000997,cogset-000091,,inherited,h ò ɗ,manual,false,,Schrock2026
+cog-0000207,form-00006749,cogset-000091,,inherited,p ɔ̀ ɗ,manual,false,,Schrock2026
+cog-0000208,form-00001012,cogset-000092,,inherited,ɦʲ - ɔ̀ ɔ̀,manual,false,,Schrock2026
+cog-0000209,form-00003029,cogset-000092,,inherited,ɬ j ɔ̀ ɔ̀,manual,false,,Schrock2026
+cog-0000210,form-00006424,cogset-000092,,inherited,l - ɔ̀ -,manual,false,,Schrock2026
+cog-0000211,form-00001014,cogset-000093,3:5,inherited,t ɔ́ ɡ,manual,false,,Schrock2026
+cog-0000212,form-00005782,cogset-000093,,inherited,ɗ ì ɠ,manual,false,,Schrock2026
+cog-0000213,form-00001010,cogset-000094,,inherited,ɦʲ ɛ̀ n,manual,false,,Schrock2026
+cog-0000214,form-00005889,cogset-000094,,inherited,- ɛ̀ n,manual,false,,Schrock2026
+cog-0000215,form-00001600,cogset-000095,,unknown,ɪ̀ á t,manual,false,,Schrock2026
+cog-0000216,form-00006076,cogset-000095,,unknown,ɪ́ à t,manual,false,,Schrock2026
+cog-0000217,form-00001616,cogset-000096,2:5,unknown,ɓ á á ŋ,manual,false,Initial ɪ̀- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000218,form-00005614,cogset-000096,,unknown,ɓ á à ŋ,manual,false,,Schrock2026
+cog-0000219,form-00001036,cogset-000097,2:5,unknown,ɓ é l é,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000220,form-00005623,cogset-000097,1:4,unknown,ɓ ì l ì,manual,false,Final -ɠ likely a fossilized verbal suffix.,Schrock2026
+cog-0000221,form-00001607,cogset-000098,2:4,unknown,b ɪ̀ t,manual,false,Initial ɪ́- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000222,form-00005583,cogset-000098,,unknown,b ɪ̀ t,manual,false,,Schrock2026
+cog-0000223,form-00002022,cogset-000099,,inherited,ɪ̀ ɔ̀ k ɔ́,manual,false,,Schrock2026
+cog-0000224,form-00006111,cogset-000099,,inherited,ɪ́ ɔ̀ k -,manual,false,,Schrock2026
+cog-0000225,form-00005902,cogset-000099,,inherited,ɛ́ ʊ̀ k -,manual,false,,Schrock2026
+cog-0000226,form-00001062,cogset-000100,,inherited,í d è m è,manual,false,,Schrock2026
+cog-0000227,form-00005731,cogset-000100,,inherited,- d ɛ́ ʊ̀ -,manual,false,,Schrock2026
+cog-0000228,form-00001067,cogset-000101,,inherited,í d ò,manual,false,,Schrock2026
+cog-0000229,form-00006004,cogset-000101,,inherited,í d -,manual,false,,Schrock2026
+cog-0000230,form-00001092,cogset-000102,2:4,unknown,ɗ ú p,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000231,form-00004986,cogset-000102,3:5,unknown,ɗ ʊ́ p,manual,false,Initial tɔ̀- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000232,form-00004939,cogset-000102,3:5,unknown,r ó p,manual,false,Initial tò- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000233,form-00005057,cogset-000102,3:5,unknown,t ʊ́ p,manual,false,Initial tɔ̀- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000234,form-00005068,cogset-000102,,inherited,t ú b,manual,false,,Schrock2026
+cog-0000235,form-00006891,cogset-000102,,unknown,s ʊ̀ ɓ,manual,false,,Schrock2026
+cog-0000236,form-00001708,cogset-000103,,unknown,ɪ̀ ɛ̀ kʼ,manual,false,,Schrock2026
+cog-0000237,form-00006120,cogset-000103,,unknown,j à ɠ,manual,false,,Schrock2026
+cog-0000238,form-00001713,cogset-000104,,unknown,ɪ̀ - ɛ́ ŋ,manual,false,,Schrock2026
+cog-0000239,form-00006117,cogset-000104,,unknown,ɪ̀ s ɛ̀ ŋ,manual,true,,Schrock2026
+cog-0000240,form-00006254,cogset-000104,2:4,unknown,ɪ̀ - ɛ̀ ŋ,manual,false,Initial k(ɪ̀)- likely a fossilized Nilotic prefix.,Schrock2026
+cog-0000241,form-00001120,cogset-000105,,inherited,ì k á,manual,false,,Schrock2026
+cog-0000242,form-00006028,cogset-000105,,inherited,í k -,manual,false,,Schrock2026
+cog-0000243,form-00001007,cogset-000106,,unknown,ɦʲ è -,manual,false,,Schrock2026
+cog-0000244,form-00006013,cogset-000106,2:4,unknown,j é c,manual,false,Initial ì- likely a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000245,form-00001781,cogset-000107,2:5,unknown,k ɔ̀ ŋ à,manual,false,Initial ɪ̀- likely a fossilized Teso-Turkana prefix.,Schrock2026
+cog-0000246,form-00006559,cogset-000107,3:6,unknown,k ɔ̀ ŋ á,manual,false,Initial nà- likely a fossilized Teso-Turkana prefix.,Schrock2026
+cog-0000247,form-00001786,cogset-000108,,unknown,ɪ́ k w à,manual,false,,Schrock2026
+cog-0000248,form-00006095,cogset-000108,,unknown,ɪ̀ k w à,manual,false,,Schrock2026
+cog-0000249,form-00001769,cogset-000109,2:4,unknown,k ɛ́ t,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000250,form-00006091,cogset-000109,2:4,unknown,k ɛ̀ t,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000251,form-00001812,cogset-000110,2:4,unknown,kʼ ɪ́ r,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000252,form-00006255,cogset-000110,3:5,unknown,ɠ ɪ̀ r,manual,false,Initial k(ɪ̀)- likely a fossilized Nilotic prefix.,Schrock2026
+cog-0000253,form-00001169,cogset-000111,2:4,unknown,kʼ ú r,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000254,form-00007027,cogset-000111,2:4,unknown,ɡ ú r,manual,false,"Initial ù- likely a fossilized, rounded Teso-Turkana verbal prefix.",Schrock2026
+cog-0000255,form-00007030,cogset-000111,2:4,unknown,k ù r,manual,false,"Initial ù- likely a fossilized, rounded Teso-Turkana verbal prefix.",Schrock2026
+cog-0000256,form-00001831,cogset-000112,2:4,unknown,l á k,manual,false,Initial ɪ- is a fossilized Teso-Turkana prefix; unclear whether -ás is synchronic or fossilized.,Schrock2026
+cog-0000257,form-00006986,cogset-000112,3:5,unknown,l à k,manual,false,Initial tɔ̀- and final -àr are frozen Teso-Turkana affixes.,Schrock2026
+cog-0000258,form-00001835,cogset-000113,2:4,unknown,l á m,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000259,form-00006256,cogset-000113,3:5,unknown,l à m,manual,false,Initial k(ɪ̀)- likely a fossilized Nilotic prefix.,Schrock2026
+cog-0000260,form-00004453,cogset-000114,,unknown,r ʊ́ b,manual,false,,Schrock2026
+cog-0000261,form-00001856,cogset-000114,2:4,unknown,l ɪ́ ɓ,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000262,form-00006408,cogset-000114,,unknown,l ɪ́ b,manual,false,,Schrock2026
+cog-0000263,form-00001221,cogset-000115,,inherited,ì m á,manual,false,,Schrock2026
+cog-0000264,form-00006101,cogset-000115,,inherited,ɪ́ m -,manual,false,,Schrock2026
+cog-0000265,form-00001906,cogset-000116,2:5,unknown,m à à r,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000266,form-00006258,cogset-000116,3:5,unknown,m à - r,manual,false,Initial k(ɪ̀)- likely a fossilized Nilotic prefix.,Schrock2026
+cog-0000267,form-00001918,cogset-000117,2:4,unknown,m á ʃ,manual,false,Initial ɪ- is a fossilized Teso-Turkana prefix; the role of -án is unclear.,Schrock2026
+cog-0000268,form-00007099,cogset-000117,2:4,unknown,m á ɬ,manual,false,Initial ɪ- is a fossilized Teso-Turkana prefix; the role of -án is unclear.,Schrock2026
+cog-0000269,form-00006257,cogset-000117,3:5,unknown,m à l,manual,false,Initial k(ɪ̀)- likely a fossilized Nilotic verbal prefix.,Schrock2026
+cog-0000270,form-00001979,cogset-000118,,inherited,ɪ́ ɲ,manual,false,,Schrock2026
+cog-0000271,form-00006109,cogset-000118,,inherited,ɪ́ ɲ,manual,false,,Schrock2026
+cog-0000272,form-00001287,cogset-000119,2:3,unknown,ŋ ó,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix; the role of -já is unknown.,Schrock2026
+cog-0000273,form-00006995,cogset-000119,3:4,unknown,ŋ ɔ̀,manual,false,Initial tɔ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000274,form-00001325,cogset-000120,,inherited,í r,manual,false,,Schrock2026
+cog-0000275,form-00006115,cogset-000120,1:2,inherited,ɪ̀ r,manual,true,Reduplication of root or different root altogether (*ɪ̀-rɪ̂r).,Schrock2026
+cog-0000276,form-00001335,cogset-000121,2:5,unknown,r - í á n,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000277,form-00006802,cogset-000121,,unknown,r ù ì à n,manual,false,,Schrock2026
+cog-0000278,form-00002088,cogset-000122,2:4,unknown,r ɪ́ k,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000279,form-00006996,cogset-000122,3:5,unknown,r ɪ̀ k,manual,false,Initial tɔ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000280,form-00002104,cogset-000123,2:3,unknown,s á,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000281,form-00006805,cogset-000123,,unknown,s à,manual,false,,Schrock2026
+cog-0000282,form-00001398,cogset-000124,2:4,unknown,s í r,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000283,form-00004081,cogset-000124,3:5,unknown,s í r,manual,false,Initial ŋá- is a Teso-Turkana feminine plural prefix.,Schrock2026
+cog-0000284,form-00006844,cogset-000124,,unknown,s ɛ̀ r,manual,true,,Schrock2026
+cog-0000285,form-00002144,cogset-000125,2:4,unknown,s ʊ́ t,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000286,form-00006890,cogset-000125,,unknown,s ù t,manual,false,,Schrock2026
+cog-0000287,form-00002150,cogset-000126,,unknown,ɪ̀ t á,manual,true,,Schrock2026
+cog-0000288,form-00001423,cogset-000126,,unknown,ì t é,manual,false,,Schrock2026
+cog-0000289,form-00006070,cogset-000126,,unknown,ì t -,manual,false,,Schrock2026
+cog-0000290,form-00002205,cogset-000127,2:4,unknown,ts á n,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000291,form-00006238,cogset-000127,3:5,unknown,c à n,manual,false,Initial k(ì)- likely a fossilized Nilotic verbal prefix.,Schrock2026
+cog-0000292,form-00001479,cogset-000128,4:6,unknown,k ú ɗ,manual,false,Initial -ì and -tú- are fossilized Teso-Turkana verbal affixes.,Schrock2026
+cog-0000293,form-00006973,cogset-000128,3:5,unknown,k ù d,manual,false,Initial to- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000294,form-00001291,cogset-000129,,inherited,ì p,manual,false,,Schrock2026
+cog-0000295,form-00005992,cogset-000129,,inherited,ì b,manual,false,,Schrock2026
+cog-0000296,form-00001499,cogset-000130,2:5,borrowed,t j á k,manual,false,Initial ì- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000297,form-00006982,cogset-000130,,unknown,t ɔ̀ ɠ,manual,false,,Schrock2026
+cog-0000298,form-00002298,cogset-000131,,unknown,ʄ ɪ́ k ɪ̀,manual,false,,Schrock2026
+cog-0000299,form-00006145,cogset-000131,,unknown,ʄ ɪ́ k -,manual,false,,Schrock2026
+cog-0000300,form-00002314,cogset-000132,1:4,inherited,ʄ ɔ̀ r ɔ̀,manual,false,Possible reduplication of root.,Schrock2026
+cog-0000301,form-00006139,cogset-000132,,inherited,ʄ á r -,manual,false,,Schrock2026
+cog-0000302,form-00002289,cogset-000133,,inherited,ʄ ɛ̀ ʄ,manual,false,,Schrock2026
+cog-0000303,form-00006144,cogset-000133,,inherited,ʄ ì ʄ,manual,false,,Schrock2026
+cog-0000304,form-00002323,cogset-000134,,inherited,ʄ ʊ̀ m ʊ́,manual,false,,Schrock2026
+cog-0000305,form-00005951,cogset-000134,,inherited,ɠ í m -,manual,false,,Schrock2026
+cog-0000306,form-00002331,cogset-000135,,inherited,ʄ ʊ́ t,manual,false,,Schrock2026
+cog-0000307,form-00006163,cogset-000135,,inherited,ʄ ʊ́ t,manual,false,,Schrock2026
+cog-0000308,form-00002667,cogset-000136,,inherited,kʼ à,manual,false,,Schrock2026
+cog-0000309,form-00005930,cogset-000136,,inherited,ɠ à,manual,false,,Schrock2026
+cog-0000310,form-00002352,cogset-000137,,inherited,k à f ʊ̀,manual,false,,Schrock2026
+cog-0000311,form-00005531,cogset-000137,,inherited,- à s -,manual,false,,Schrock2026
+cog-0000312,form-00002357,cogset-000138,,inherited,k à ɪ̀ n ɪ́,manual,false,,Schrock2026
+cog-0000313,form-00006210,cogset-000138,,inherited,k é - ɲ -,manual,false,,Schrock2026
+cog-0000314,form-00002370,cogset-000139,,inherited,k á n,manual,false,,Schrock2026
+cog-0000315,form-00006181,cogset-000139,,inherited,k à n,manual,false,,Schrock2026
+cog-0000316,form-00002711,cogset-000140,,inherited,kʼ ɔ̀ ɗ,manual,false,,Schrock2026
+cog-0000317,form-00005969,cogset-000140,,inherited,ɠ ɔ̀ ɗ,manual,false,,Schrock2026
+cog-0000318,form-00002535,cogset-000141,,inherited,k ɔ̀ k,manual,false,,Schrock2026
+cog-0000319,form-00006294,cogset-000141,,inherited,k ɔ̀ k,manual,false,,Schrock2026
+cog-0000320,form-00000222,cogset-000142,5:8,unknown,kʼ ɔ́ r ɛ́,manual,false,"Initial bɔ̀fɔ̀- has nuances of 'bigness', with Cushitic parallels.",Schrock2026
+cog-0000321,form-00002541,cogset-000142,,inherited,k ɔ̀ l á,manual,false,A variant is kɔ̀lɛ́.,Schrock2026
+cog-0000322,form-00006276,cogset-000142,,inherited,k ó l -,manual,false,,Schrock2026
+cog-0000323,form-00006283,cogset-000142,,inherited,k ò r á,manual,false,,Schrock2026
+cog-0000324,form-00005942,cogset-000142,,inherited,ɠ ɛ̀ l -,manual,true,,Schrock2026
+cog-0000325,form-00002543,cogset-000143,,inherited,k ɔ̀ l ɪ̀ l ɪ́,manual,false,,Schrock2026
+cog-0000326,form-00006301,cogset-000143,,inherited,k ɔ̀ l ɪ̀ l -,manual,false,,Schrock2026
+cog-0000327,form-00002556,cogset-000144,,inherited,k ɔ̀ ŋ,manual,false,,Schrock2026
+cog-0000328,form-00006298,cogset-000144,1:3,inherited,k ɔ̀ k,manual,false,Role of final -ɔ̀t is unclear.,Schrock2026
+cog-0000329,form-00002566,cogset-000145,1:3,unknown,k ɔ́ r,manual,false,"After kɔ́r-, the morphological composition is unclear.",Schrock2026
+cog-0000330,form-00006213,cogset-000145,,unknown,k è r,manual,false,,Schrock2026
+cog-0000331,form-00002516,cogset-000146,,unknown,k ò r í,manual,false,,Schrock2026
+cog-0000332,form-00006270,cogset-000146,,unknown,k ò - ì,manual,false,,Schrock2026
+cog-0000333,form-00002565,cogset-000147,,unknown,k ɔ̀ r ɔ́ b ɛ̀,manual,false,,Schrock2026
+cog-0000334,form-00002525,cogset-000147,,unknown,k ò t ò b à,manual,false,,Schrock2026
+cog-0000335,form-00006289,cogset-000147,,unknown,k ɔ̀ - - b -,manual,true,,Schrock2026
+cog-0000336,form-00002568,cogset-000148,,unknown,k ɔ̀ r ɔ́ k ʊ́,manual,false,,Schrock2026
+cog-0000337,form-00006809,cogset-000148,,unknown,- - s à k -,manual,false,,Schrock2026
+cog-0000338,form-00006819,cogset-000148,,unknown,- - s è k c,manual,false,,Schrock2026
+cog-0000339,form-00002574,cogset-000149,,inherited,k ɔ́ ts á,manual,false,,Schrock2026
+cog-0000340,form-00006290,cogset-000149,,inherited,k ɔ́ c -,manual,false,,Schrock2026
+cog-0000341,form-00002431,cogset-000150,,inherited,k è s è n í,manual,false,,Schrock2026
+cog-0000342,form-00006236,cogset-000150,,inherited,k ɛ́ s ɛ̀ n -,manual,false,,Schrock2026
+cog-0000343,form-00002438,cogset-000151,,unknown,k ɛ́ ʃ,manual,false,,Schrock2026
+cog-0000344,form-00002435,cogset-000151,,unknown,k ɛ́ ɬ,manual,false,,Schrock2026
+cog-0000345,form-00006226,cogset-000151,,unknown,k ɛ̀ l,manual,false,,Schrock2026
+cog-0000346,form-00002691,cogset-000152,,unknown,kʼ ɪ́ dz,manual,false,,Schrock2026
+cog-0000347,form-00005935,cogset-000152,,unknown,ɠ à s,manual,false,Cf. Sheko ɡaaʒ 'bite' (Hellenthal 2020).,Schrock2026
+cog-0000348,form-00002448,cogset-000153,,inherited,k í ʄ á,manual,false,,Schrock2026
+cog-0000349,form-00006023,cogset-000153,,inherited,- ì ʄ á,manual,false,,Schrock2026
+cog-0000350,form-00005806,cogset-000153,,inherited,- è ʄ -,manual,false,,Schrock2026
+cog-0000351,form-00002458,cogset-000154,,unknown,k ì ɲ ò m ú,manual,false,,Schrock2026
+cog-0000352,form-00006260,cogset-000154,,unknown,k ɪ̀ ɲ ɔ̀ m -,manual,false,,Schrock2026
+cog-0000353,form-00002462,cogset-000155,,unknown,k í s - -,manual,false,,Schrock2026
+cog-0000354,form-00006248,cogset-000155,,unknown,k ì s à n,manual,false,,Schrock2026
+cog-0000355,form-00002455,cogset-000156,,inherited,k í ɬ ó,manual,false,,Schrock2026
+cog-0000356,form-00002464,cogset-000156,,inherited,k í ʃ ó,manual,false,,Schrock2026
+cog-0000357,form-00006242,cogset-000156,,inherited,k ì l -,manual,false,,Schrock2026
+cog-0000358,form-00002513,cogset-000157,,inherited,k ò n í,manual,false,,Schrock2026
+cog-0000359,form-00006303,cogset-000157,,inherited,k ɔ̀ n -,manual,false,,Schrock2026
+cog-0000360,form-00002702,cogset-000158,,unknown,kʼ ó r é -,manual,false,,Schrock2026
+cog-0000361,form-00002740,cogset-000158,,unknown,kʼ ʊ̀ l ɛ́ ɛ̀,manual,false,,Schrock2026
+cog-0000362,form-00006275,cogset-000158,3:5,unknown,k ó l - -,manual,true,Possible partial reduplication of root.,Schrock2026
+cog-0000363,form-00005764,cogset-000158,3:4,unknown,ɡ ɔ̀ - - -,manual,true,Only if dɔ̀- is historically analyzable or via metathesis: *ɡɔdɔ > dɔɡɔ.,Schrock2026
+cog-0000364,form-00006600,cogset-000158,3:5,unknown,ɡ ɔ̀ r - -,manual,true,Only if nɔ̀- is historically analyzable.,Schrock2026
+cog-0000365,form-00006601,cogset-000158,3:5,unknown,ɡ ɔ̀ l - -,manual,true,Only if nɔ̀- is historically analyzable.,Schrock2026
+cog-0000366,form-00002526,cogset-000159,,inherited,k ò ts,manual,false,,Schrock2026
+cog-0000367,form-00006689,cogset-000159,,inherited,- ɔ̀ c,manual,false,,Schrock2026
+cog-0000368,form-00002578,cogset-000160,,inherited,k ù à,manual,false,,Schrock2026
+cog-0000369,form-00007046,cogset-000160,,inherited,- ʊ́ -,manual,false,,Schrock2026
+cog-0000370,form-00002611,cogset-000161,,inherited,k ʊ́ b ɛ̀ l à,manual,false,,Schrock2026
+cog-0000371,form-00006312,cogset-000161,,inherited,k ú ɓ à l -,manual,false,,Schrock2026
+cog-0000372,form-00006343,cogset-000161,,inherited,k ʊ́ b à l -,manual,false,,Schrock2026
+cog-0000373,form-00002584,cogset-000162,,inherited,k ú ɗ,manual,false,,Schrock2026
+cog-0000374,form-00007024,cogset-000162,,inherited,- ù ɗ,manual,false,,Schrock2026
+cog-0000375,form-00002618,cogset-000163,,unknown,k ʊ́ r à ɪ̀,manual,false,,Schrock2026
+cog-0000376,form-00006348,cogset-000163,,unknown,k ʊ̀ r á -,manual,false,,Schrock2026
+cog-0000377,form-00005875,cogset-000163,2:6,borrowed,k ʊ́ r á w,manual,false,Initial ɛ́- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000378,form-00002619,cogset-000164,,unknown,k ʊ́ r à k ɪ̀,manual,false,Also sound-symbolic.,Schrock2026
+cog-0000379,form-00006350,cogset-000164,,unknown,k ʊ́ r ʊ́ k -,manual,false,Also sound-symbolic.,Schrock2026
+cog-0000380,form-00007041,cogset-000164,,unknown,- ú s à k -,manual,false,,Schrock2026
+cog-0000381,form-00002621,cogset-000165,,unknown,k ʊ̀ t,manual,false,,Schrock2026
+cog-0000382,form-00005540,cogset-000165,,unknown,- à t,manual,true,,Schrock2026
+cog-0000383,form-00002742,cogset-000166,,unknown,kʼ ʊ̀ tsʼ á,manual,false,,Schrock2026
+cog-0000384,form-00006252,cogset-000166,,unknown,k ɪ́ ɗ -,manual,false,,Schrock2026
+cog-0000385,form-00006253,cogset-000166,1:4,unknown,k ɪ́ ɗ ʊ̀,manual,false,"Final -(ʊ̀)ɛ́, if historically analyzable, is unexplained.",Schrock2026
+cog-0000386,form-00002607,cogset-000167,,unknown,k ù t ú ŋ,manual,false,,Schrock2026
+cog-0000387,form-00002608,cogset-000167,1:5,unknown,k ú t ú ŋ,manual,false,,Schrock2026
+cog-0000388,form-00006337,cogset-000167,,unknown,k ú t ù m,manual,false,Possible labialization of ŋ>m/u_.,Schrock2026
+cog-0000389,form-00006338,cogset-000167,,unknown,k ú t ù m,manual,false,,Schrock2026
+cog-0000390,form-00006330,cogset-000167,,unknown,k ú n - ŋ,manual,false,Assimilation of t>n/_ŋ upon syncope of V2.,Schrock2026
+cog-0000391,form-00002744,cogset-000168,,inherited,kʼ w à à t,manual,false,,Schrock2026
+cog-0000392,form-00005979,cogset-000168,,inherited,ɠ w à - t,manual,false,,Schrock2026
+cog-0000393,form-00002748,cogset-000169,,inherited,kʼ w à ɗ,manual,false,,Schrock2026
+cog-0000394,form-00005974,cogset-000169,,inherited,ɠ w á ɗ,manual,false,,Schrock2026
+cog-0000395,form-00002632,cogset-000170,,unknown,k w á ts,manual,false,,Schrock2026
+cog-0000396,form-00005984,cogset-000170,1:4,unknown,ɠ w è t,manual,false,Final -í with possible adjectival function.,Schrock2026
+cog-0000397,form-00002634,cogset-000171,,inherited,k w à ts í,manual,false,,Schrock2026
+cog-0000398,form-00007053,cogset-000171,,inherited,- w á c -,manual,false,,Schrock2026
+cog-0000399,form-00002752,cogset-000172,,inherited,kʼ w à z à,manual,false,,Schrock2026
+cog-0000400,form-00006333,cogset-000172,,inherited,k ù - s -,manual,false,,Schrock2026
+cog-0000401,form-00002934,cogset-000173,,unknown,l ɔ̀ d à,manual,false,Metathesis or perhaps from older source?,Schrock2026
+cog-0000402,form-00006367,cogset-000173,,unknown,l à ɗ ò,manual,false,,Schrock2026
+cog-0000403,form-00002969,cogset-000174,,unknown,l ɔ̀ m ɔ́ ɪ̀,manual,false,,Schrock2026
+cog-0000404,form-00002970,cogset-000174,,unknown,l ɔ̀ m ɔ́ ɪ̀,manual,false,,Schrock2026
+cog-0000405,form-00006436,cogset-000174,,unknown,l ɔ̀ m ɔ̀ c,manual,true,"Possible non-cognate, though see McKinney 2009 for /c] to [i] variation.",Schrock2026
+cog-0000406,form-00006437,cogset-000174,,unknown,l ɔ̀ m ɔ́ j,manual,false,,Schrock2026
+cog-0000407,form-00006438,cogset-000174,,unknown,l ɔ̀ m ɔ́ j,manual,false,,Schrock2026
+cog-0000408,form-00006439,cogset-000174,,unknown,l ɔ̀ m ɔ́ j,manual,false,,Schrock2026
+cog-0000409,form-00002975,cogset-000175,1:3,unknown,l ɔ̀ ŋ,manual,false,Final -ɔ́tá possible frozen plural suffix.,Schrock2026
+cog-0000410,form-00006432,cogset-000175,,unknown,l ɔ́ k,manual,true,Karimojong have been enemies of the Soo.,Schrock2026
+cog-0000411,form-00002993,cogset-000176,3:6,unknown,t ɔ́ ɓ à,manual,false,Initial lɔ́- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000412,form-00006900,cogset-000176,,unknown,t á ɓ á,manual,false,,Schrock2026
+cog-0000413,form-00006923,cogset-000176,,unknown,t é ɓ é,manual,false,,Schrock2026
+cog-0000414,form-00002787,cogset-000177,,unknown,l è ɓ è ts è,manual,false,,Schrock2026
+cog-0000415,form-00006593,cogset-000177,,unknown,n ɛ́ ɓ ɛ̀ c -,manual,false,,Schrock2026
+cog-0000416,form-00002842,cogset-000178,3:8,unknown,ɗ í k ó r ó,manual,false,Initial ló- is an Eastern Nilotic masculine prefix.,Schrock2026
+cog-0000417,form-00006985,cogset-000178,,unknown,t ɔ́ k ɔ̀ l -,manual,false,,Schrock2026
+cog-0000418,form-00002905,cogset-000179,3:8,unknown,r ò k ò n í,manual,false,Initial lò- is an Eastern Nilotic masculine gender prefix.,Schrock2026
+cog-0000419,form-00005528,cogset-000179,2:6,unknown,r ò k ó n -,manual,false,Initial á- is a Teso-Turkana feminine prefix.,Schrock2026
+cog-0000420,form-00003002,cogset-000180,,unknown,l ù k á,manual,false,,Schrock2026
+cog-0000421,form-00006928,cogset-000180,3:6,unknown,l é ɠ è,manual,true,Initial tè- possibly archaic formative; -(è)s unknown.,Schrock2026
+cog-0000422,form-00003038,cogset-000181,,inherited,m à - -,manual,false,,Schrock2026
+cog-0000423,form-00003062,cogset-000181,,inherited,m à j ò,manual,false,,Schrock2026
+cog-0000424,form-00006457,cogset-000181,,inherited,m à j -,manual,false,,Schrock2026
+cog-0000425,form-00003102,cogset-000182,,unknown,m ɪ̀ ɲ,manual,false,,Schrock2026
+cog-0000426,form-00006485,cogset-000182,,unknown,m ì ɲ,manual,false,,Schrock2026
+cog-0000427,form-00003110,cogset-000183,,unknown,m ɪ̀ t,manual,false,,Schrock2026
+cog-0000428,form-00006474,cogset-000183,,unknown,m è t,manual,false,,Schrock2026
+cog-0000429,form-00003113,cogset-000184,,unknown,m ɪ́ tsʼ á,manual,false,,Schrock2026
+cog-0000430,form-00006465,cogset-000184,,unknown,m è c -,manual,false,,Schrock2026
+cog-0000431,form-00006475,cogset-000184,,unknown,m è t -,manual,false,,Schrock2026
+cog-0000432,form-00003127,cogset-000185,,unknown,m ò r ì ɗ ò,manual,false,,Schrock2026
+cog-0000433,form-00006502,cogset-000185,,unknown,m ò r ó - -,manual,false,,Schrock2026
+cog-0000434,form-00003129,cogset-000186,,unknown,m ò r ó k ú,manual,false,,Schrock2026
+cog-0000435,form-00006497,cogset-000186,,unknown,m ó - ò k -,manual,false,,Schrock2026
+cog-0000436,form-00006493,cogset-000186,,unknown,m ò ɡ - r -,manual,false,Metathesis and V2 syncope: moroɡ > moɡor > moɡr.,Schrock2026
+cog-0000437,form-00003132,cogset-000187,,unknown,m ò ʃ,manual,false,,Schrock2026
+cog-0000438,form-00004276,cogset-000187,2:4,unknown,m ɔ́ ʃ,manual,false,"Initial ɔ̀- likely a prefix, of unknown origin.",Schrock2026
+cog-0000439,form-00004321,cogset-000187,,unknown,p ò ʃ,manual,false,,Schrock2026
+cog-0000440,form-00006719,cogset-000187,,unknown,p à c,manual,false,,Schrock2026
+cog-0000441,form-00003178,cogset-000188,1:3,unknown,m ʊ̀ r,manual,false,"Initial -ɔ̀nɪ́, if analyzable, possible singulative.",Schrock2026
+cog-0000442,form-00005821,cogset-000188,2:4,unknown,m ù r,manual,false,Initial -é likely Teso-Turkana masculine prefix.,Schrock2026
+cog-0000443,form-00003181,cogset-000189,,unknown,m ʊ̀ s à,manual,false,,Schrock2026
+cog-0000444,form-00006527,cogset-000189,,unknown,m ʊ́ s -,manual,false,,Schrock2026
+cog-0000445,form-00003184,cogset-000190,,inherited,n à -,manual,false,,Schrock2026
+cog-0000446,form-00006568,cogset-000190,,inherited,n à n,manual,false,,Schrock2026
+cog-0000447,form-00007100,cogset-000191,,inherited,n ì -,manual,false,,Schrock2026
+cog-0000448,form-00006597,cogset-000191,,inherited,n ì n,manual,false,,Schrock2026
+cog-0000449,form-00003193,cogset-000192,,unknown,n à ɓ ó,manual,false,,Schrock2026
+cog-0000450,form-00006532,cogset-000192,,unknown,n à ɓ ó,manual,false,,Schrock2026
+cog-0000451,form-00003195,cogset-000193,3:9,unknown,d ɛ̀ k w ɛ̀ l à,manual,false,Initial nà- is an Eastern Nilotic feminine prefix.,Schrock2026
+cog-0000452,form-00006537,cogset-000193,3:8,unknown,ɗ ɛ̀ k - ɛ̀ l á,manual,false,Initial nà- is an Eastern Nilotic feminine prefix.,Schrock2026
+cog-0000453,form-00003211,cogset-000194,3:6,unknown,k ú t á,manual,false,Initial nà- is an Eastern Nilotic feminine prefix.,Schrock2026
+cog-0000454,form-00006561,cogset-000194,3:6,unknown,k ù t à,manual,false,Initial nà- is an Eastern Nilotic feminine prefix.,Schrock2026
+cog-0000455,form-00003219,cogset-000195,,unknown,n à kʼ w,manual,false,,Schrock2026
+cog-0000456,form-00006548,cogset-000195,,unknown,n à ɠ w,manual,false,,Schrock2026
+cog-0000457,form-00006544,cogset-000195,,unknown,n á ɠ -,manual,false,,Schrock2026
+cog-0000458,form-00003482,cogset-000196,,unknown,ɲ à ŋ á,manual,false,,Schrock2026
+cog-0000459,form-00006516,cogset-000196,3:5,unknown,ɲ á ŋ -,manual,false,Origin of initial mù- unknown.,Schrock2026
+cog-0000460,form-00004039,cogset-000197,,unknown,ɲ ɔ̀ t ɔ́,manual,false,,Schrock2026
+cog-0000461,form-00006649,cogset-000197,,unknown,ŋ ɛ̀ t -,manual,false,,Schrock2026
+cog-0000462,form-00003264,cogset-000198,,inherited,n é b ù,manual,false,,Schrock2026
+cog-0000463,form-00006592,cogset-000198,,inherited,n ɛ́ b -,manual,false,,Schrock2026
+cog-0000464,form-00003617,cogset-000199,3:6,borrowed,ɡ ì t á,manual,false,Initial ɲé - is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000465,form-00006556,cogset-000199,3:7,borrowed,k ì d ò r,manual,false,Initial nà- is an Eastern Nilotic feminine prefix and final -ìt a Nilotic singulative.,Schrock2026
+cog-0000466,form-00003664,cogset-000200,3:5,borrowed,l é p,manual,false,Initial ɲè - is a Teso-Turkana masculine prefix and final -ítì a Nilotic singulative.,Schrock2026
+cog-0000467,form-00005494,cogset-000200,2:4,borrowed,l é p,manual,false,Initial à- is a Teso-Turkana feminine prefix and final -ít a Nilotic singulative.,Schrock2026
+cog-0000468,form-00003683,cogset-000201,3:6,borrowed,m ú kʼ è,manual,false,"""Brown"" antelope; ɲé- is a Teso-Turkana masculine prefix; -(è)tí is a Nilotic singulative suffix.",Schrock2026
+cog-0000469,form-00003157,cogset-000201,,unknown,m ù kʼ í,manual,false,,Schrock2026
+cog-0000470,form-00006511,cogset-000201,1:4,unknown,m ú ɡ é,manual,false,"""Brown"" antelope; origin of -(é)l unclear.",Schrock2026
+cog-0000471,form-00003743,cogset-000202,3:8,borrowed,s ù kʼ ù r ù,manual,false,Initial ɲè - is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000472,form-00005539,cogset-000202,2:7,borrowed,s ú ɠ ú r ú,manual,false,Initial à- is a Teso-Turkana feminine prefix.,Schrock2026
+cog-0000473,form-00003796,cogset-000203,3:5,borrowed,tʃ ɪ̀ p,manual,false,Initial ɲɛ́- is a Teso-Turkana masculine prefix; -ɪ̀tá(à) is a Nilotic singulative suffix.,Schrock2026
+cog-0000474,form-00005681,cogset-000203,,unknown,c í p,manual,false,,Schrock2026
+cog-0000475,form-00003798,cogset-000204,3:6,borrowed,tʃ ʊ̀ m à,manual,false,Initial ɲɛ́- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000476,form-00006690,cogset-000204,2:5,unknown,c ʊ̀ m à,manual,false,Initial ɔ̀- possibly a Nilotic masculine prefix.,Schrock2026
+cog-0000477,form-00003851,cogset-000205,,inherited,ɲ ɛ̀ kʼ ɛ̀,manual,false,,Schrock2026
+cog-0000478,form-00006154,cogset-000205,,inherited,ʄ ɔ́ ɠ -,manual,false,,Schrock2026
+cog-0000479,form-00003941,cogset-000206,,inherited,ɲ dʒ í n í,manual,false,,Schrock2026
+cog-0000480,form-00007101,cogset-000206,,inherited,ŋ̀ ɡ í n í,manual,false,,Schrock2026
+cog-0000481,form-00006043,cogset-000206,1:3,inherited,- - ì n ì,manual,false,Final -à possibly a case suffix.,Schrock2026
+cog-0000482,form-00003885,cogset-000207,3:8,borrowed,p ɛ́ n ɛ̀ k ɛ́,manual,false,Initial ɲɛ́- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000483,form-00005509,cogset-000207,2:6,borrowed,p ɛ̀ n ɛ́ k -,manual,false,Initial á- is a Teso-Turkana feminine prefix.,Schrock2026
+cog-0000484,form-00003947,cogset-000208,,borrowed,ɲ ó ɗ ò m é è,manual,false,Initial ɲó- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000485,form-00005462,cogset-000208,,borrowed,á ɗ ò m é,manual,false,Initial á- is a Teso-Turkana feminine prefix.,Schrock2026
+cog-0000486,form-00003969,cogset-000209,,unknown,ɲ ó - - l í,manual,false,,Schrock2026
+cog-0000487,form-00005664,cogset-000209,,unknown,c è w í l ì,manual,true,,Schrock2026
+cog-0000488,form-00005715,cogset-000209,,unknown,c ù - ú l ì,manual,true,,Schrock2026
+cog-0000489,form-00003993,cogset-000210,3:6,borrowed,s ó t ò,manual,false,Initial ɲó- is a Teso-Turkana gender prefix.,Schrock2026
+cog-0000490,form-00006581,cogset-000210,3:6,borrowed,s ò t ò,manual,false,Initial nà- is an Eastern Nilotic feminine prefix.,Schrock2026
+cog-0000491,form-00003293,cogset-000211,,inherited,- ń t,manual,false,,Schrock2026
+cog-0000492,form-00006106,cogset-000211,,inherited,ɪ́ n -,manual,true,,Schrock2026
+cog-0000493,form-00003295,cogset-000212,,inherited,- ń t í,manual,false,,Schrock2026
+cog-0000494,form-00006073,cogset-000212,1:3,inherited,í - t ì,manual,false,Final -à possibly a case suffix.,Schrock2026
+cog-0000495,form-00003299,cogset-000213,,inherited,- n ts í,manual,false,,Schrock2026
+cog-0000496,form-00006002,cogset-000213,1:2,inherited,í - c -,manual,false,Final -à possibly a case suffix.,Schrock2026
+cog-0000497,form-00003304,cogset-000214,,inherited,n ʊ̀ s á,manual,false,,Schrock2026
+cog-0000498,form-00006602,cogset-000214,,inherited,n ɔ̀ s -,manual,false,,Schrock2026
+cog-0000499,form-00004064,cogset-000215,,inherited,ŋ á m á,manual,false,,Schrock2026
+cog-0000500,form-00006635,cogset-000215,,inherited,ŋ à m -,manual,false,,Schrock2026
+cog-0000501,form-00006646,cogset-000215,,inherited,ŋ ɛ̀ m -,manual,false,,Schrock2026
+cog-0000502,form-00004070,cogset-000216,3:6,unknown,m ù r í,manual,false,Initial ŋà- likely a Nilotic gender prefix.,Schrock2026
+cog-0000503,form-00006614,cogset-000216,3:5,unknown,m ù r -,manual,false,Initial ɲè- is a Teso-Turkana masculine prefix.,Schrock2026
+cog-0000504,form-00004072,cogset-000217,,unknown,ŋ á ɲ,manual,false,,Schrock2026
+cog-0000505,form-00006638,cogset-000217,,unknown,ŋ à ɲ,manual,false,,Schrock2026
+cog-0000506,form-00004083,cogset-000218,3:6,unknown,ʃ ɔ́ b ʊ̀,manual,false,Initial ŋà- likely a Nilotic gender prefix.,Schrock2026
+cog-0000507,form-00006576,cogset-000218,3:5,unknown,s á b -,manual,false,Initial nà- likely a Nilotic feminine prefix.,Schrock2026
+cog-0000508,form-00004158,cogset-000219,,unknown,ŋ ɔ́ -,manual,false,,Schrock2026
+cog-0000509,form-00006659,cogset-000219,,unknown,ŋ ɔ̀ ɛ̀,manual,false,,Schrock2026
+cog-0000510,form-00000199,cogset-000220,3:6,unknown,ŋ ó r é,manual,true,Initial bò- and final -nì of unknown origin.,Schrock2026
+cog-0000511,form-00004171,cogset-000220,,unknown,ŋ ɔ̀ r ɛ́,manual,false,,Schrock2026
+cog-0000512,form-00004177,cogset-000220,,unknown,ŋ ɔ̀ t á,manual,false,,Schrock2026
+cog-0000513,form-00007064,cogset-000220,,unknown,w á t -,manual,false,,Schrock2026
+cog-0000514,form-00004096,cogset-000221,,unknown,ŋ ɛ́ r á,manual,false,,Schrock2026
+cog-0000515,form-00006110,cogset-000221,2:4,unknown,ŋ ɛ̀ s -,manual,false,,Schrock2026
+cog-0000516,form-00004203,cogset-000222,,unknown,ŋ w à ɬ,manual,false,,Schrock2026
+cog-0000517,form-00004206,cogset-000222,,unknown,ŋ w à ʃ,manual,false,,Schrock2026
+cog-0000518,form-00006244,cogset-000222,3:5,unknown,n - ò s,manual,false,Initial k(ì)- likely a fossilized Nilotic verbal prefix.,Schrock2026
+cog-0000519,form-00004208,cogset-000223,,inherited,ó,manual,false,,Schrock2026
+cog-0000520,form-00006686,cogset-000223,,inherited,ɔ̀,manual,false,,Schrock2026
+cog-0000521,form-00004213,cogset-000224,,unknown,ó d à,manual,false,,Schrock2026
+cog-0000522,form-00006666,cogset-000224,,unknown,ó d ì,manual,true,,Schrock2026
+cog-0000523,form-00004224,cogset-000225,,unknown,ó ɡ ò ɗ,manual,false,,Schrock2026
+cog-0000524,form-00004228,cogset-000225,,unknown,ò kʼ - -,manual,false,,Schrock2026
+cog-0000525,form-00007026,cogset-000225,,unknown,ù ɡ - -,manual,false,,Schrock2026
+cog-0000526,form-00004238,cogset-000226,,inherited,ò ŋ ò r ì,manual,false,,Schrock2026
+cog-0000527,form-00006703,cogset-000226,,inherited,ɔ́ ŋ ɔ̀ - -,manual,false,,Schrock2026
+cog-0000528,form-00004269,cogset-000227,,inherited,ɔ́ ʄ á,manual,false,,Schrock2026
+cog-0000529,form-00006691,cogset-000227,,inherited,ɔ́ ʄ -,manual,false,,Schrock2026
+cog-0000530,form-00004270,cogset-000228,,inherited,ɔ̀ k á,manual,false,,Schrock2026
+cog-0000531,form-00006695,cogset-000228,,inherited,ɔ́ k -,manual,false,,Schrock2026
+cog-0000532,form-00006696,cogset-000228,1:3,inherited,ɔ́ k ɔ̀,manual,false,Possible full root reduplication or -k as frozen case suffix.,Schrock2026
+cog-0000533,form-00004280,cogset-000229,,inherited,ɔ̀ t á ɪ́,manual,true,,Schrock2026
+cog-0000534,form-00006716,cogset-000229,,inherited,ɔ́ t à ɪ̀,manual,true,,Schrock2026
+cog-0000535,form-00004345,cogset-000230,,inherited,r á ɡ à n ì,manual,false,,Schrock2026
+cog-0000536,form-00006774,cogset-000230,,inherited,r ɛ́ ɠ ɛ̀ n -,manual,false,,Schrock2026
+cog-0000537,form-00004363,cogset-000231,,inherited,r é b è,manual,false,,Schrock2026
+cog-0000538,form-00002064,cogset-000231,2:4,unknown,r á b -,manual,true,Initial ɪ̀- likely a fossilized Teso-Turkana prefix.,Schrock2026
+cog-0000539,form-00006760,cogset-000231,,inherited,r à b -,manual,false,,Schrock2026
+cog-0000540,form-00004421,cogset-000232,1:4,inherited,r ɔ́ kʼ ɔ́,manual,false,,Schrock2026
+cog-0000541,form-00006784,cogset-000232,,inherited,r ò ɠ à,manual,false,,Schrock2026
+cog-0000542,form-00004456,cogset-000233,,unknown,r ʊ̀ k ʊ́,manual,false,,Schrock2026
+cog-0000543,form-00006804,cogset-000233,,unknown,r ʊ́ k -,manual,false,,Schrock2026
+cog-0000544,form-00004465,cogset-000234,,unknown,s á ɡ ò,manual,false,,Schrock2026
+cog-0000545,form-00005492,cogset-000234,,unknown,- à k w,manual,true,,Schrock2026
+cog-0000546,form-00003014,cogset-000235,1:3,unknown,ɬ à kʼ,manual,false,Final -ar formative of unknown origin.,Schrock2026
+cog-0000547,form-00004620,cogset-000235,1:3,unknown,ʃ à kʼ,manual,false,Final -ar formative of unknown origin.,Schrock2026
+cog-0000548,form-00006370,cogset-000235,,unknown,l à ɠ,manual,false,,Schrock2026
+cog-0000549,form-00004484,cogset-000236,,unknown,s à w à t ɔ́,manual,false,,Schrock2026
+cog-0000550,form-00006839,cogset-000236,,unknown,s ɛ̀ k ɛ́ t -,manual,false,,Schrock2026
+cog-0000551,form-00004576,cogset-000237,,unknown,s ɔ̀ n ɪ́,manual,false,,Schrock2026
+cog-0000552,form-00006896,cogset-000237,,unknown,s ʊ̀ ɲ -,manual,true,,Schrock2026
+cog-0000553,form-00003022,cogset-000238,1:4,inherited,ɬ ɛ̀ ŋ ɔ̀,manual,false,Probable partial reduplication of root.,Schrock2026
+cog-0000554,form-00004656,cogset-000238,1:4,inherited,ʃ ɔ̀ ŋ ɔ̀,manual,false,Probable partial reduplication of root.,Schrock2026
+cog-0000555,form-00006812,cogset-000238,,inherited,s â ŋ -,manual,false,,Schrock2026
+cog-0000556,form-00004486,cogset-000239,,inherited,s è à,manual,false,,Schrock2026
+cog-0000557,form-00006832,cogset-000239,,inherited,s ɛ̀ -,manual,false,,Schrock2026
+cog-0000558,form-00003020,cogset-000240,,inherited,ɬ ɛ̀ ɓ,manual,false,,Schrock2026
+cog-0000559,form-00004636,cogset-000240,,inherited,ʃ ɛ̀ ɓ,manual,false,,Schrock2026
+cog-0000560,form-00005447,cogset-000240,,inherited,- à b,manual,false,,Schrock2026
+cog-0000561,form-00005507,cogset-000240,,inherited,- à p,manual,false,,Schrock2026
+cog-0000562,form-00003025,cogset-000241,,inherited,ɬ ì kʼ w,manual,false,,Schrock2026
+cog-0000563,form-00004642,cogset-000241,,inherited,ʃ í kʼ -,manual,false,,Schrock2026
+cog-0000564,form-00006856,cogset-000241,,inherited,s ì ɡ -,manual,false,,Schrock2026
+cog-0000565,form-00004516,cogset-000242,,inherited,s í kʼ,manual,false,,Schrock2026
+cog-0000566,form-00006857,cogset-000242,,inherited,s ì ɠ,manual,false,,Schrock2026
+cog-0000567,form-00004513,cogset-000243,,inherited,s ì k w,manual,false,,Schrock2026
+cog-0000568,form-00006860,cogset-000243,,inherited,s ì ʄ -,manual,false,,Schrock2026
+cog-0000569,form-00004524,cogset-000244,,inherited,s ì m á,manual,false,,Schrock2026
+cog-0000570,form-00006863,cogset-000244,,inherited,s í m -,manual,false,,Schrock2026
+cog-0000571,form-00004555,cogset-000245,,inherited,s ɪ̀ s ɪ̀ k á,manual,false,,Schrock2026
+cog-0000572,form-00006872,cogset-000245,,inherited,s ɪ̀ s - - á,manual,true,,Schrock2026
+cog-0000573,form-00004532,cogset-000246,,inherited,s í tsʼ á,manual,false,,Schrock2026
+cog-0000574,form-00006858,cogset-000246,,inherited,s í ʄ -,manual,false,,Schrock2026
+cog-0000575,form-00004599,cogset-000247,,unknown,s ʊ́ kʼ,manual,false,,Schrock2026
+cog-0000576,form-00004602,cogset-000247,1:3,unknown,s ʊ́ kʼ,manual,false,Final -ʊ́t formative of unknown function/origin.,Schrock2026
+cog-0000577,form-00004615,cogset-000247,1:2,unknown,s ʊ́ -,manual,false,Final -ʊ́t formative of unknown function/origin.,Schrock2026
+cog-0000578,form-00004600,cogset-000247,1:3,unknown,s ʊ́ kʼ,manual,false,Full reduplication of root and/or sound-symbolism.,Schrock2026
+cog-0000579,form-00006893,cogset-000247,,unknown,s ʊ̀ ɠ,manual,false,,Schrock2026
+cog-0000580,form-00004607,cogset-000248,,inherited,s ʊ̀ p à,manual,false,,Schrock2026
+cog-0000581,form-00006704,cogset-000248,,inherited,- ɔ̀ p -,manual,false,,Schrock2026
+cog-0000582,form-00002158,cogset-000249,2:4,borrowed,t à p,manual,false,Initial ɪ̀- a fossilized Teso-Turkana prefix; full reduplication of root.,Schrock2026
+cog-0000583,form-00004674,cogset-000249,,inherited,t á b,manual,false,,Schrock2026
+cog-0000584,form-00006899,cogset-000249,,inherited,t à b,manual,false,,Schrock2026
+cog-0000585,form-00004678,cogset-000250,1:3,unknown,t à b,manual,false,Final -(à)nɪ́ possibly archaic prefix like a singulative.,Schrock2026
+cog-0000586,form-00006288,cogset-000250,3:5,unknown,t ò b,manual,true,Only if kò- is an archaic prefix.,Schrock2026
+cog-0000587,form-00004696,cogset-000251,3:5,unknown,ɗ á p,manual,false,Initial tà- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000588,form-00006761,cogset-000251,,unknown,r à b,manual,false,,Schrock2026
+cog-0000589,form-00004714,cogset-000252,,unknown,t à k w,manual,false,,Schrock2026
+cog-0000590,form-00006906,cogset-000252,,unknown,t à k -,manual,false,,Schrock2026
+cog-0000591,form-00004723,cogset-000253,,inherited,t à m,manual,false,,Schrock2026
+cog-0000592,form-00006997,cogset-000253,3:5,borrowed,t à m,manual,false,Initial tɔ̀- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000593,form-00006264,cogset-000253,3:5,borrowed,t à m,manual,false,Initial kɪ̀- is a Nilotic verbal prefix.,Schrock2026
+cog-0000594,form-00004728,cogset-000254,,inherited,t à n á -,manual,false,,Schrock2026
+cog-0000595,form-00006908,cogset-000254,,inherited,t á n á c,manual,false,,Schrock2026
+cog-0000596,form-00004753,cogset-000255,,unknown,t á s á,manual,false,,Schrock2026
+cog-0000597,form-00006951,cogset-000255,,unknown,t ɛ̀ s -,manual,false,,Schrock2026
+cog-0000598,form-00004758,cogset-000256,3:7,unknown,s à p á n,manual,false,Initial tà- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000599,form-00005535,cogset-000256,2:6,unknown,s á p á n,manual,false,Initial á- is a (possibly eroded) Nilotic prefix.,Schrock2026
+cog-0000600,form-00004773,cogset-000257,3:4,borrowed,ts á,manual,false,Initial tà- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000601,form-00005695,cogset-000257,,unknown,c ɔ̀,manual,true,,Schrock2026
+cog-0000602,form-00004764,cogset-000258,1:4,inherited,t á t à,manual,false,,Schrock2026
+cog-0000603,form-00004766,cogset-000258,1:4,inherited,t à t à,manual,false,,Schrock2026
+cog-0000604,form-00004771,cogset-000258,1:4,inherited,t á t ó,manual,false,,Schrock2026
+cog-0000605,form-00006934,cogset-000258,1:4,inherited,t è t é,manual,false,,Schrock2026
+cog-0000606,form-00004971,cogset-000259,1:3,unknown,t ɔ̀ b,manual,false,Final -(ɔ̀)ŋɔ́ likely a yet unidentified formative.,Schrock2026
+cog-0000607,form-00006762,cogset-000259,,unknown,r à p,manual,false,,Schrock2026
+cog-0000608,form-00005012,cogset-000260,3:5,borrowed,l ɔ̀ k,manual,false,Initial tɔ̀- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000609,form-00006988,cogset-000260,3:5,borrowed,l ɔ̀ k,manual,false,Initial tɔ̀- is a Teso-Turkana verbal prefix.,Schrock2026
+cog-0000610,form-00004810,cogset-000261,,unknown,t ɛ̀ ts,manual,false,,Schrock2026
+cog-0000611,form-00005668,cogset-000261,,unknown,c ɛ̀ c,manual,false,,Schrock2026
+cog-0000612,form-00004855,cogset-000262,,inherited,t ɪ̀ k ɔ̀ r à,manual,false,,Schrock2026
+cog-0000613,form-00006979,cogset-000262,,inherited,t ɔ́ ɡ ɛ̀ l -,manual,false,Likely reduplication at play: *tɛ́ɡɔ̀l > tɔ́ɡɛ̀l.,Schrock2026
+cog-0000614,form-00004857,cogset-000263,,inherited,t ɪ́ l à ŋ ɪ̀,manual,false,,Schrock2026
+cog-0000615,form-00006963,cogset-000263,,inherited,t ɪ́ l à k -,manual,false,,Schrock2026
+cog-0000616,form-00004836,cogset-000264,,unknown,t ì r - ó ŋ í,manual,false,,Schrock2026
+cog-0000617,form-00006966,cogset-000264,,unknown,t ɪ̀ r j ɔ́ ŋ ɔ̀,manual,false,,Schrock2026
+cog-0000618,form-00006031,cogset-000264,,unknown,- ì l - ò ɠ -,manual,false,,Schrock2026
+cog-0000619,form-00004845,cogset-000265,,inherited,t ì t ì r,manual,false,,Schrock2026
+cog-0000620,form-00006960,cogset-000265,,inherited,t ì t ì r,manual,false,,Schrock2026
+cog-0000621,form-00005128,cogset-000266,,unknown,t ʊ̀ - t ʊ̀ f à,manual,false,,Schrock2026
+cog-0000622,form-00005750,cogset-000266,,unknown,d ì n d è ù -,manual,false,,Schrock2026
+cog-0000623,form-00005145,cogset-000267,,unknown,ts á - -,manual,false,,Schrock2026
+cog-0000624,form-00006818,cogset-000267,,unknown,s è ɠ é,manual,false,,Schrock2026
+cog-0000625,form-00006837,cogset-000267,,unknown,s ɛ̀ ɠ ɛ́,manual,false,,Schrock2026
+cog-0000626,form-00005258,cogset-000268,,inherited,tsʼ à ɗ í,manual,false,Fire > '(fire)wood' is mirrored by (fire)wood > 'fire'.,Schrock2026
+cog-0000627,form-00005456,cogset-000268,,inherited,- á ɗ -,manual,false,,Schrock2026
+cog-0000628,form-00005267,cogset-000269,,inherited,tsʼ á ɡ w à,manual,false,,Schrock2026
+cog-0000629,form-00006155,cogset-000269,,inherited,ʄ ɔ́ ɠ - -,manual,false,,Schrock2026
+cog-0000630,form-00005153,cogset-000270,,inherited,ts à k ú d è,manual,false,,Schrock2026
+cog-0000631,form-00005656,cogset-000270,,inherited,c è ɡ - d -,manual,false,V2 syncopated in singulative citation form.,Schrock2026
+cog-0000632,form-00005157,cogset-000271,,unknown,ts à m,manual,false,,Schrock2026
+cog-0000633,form-00005646,cogset-000271,,unknown,c à m,manual,false,,Schrock2026
+cog-0000634,form-00005274,cogset-000272,,inherited,tsʼ à n ɪ́,manual,false,,Schrock2026
+cog-0000635,form-00005946,cogset-000272,,inherited,ɠ ɛ́ n -,manual,false,,Schrock2026
+cog-0000636,form-00005162,cogset-000273,,unknown,ts á ŋ,manual,false,,Schrock2026
+cog-0000637,form-00005636,cogset-000273,,unknown,c à -,manual,true,,Schrock2026
+cog-0000638,form-00005168,cogset-000274,,inherited,ts à p,manual,false,,Schrock2026
+cog-0000639,form-00005640,cogset-000274,,inherited,c à b,manual,false,,Schrock2026
+cog-0000640,form-00005292,cogset-000275,,inherited,tsʼ ɔ̀ kʼ,manual,false,,Schrock2026
+cog-0000641,form-00006838,cogset-000275,,inherited,s ɛ̀ ʄ,manual,false,,Schrock2026
+cog-0000642,form-00005293,cogset-000276,,inherited,tsʼ ɔ̀ kʼ ɔ́ m á,manual,false,,Schrock2026
+cog-0000643,form-00006146,cogset-000276,,inherited,ʄ ò ɠ ó m -,manual,false,,Schrock2026
+cog-0000644,form-00005175,cogset-000277,,inherited,ts è,manual,false,,Schrock2026
+cog-0000645,form-00005950,cogset-000277,,inherited,ɠ í,manual,false,,Schrock2026
+cog-0000646,form-00007102,cogset-000278,,inherited,tsʼ è,manual,false,,Schrock2026
+cog-0000647,form-00005958,cogset-000278,,inherited,ɠ ɪ̀,manual,false,,Schrock2026
+cog-0000648,form-00005280,cogset-000279,,inherited,tsʼ ɪ̀ kʼ á,manual,false,,Schrock2026
+cog-0000649,form-00005962,cogset-000279,,inherited,ɠ ɪ́ ɠ -,manual,false,,Schrock2026
+cog-0000650,form-00005205,cogset-000280,,inherited,ts ɪ́ r,manual,false,,Schrock2026
+cog-0000651,form-00006828,cogset-000280,,inherited,s é r,manual,false,,Schrock2026
+cog-0000652,form-00005209,cogset-000281,,inherited,ts ɪ́ ts ɪ́,manual,false,,Schrock2026
+cog-0000653,form-00005667,cogset-000281,,inherited,c ɛ̀ c -,manual,false,,Schrock2026
+cog-0000654,form-00005217,cogset-000282,,unknown,ts ò é,manual,false,,Schrock2026
+cog-0000655,form-00006886,cogset-000282,1:3,unknown,s ú j,manual,false,Final -àn possible singulative suffix.,Schrock2026
+cog-0000656,form-00005290,cogset-000283,,inherited,tsʼ ò l,manual,false,,Schrock2026
+cog-0000657,form-00005700,cogset-000283,1:3,inherited,c ɔ̀ l,manual,false,Possible partial reduplication of root.,Schrock2026
+cog-0000658,form-00005240,cogset-000284,,unknown,ts ú ts á,manual,false,,Schrock2026
+cog-0000659,form-00005708,cogset-000284,,unknown,c ú c -,manual,false,,Schrock2026
+cog-0000660,form-00005305,cogset-000285,,unknown,tsʼ ʊ́ tsʼ ʊ́ t,manual,false,,Schrock2026
+cog-0000661,form-00005307,cogset-000285,,unknown,tsʼ ʊ́ - ʊ́ t,manual,false,,Schrock2026
+cog-0000662,form-00006160,cogset-000285,,unknown,ʄ ú ʄ ù t,manual,false,,Schrock2026
+cog-0000663,form-00005255,cogset-000286,,inherited,ts ʊ́ ʊ́ r à,manual,false,,Schrock2026
+cog-0000664,form-00005693,cogset-000286,,inherited,c ò - r ò,manual,false,,Schrock2026
+cog-0000665,form-00005310,cogset-000287,,inherited,ú ɡ,manual,false,,Schrock2026
+cog-0000666,form-00007021,cogset-000287,,inherited,ù -,manual,false,,Schrock2026
+cog-0000667,form-00005311,cogset-000288,,inherited,ù ɡ w à m á,manual,false,,Schrock2026
+cog-0000668,form-00007045,cogset-000288,,inherited,ú - w à m -,manual,false,,Schrock2026
+cog-0000669,form-00005341,cogset-000289,,unknown,w à ɬ ɪ̀,manual,false,,Schrock2026
+cog-0000670,form-00005354,cogset-000289,,unknown,w à ʃ ɪ̀,manual,false,,Schrock2026
+cog-0000671,form-00007055,cogset-000289,,unknown,w à l -,manual,false,,Schrock2026
+cog-0000672,form-00005357,cogset-000290,,unknown,w à t,manual,false,,Schrock2026
+cog-0000673,form-00007060,cogset-000290,,unknown,w à r,manual,false,,Schrock2026
+cog-0000674,form-00005360,cogset-000291,,unknown,w á z ò,manual,false,,Schrock2026
+cog-0000675,form-00007061,cogset-000291,,unknown,w á s -,manual,false,,Schrock2026
+cog-0000676,form-00005366,cogset-000292,,unknown,w è t,manual,false,,Schrock2026
+cog-0000677,form-00002253,cogset-000292,2:4,unknown,w ɛ́ t,manual,false,Initial ɪ- is a fossilized Teso-Turkana verbal prefix.,Schrock2026
+cog-0000678,form-00007085,cogset-000292,,unknown,w ɛ̀ s,manual,false,,Schrock2026
+cog-0000679,form-00007086,cogset-000292,,unknown,w ɛ́ t,manual,false,,Schrock2026
+cog-0000680,form-00005399,cogset-000293,1:1,unknown,- j,manual,false,Final -(á)ŋɪ̀ is an archaic 1.SG possessive suffix.,Schrock2026
+cog-0000681,form-00006016,cogset-000293,1:2,unknown,ì j,manual,false,,Schrock2026
+cog-0000682,form-00006017,cogset-000293,1:2,unknown,ì j,manual,false,,Schrock2026
+cog-0000683,form-00005420,cogset-000294,,unknown,z ɛ̀ kʼ w,manual,false,,Schrock2026
+cog-0000684,form-00005941,cogset-000294,,unknown,ɠ è - ù,manual,true,,Schrock2026
+cog-0000685,form-00006957,cogset-000294,1:3,unknown,t í ɡ -,manual,false,Final -s possibly syncopated durative suffix (-es).,Schrock2026
+cog-0000686,form-00005424,cogset-000295,,unknown,z ì k í b,manual,false,,Schrock2026
+cog-0000687,form-00006007,cogset-000295,,unknown,- ì ɡ í b,manual,false,,Schrock2026
+cog-0000688,form-00006024,cogset-000295,,unknown,- ì ʄ í b,manual,false,,Schrock2026
+cog-0000689,form-00005431,cogset-000296,,inherited,z í z,manual,false,,Schrock2026
+cog-0000690,form-00007040,cogset-000296,,inherited,- ù s,manual,false,,Schrock2026

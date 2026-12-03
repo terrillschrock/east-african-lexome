@@ -21,7 +21,7 @@ Supporting entities:
 - **Cognates / Cognate Sets** — historical relationships between forms
 - **OrthoRegistry** — orthographic systems referenced by forms
 
-The data model is **root-centric**: forms exist primarily to record the etymologically interesting roots and stems of each language. Spontaneously inflected forms (a plural derived from a singular citation, a past tense of a present citation), transparent derivations, and multi-word expressions are excluded by design — see "Lexome scope" below. The Root_IPA field carries the broad IPA transcription of the root, not the citation form. Morphological analysis describes how the citation form decomposes into the root plus any inflectional or derivational material.
+The data model is **root-centric**: forms exist primarily to record the etymologically interesting roots and stems of each language. Spontaneously inflected forms (a plural derived from a singular citation, a past tense of a present citation), transparent derivations, and multi-word expressions are excluded by design — see "Lexome scope" below. The `Root` field carries the root, in IPA, not the citation form. Morphological analysis describes how the citation form decomposes into the root plus any inflectional or derivational material.
 
 The data model is also **concept-centric at the meaning layer**: meanings represent semantic content abstracted from grammatical category. The same meaning can be expressed by a noun in one language, a verb in another, and a complex predicate in a third; all three forms link to the same meaning. This abstraction is from grammatical category, not from cultural specificity: language-specific meanings (those lexicalized by only one or a few languages and reflecting culturally specific referents) are first-class citizens of the registry.
 
@@ -97,7 +97,12 @@ A `Concepticon_Mapping_Notes` field records non-obvious mapping decisions.
 
 ### Semantic field
 
-Meanings carry one or more semantic domain identifiers from the SIL Rapid Word Collection (RWC) domain hierarchy. The `Semantic_Field` field holds pipe-separated RWC domain IDs (e.g., `1.6.1.2|6.3.4` for a meaning belonging to both BIRD and ANIMAL_HUSBANDRY domains).
+Meanings carry one or more semantic domains from the SIL Rapid Word Collection (RWC) hierarchy. The `Semantic_Field` field holds RWC domain IDs with their labels, separated by `; ` (e.g., `1.6.1.2 Bird; 6.3.1 Domestic animal`). The first domain is the primary one.
+
+Tagging conventions:
+
+- Tag the most specific applicable domain only; parent domains are implied by the hierarchy and are not listed.
+- Tag lexical meaning, not cultural association. A domain is kept only if a speaker of any language could reasonably file the meaning there. Associations specific to one community (e.g., a word tied to a ritual context in one culture) are out of scope for this field; genuine polysemy gets its own meaning instead.
 
 The RWC hierarchy is used as an organizational tool for finding and browsing meanings, not as a claim about indigenous semantic structure. Domain assignment is part of the import workflow; for sources without pre-existing tags, an AI-assisted suggestion tool generates candidates that the maintainer reviews.
 
@@ -129,29 +134,24 @@ A single meaning typically has multiple forms attesting it across languages (one
 Three representations of the form, with distinct jobs:
 
 - **Source_Form** — the form as it appeared in the source, in whatever script and convention the source used. Non-Roman scripts (Ge'ez for Ethiopian Semitic, Arabic for some Sudanese languages, etc.) live in this field. Source_Form is the provenance anchor: it preserves the source's representation faithfully and enables reproducibility.
-- **Form** — the citation form in a Roman-alphabet representation. Form serves two purposes. First, it provides a Roman-script counterpart when Source_Form is in a non-Roman script, so EALex's data is uniformly readable across languages. Second, it provides the natural-language citation shape — what a reader of the language would recognize as the word, in EALex's normalized conventions. The specific orthography or transliteration scheme used is recorded in the `Orthography` field, a foreign key to OrthoRegistry. When EALex adopts the source's Roman-script representation directly, Form and Source_Form are identical.
-- **Root** — the lexical root underlying the citation form, recovered by stripping the conventional inflectional or morphological material that the citation form carries. Root is the comparative-analytical surface of FormTable: this is where etymological work happens, where cognate candidates are identified, and what phonological similarity is computed against (via Root_IPA). For languages where citation form equals root (no morphological stripping required), Root is populated with the same value as Form. For languages where they differ (Ik, Bantu, Cushitic, Semitic, and many others), Root captures the etymologically interesting unit.
+- **Form** — the citation form in a Roman-alphabet representation. Form serves two purposes. First, it provides a Roman-script counterpart when Source_Form is in a non-Roman script, so EALex's data is uniformly readable across languages. Second, it provides the natural-language citation shape — what a reader of the language would recognize as the word, in EALex's normalized conventions. The orthography of each source is recorded on the source (SourceTable `Orthography`, a reference to OrthoRegistry), since orthography describes how a source writes forms. Form, Root, Plural_Form, Singular_Form and Segments are normalized to IPA. When EALex adopts the source's Roman-script representation directly, Form and Source_Form are identical.
+- **Root** — the lexical root underlying the citation form, recovered by stripping the conventional inflectional or morphological material that the citation form carries. Root is the comparative-analytical surface of FormTable: this is where etymological work happens, where cognate candidates are identified, and what phonological similarity is computed against (via `Segments`). For languages where citation form equals root (no morphological stripping required), Root is populated with the same value as Form. For languages where they differ (Ik, Bantu, Cushitic, Semitic, and many others), Root captures the etymologically interesting unit.
 
 The three fields move from provenance (Source_Form) through human-readable citation (Form) to comparative-analytical identity (Root). Source_Form and Form together represent the citation form at two levels of provenance — what the source said versus what EALex says the language uses. Root is conceptually distinct, the analytical recovery underneath both. Source_Form and Form are means; Root is the goal.
 
 ### Root-centric analysis
 
-The phonological and morphological analysis apparatus describes the root, not the citation form:
+The phonological and morphological apparatus describes the root, not the citation form. `Root` is given in broad IPA, phonemic by default, with tone marked where it is known; `Segments` tokenizes it (see [Segmentation](#segmentation)). Where Form and Root differ, `Morphological_Analysis` explains how.
 
-- **Root_IPA** — broad IPA transcription of the root. Phonemic-level by default, with whatever finer phonetic detail is confidently recoverable. For languages with morphologically dynamic tone, tonal marking is included where the underlying tone is confidently determined; omitted otherwise. The Root_IPA field's level of detail varies by analytical confidence, which is acknowledged rather than hidden.
-- **Source_IPA** — the source's IPA transcription of the *citation form*, when one was provided. Preserves source-provided phonetic data for cases where the citation form's phonology is independently interesting (narrow transcription work, suprasegmental detail). Most rows will be empty since most sources do not provide IPA.
+Earlier drafts of this schema had separate `Root_IPA`, `Source_IPA` and `Form_Type` fields. They were dropped: Root is itself IPA, and form type (root vs. stem) is recoverable by comparing Form and Root.
 
-Segmentation for cognate detection (tokenized phonological units) is derived from Root_IPA at export time and is not stored as a separate field in the source spreadsheet.
+### Inflected forms
 
-### Form type
+Regular, predictable inflections are not recorded. Lexically idiosyncratic ones are: `Plural_Form` / `Source_Plural` hold a recorded plural, and `Singular_Form` / `Source_Singular` a recorded singular where the headword is plural or collective (e.g., singulative/collective pairs), each in IPA and as spelled in the source.
 
-Each form is classified as one of:
+### Lexeme grouping
 
-- `simplex_root` — a root not further decomposable
-- `simplex_stem` — a stem (root plus derivational morphology) functioning as a single lexical unit
-- `compound` — a compound with stable lexical identity
-- `bound_root` — a root with restricted distribution (e.g., only in compounds)
-- `lexicalized_derivative` — a derived form with specialized meaning
+`Lexeme_ID` is reserved for grouping rows that record the same lexeme (variants of one word, or one form linked to several meanings, since `Parameter_ID` takes a single value). It is not yet populated.
 
 ### Morphological analysis
 
@@ -161,9 +161,17 @@ This field is populated whenever the relationship between Form and Root requires
 
 For compounds and lexicalized derivatives, the analysis decomposes the form into its components (e.g., `blackbird` as `black + bird`, with a note that the compound has acquired non-compositional meaning).
 
+In the data, the analysis is written as a hyphen-separated string of `root` plus uppercase labels (e.g., `root-NOM`, `root-TR-INF`), one label per morpheme after the root. Label inventories are language-specific; the Ik inventory is in [IK_MORPHOLOGICAL_ANALYSIS.md](IK_MORPHOLOGICAL_ANALYSIS.md). Soo uses, among others, `SGV` (singulative), `SG`, `DUR`, `COMPL`, `STAT`, `IT`, `VEN` and `INTRS`.
+
 ### Part of speech
 
-The `Part_Of_Speech` field records the form's grammatical category in its language. This is a property of the form, not the meaning — the same meaning can have noun-typed forms in one language and verb-typed forms in another. Controlled vocabulary is language-typological-aware: N, V, Adj, Adv, Num, Pron, Interj, Conj, Prep are the broad categories, with language-specific subcategorization (e.g., transitive vs. intransitive) carried where relevant.
+Part of speech is a property of the form, not the meaning — the same meaning can have noun-typed forms in one language and verb-typed forms in another. It is recorded in three layers:
+
+- `Part_Of_Speech` — a small cross-linguistic controlled vocabulary in uppercase without trailing periods (N, V, ADJ, ADV, NUM, PRO, DEM, QUANT, INTJ, PREP, CONJ.SUB, CONJ.COORD, …), following Dictionaria conventions
+- `Source_POS` — the label exactly as the source gives it (e.g., `n.`, `v.t.`)
+- `POS_Subcategory` — language-specific subclasses (e.g., transitivity), where relevant
+
+Mapping `Source_POS` onto `Part_Of_Speech` is done per language. As of December 2026 it has been done for Ik but not yet for Soo, whose forms have `Source_POS` only.
 
 ### Provenance
 
@@ -171,18 +179,12 @@ Each form records:
 
 - **Source** — foreign key to SourceTable, identifying the publication or dataset the form was extracted from
 - **Source_Page** — page reference within the source
-- **Data_Source_Type** — `published`, `direct_contribution`, or other origin category
-- **Collector** — the person who originally elicited or collected the form, when this differs from the source's author (preserves attribution for fieldworkers and research assistants whose work was published under others' names)
-- **Collection_Date** — date of collection, when this differs meaningfully from the source's publication date
-- **Elicitation_Context** — for primary-fieldwork data, the elicitation method used
+- **Data_Source_Type** — `published` (a formally published source), `grey literature` (widely circulated but informally published material, such as PDFs), or `direct contribution` (data supplied directly by a linguist or fieldworker)
+- **Dialect** — the dialect, where the source specifies one
 
-### Cognate fields
+### Loan flag
 
-`Cognate_ID` and `Cognate_Set_ID` link forms into cognate sets via the CognateTable and CognatesetTable. Populated incrementally as cognate work proceeds; not required for form entry.
-
-### Loan tracking
-
-`Loan` is a true/false flag (typically marked with `x` or left blank in the spreadsheet) indicating that the form is borrowed from another language. `LoanSource_Language` records the source language of the borrowing when identifiable, using the EALex language ID format where the source language is itself in scope, or a free-text language name otherwise.
+`Loan` is a true/false flag indicating that the form is borrowed. Details of each borrowing (donor language and donor form) are recorded in the BorrowingTable, not on the form (see [Borrowings](#borrowings)). Cognacy is likewise recorded only in the CognateTable; forms carry no cognate columns.
 
 ---
 
@@ -237,7 +239,9 @@ The SourceTable is the project's bibliography. Each source represents a publicat
 - Language-specific dictionaries, grammars, and field notes
 - Direct contributions from named linguists
 
-Source records include standard bibliographic fields (author, year, title, publisher, etc.) plus EALex-specific provenance metadata.
+Source records include standard bibliographic fields (author, year, title, publisher, etc.) plus EALex-specific provenance metadata: copyright holder, license and permission status, and three data-quality fields — `Tone_Marking`, `ATR_Phonation_Marking` and `Vowel_Length_Marking` (`yes` / `partial` / `no` / `unknown`) — recording whether the source marks these features. A source lacking tone marking is not excluded; the field makes the gap explicit so untoned forms are never mistaken for toned ones.
+
+The master's SourceTable holds only sources that EALex data actually uses. Candidate sources not yet in use are kept in a separate working list and are not exported.
 
 ---
 
@@ -260,19 +264,37 @@ The table is populated opportunistically as imports and analysis surface relatio
 
 ## Cognates
 
-CognateTable and CognatesetTable handle historical-comparative cognate identification:
+CognateTable and CognatesetTable record cognacy. The CognateTable is the only place cognacy is recorded; each row links one form to one cognate set.
 
-- A cognate set groups forms that descend from a common etymon
-- Each form's `Cognate_ID` links it to a cognate row, which in turn links to a cognate set
-- Cognate evidence (sound correspondences, scholarly references) is recorded on the cognate rows
+**Definition.** EALex uses a broad, etymon-based definition: a cognate set groups *all reflexes of a single etymon*, however they reached each language — inheritance, borrowing, or diffusion. An inherited Ik form and its re-borrowed Teso-Turkana doublet therefore sit in the same set. This differs from the inheritance-only convention of most cognate databases; the `Transmission` column lets users recover that narrower view.
 
-Cognate work is downstream of phonological analysis (which requires Root_IPA to be populated) and is performed incrementally rather than systematically.
+CognateTable columns:
+
+- `Form_ID`, `Cognateset_ID` — the link
+- `Segment_Slice` — which segments of the form's `Segments` belong to the cognate, counted by segment position starting at 1 (e.g., `1:3`); blank means the whole form
+- `Transmission` — `inherited`, `borrowed`, or `unknown`
+- `Alignment` — the sliced segments only, aligned so that every member of a set has the same number of positions (gaps as `-`)
+- `Alignment_Method`, `Doubt`, `Comment`, `Source`
+
+CognatesetTable rows have a generic ID (`cogset-000001` …), which does not encode any language grouping, since classifications change; a `Description` (a short lowercase label for the set's core meaning, not a list of all member senses); and a `Comment`.
+
+EALex does not foreground proto-language reconstructions: there are no proto-form or proto-language columns, and tentative reconstructions appear only in comments. The data are structured so that those who do reconstruction can use them.
+
+Cognate work began with Ik and Soo (Kuliak) and is done by hand, set by set.
+
+---
+
+## Borrowings
+
+The BorrowingTable (CLDF `BorrowingTable`) records loanwords. Each row links a borrowed form (`Target_Form_ID`) to its donor: `Source_Form_ID` when the donor form is itself in EALex, otherwise only `Source_Language` (a LanguageTable ID or Glottolog code) when known. `Doubt`, `Comment` and `Source` qualify the claim. A form whose `Loan` flag is true should have a BorrowingTable row.
+
+Donor forms are linked retroactively as donor-language data is imported; until then `Source_Form_ID` is empty.
 
 ---
 
 ## OrthoRegistry
 
-A registry of orthographic systems used across the languages. Each orthography record describes a writing system (modern standard, historical/missionary, linguist-specific notation, etc.) with provenance and conventions. Forms reference the registry via the `Orthography` field, identifying which writing system the form's `Form` field uses.
+A registry of orthographic systems used across the languages. Each orthography record describes a writing system (modern standard, historical/missionary, linguist-specific notation, etc.) with provenance and conventions. Sources reference the registry via SourceTable's `Orthography` field, identifying which writing system each source uses (its `Source_Form` spellings). Orthographies without a formal name get a project ID of the form `LANG-IPA` or `LANG-DESCRIPTOR` (e.g., `IK-LINGO`, `SOO-IPA`).
 
 ---
 
@@ -290,7 +312,11 @@ A CLDF-conformant Wordlist nested in `cldf/comparative/`, filtered to comparativ
 
 ### Segmentation
 
-`Root_Segments` (tokenized Root_IPA for cognate-detection tools) is derived at output time from `Root_IPA`. The source spreadsheet stores only Root_IPA; segmentation is generated when downstream tools need it.
+`Segments` holds the space-separated segmentation of `Root` (not of `Form`), in IPA, and is the input for alignment and cognate-detection tools. Conventions:
+
+- Labialized and palatalized consonants are written as two segments, C + `w` / `j` (e.g., `k w ɛ̀ t á`), since neither Ik nor Soo analysis treats them as unit phonemes. Ik `ɦʲ` is the one exception and stays a single segment.
+- Every vowel carries a tone mark; unmarked (low) vowels are written with a grave accent.
+- Ik's single rhotic is written `r`, although Schrock (2014) analyses it as a flap `ɾ` with a trill allophone; the two vary freely, and `r` aligns Ik with the other Kuliak data.
 
 ---
 

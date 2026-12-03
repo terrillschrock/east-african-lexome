@@ -1,6 +1,6 @@
 """
-EALex CLDF Regeneration Script (v2, October 2026)
-==================================================
+EALex CLDF Regeneration Script (v3, December 2026)
+===================================================
 Reads the master spreadsheet and writes CLDF-format files to the cldf/ folder.
 
 USAGE
@@ -15,7 +15,8 @@ Export rules
   except those listed in EXCLUDE (internal bookkeeping).
 * Master names that differ from CLDF names are mapped in RENAME
   (MeaningTable -> parameters.csv; FormTable.Meaning_ID -> Parameter_ID).
-* FormTable rows with a blank ID get the next free number (form-00000NNN).
+* FormTable, CognateTable and BorrowingTable rows with a blank ID get the next
+  free number (form-NNNNNNNN, cog-NNNNNNN, bor-NNNNNNN).
   IDs already present are never changed. Because the master is not modified,
   paste the printed new IDs back into the master once you publish, so that
   they stay fixed.
@@ -36,14 +37,17 @@ if len(sys.argv) >= 3:
 
 # sheet -> (output file, columns to leave out, {master name: CLDF name})
 TABLES = [
-    ("LanguageTable",   "languages.csv",     {"Citation_Policy_Notes", "Sources_acquired", "Data_extracted", "Lexemes_collected"}, {}),
+    ("LanguageTable",   "languages.csv",     {"Citation_Policy_Notes", "Sources_acquired", "Data_extracted", "Data_imported", "Lexemes_collected"}, {}),
     ("MeaningTable",    "parameters.csv",    {"Link_count"}, {}),
     ("FormTable",       "forms.csv",         set(), {"Meaning_ID": "Parameter_ID"}),
-    ("CognateTable",    "cognates.csv",      set(), {}),
-    ("CognatesetTable", "cognatesets.csv",   set(), {}),
+    # Language_ID and Root_Segments are lookup helpers for reading the sheet by eye
+    ("CognateTable",    "cognates.csv",      {"Language_ID", "Root_Segments"}, {}),
+    ("CognatesetTable", "cognatesets.csv",   {"Aligned_Forms"}, {}),
+    ("BorrowingTable",  "borrowings.csv",    {"Target_Language", "Target_Form_Root", "Source_Form_Root"}, {}),
     ("OrthoRegistry",   "orthographies.csv", set(), {}),
 ]
-ID_RE = re.compile(r"^form-(\d+)$")
+# sheet -> (ID prefix, digits) for rows whose ID is blank
+AUTO_ID = {"FormTable": ("form", 8), "CognateTable": ("cog", 7), "BorrowingTable": ("bor", 7)}
 
 if not os.path.exists(SPREADSHEET): sys.exit(f"Spreadsheet not found: {SPREADSHEET}")
 if not os.path.isdir(REPO_CLDF_FOLDER): sys.exit(f"cldf folder not found: {REPO_CLDF_FOLDER}")
@@ -61,21 +65,28 @@ def read_sheet(name):
         if any(d.values()): out.append(d)
     return names, out
 
-def clean(v):  # whole numbers read back as '12.0' from float cells
+def clean(v):  # whole numbers read back as '12.0' from float cells; booleans as CLDF expects
+    if v in ("True", "False"): return v.lower()
     return v[:-2] if re.fullmatch(r"-?\d+\.0", v) else v
 
 for sheet, fname, exclude, rename in TABLES:
     names, rows = read_sheet(sheet)
     cols = [c for c in names if c not in exclude]
-    if sheet == "FormTable":
-        used = [int(m.group(1)) for r in rows if (m := ID_RE.match(r["ID"]))]
+    if sheet == "MeaningTable":  # retired IDs are kept in the master (blank Name) but not exported
+        retired = [r["ID"] for r in rows if not r["Name"]]
+        rows = [r for r in rows if r["Name"]]
+        if retired: print(f"  [skipped {len(retired)} retired meaning IDs: {', '.join(retired)}]")
+    if sheet in AUTO_ID:
+        prefix, width = AUTO_ID[sheet]
+        id_re = re.compile(rf"^{prefix}-(\d+)$")
+        used = [int(m.group(1)) for r in rows if (m := id_re.match(r["ID"]))]
         nxt, new_ids = (max(used) if used else 0) + 1, []
         for r in rows:
             if not r["ID"]:
-                r["ID"] = f"form-{nxt:08d}"; new_ids.append(r["ID"]); nxt += 1
-        if new_ids: print(f"  [{len(new_ids)} FormTable rows had no ID: assigned {new_ids[0]} .. {new_ids[-1]}]")
+                r["ID"] = f"{prefix}-{nxt:0{width}d}"; new_ids.append(r["ID"]); nxt += 1
+        if new_ids: print(f"  [{len(new_ids)} {sheet} rows had no ID: assigned {new_ids[0]} .. {new_ids[-1]}]")
         ids = [r["ID"] for r in rows]
-        assert len(ids) == len(set(ids)), "duplicate FormTable IDs"
+        assert len(ids) == len(set(ids)), f"duplicate {sheet} IDs"
     if sheet == "LanguageTable" and "Macroarea" not in cols:
         cols.insert(cols.index("Family"), "Macroarea")
         for r in rows: r["Macroarea"] = "Africa"

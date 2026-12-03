@@ -243,6 +243,11 @@
             "required": true
           },
           {
+            "name": "Lexeme_ID",
+            "datatype": "string",
+            "dc:description": "Groups rows that record the same lexeme (e.g. variants or one form linked to several meanings). Not yet populated."
+          },
+          {
             "name": "Parameter_ID",
             "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference",
             "required": true
@@ -284,9 +289,29 @@
             "dc:description": "Plural exactly as spelled in the source."
           },
           {
+            "name": "Singular_Form",
+            "datatype": "string",
+            "dc:description": "Recorded singular (IPA-normalised) where the headword is plural or collective."
+          },
+          {
+            "name": "Source_Singular",
+            "datatype": "string",
+            "dc:description": "Singular exactly as spelled in the source."
+          },
+          {
             "name": "Part_Of_Speech",
             "datatype": "string",
-            "dc:description": "Part of speech (standard codes, e.g. N, V, Adv, Conj.sub)."
+            "dc:description": "Part of speech from EALex's small controlled vocabulary (e.g. N, V, ADV, CONJ.SUB). Verbatim source labels are in Source_POS. Not yet filled for every language."
+          },
+          {
+            "name": "Source_POS",
+            "datatype": "string",
+            "dc:description": "Part-of-speech label exactly as given in the source."
+          },
+          {
+            "name": "POS_Subcategory",
+            "datatype": "string",
+            "dc:description": "Subclass of Part_Of_Speech (e.g. transitivity), where recorded."
           },
           {
             "name": "Source_Gloss",
@@ -298,24 +323,11 @@
             "datatype": "string"
           },
           {
+            "name": "Dialect",
+            "datatype": "string"
+          },
+          {
             "name": "Loan",
-            "datatype": "string"
-          },
-          {
-            "name": "LoanSource_Language",
-            "datatype": "string"
-          },
-          {
-            "name": "LoanSource_Form_ID",
-            "datatype": "string",
-            "dc:description": "ID of the donor form in this table, when the donor is also attested."
-          },
-          {
-            "name": "Cognate_ID",
-            "datatype": "string"
-          },
-          {
-            "name": "Cognate_Set_ID",
             "datatype": "string"
           },
           {
@@ -328,24 +340,12 @@
             "name": "Data_Source_Type",
             "datatype": {
               "base": "string",
-              "format": "published|direct_contribution|"
+              "format": "published|direct contribution|grey literature|"
             },
-            "dc:description": "How this datum reached EALex: 'published' for forms extracted from a published source listed in SourceTable, or 'direct_contribution' for forms submitted directly by a linguist or fieldworker. Distinguishes the two data streams described in the project's Ethics Statement."
+            "dc:description": "How this datum reached EALex: 'published' (formally published source in SourceTable), 'grey literature' (widely circulated but informally published material, e.g. PDFs), or 'direct contribution' (submitted directly by a linguist or fieldworker). Distinguishes the data streams described in the project's Ethics Statement."
           },
           {
             "name": "Source_Page",
-            "datatype": "string"
-          },
-          {
-            "name": "Elicitation_Context",
-            "datatype": "string"
-          },
-          {
-            "name": "Collector",
-            "datatype": "string"
-          },
-          {
-            "name": "Collection_Date",
             "datatype": "string"
           }
         ],
@@ -367,17 +367,6 @@
             ],
             "reference": {
               "resource": "parameters.csv",
-              "columnReference": [
-                "ID"
-              ]
-            }
-          },
-          {
-            "columnReference": [
-              "LoanSource_Form_ID"
-            ],
-            "reference": {
-              "resource": "forms.csv",
               "columnReference": [
                 "ID"
               ]
@@ -418,6 +407,14 @@
             "separator": ";"
           },
           {
+            "name": "Transmission",
+            "datatype": {
+              "base": "string",
+              "format": "inherited|borrowed|unknown|"
+            },
+            "dc:description": "How the form came to reflect the cognate set's etymon. EALex cognate sets group all reflexes of one etymon, whatever the route (see SCHEMA.md)."
+          },
+          {
             "name": "Alignment",
             "datatype": "string"
           },
@@ -427,7 +424,10 @@
           },
           {
             "name": "Doubt",
-            "datatype": "string"
+            "datatype": {
+              "base": "boolean",
+              "format": "true|false"
+            }
           },
           {
             "name": "Comment",
@@ -483,16 +483,87 @@
             "datatype": "string"
           },
           {
-            "name": "Proto_Form",
+            "name": "Comment",
             "datatype": "string"
+          }
+        ]
+      }
+    },
+    {
+      "url": "borrowings.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#BorrowingTable",
+      "dc:description": "Loanwords: each row links a borrowed form to its donor. The donor form is given when it is also in forms.csv; otherwise only the donor language, if known.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "datatype": {
+              "base": "string",
+              "format": "[a-zA-Z0-9_\\-]+"
+            },
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+            "required": true
           },
           {
-            "name": "Proto_Language",
-            "datatype": "string"
+            "name": "Target_Form_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#targetFormReference",
+            "required": true,
+            "dc:description": "The borrowed form."
+          },
+          {
+            "name": "Source_Form_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#sourceFormReference",
+            "dc:description": "The donor form, when attested in forms.csv."
+          },
+          {
+            "name": "Source_Language",
+            "datatype": "string",
+            "dc:description": "Donor language (LanguageTable ID or Glottolog code), when known."
+          },
+          {
+            "name": "Doubt",
+            "datatype": {
+              "base": "boolean",
+              "format": "true|false"
+            }
           },
           {
             "name": "Comment",
-            "datatype": "string"
+            "datatype": "string",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment"
+          },
+          {
+            "name": "Source",
+            "datatype": "string",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
+            "separator": ";"
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "columnReference": [
+              "Target_Form_ID"
+            ],
+            "reference": {
+              "resource": "forms.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "columnReference": [
+              "Source_Form_ID"
+            ],
+            "reference": {
+              "resource": "forms.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
           }
         ]
       }
@@ -559,5 +630,5 @@
       }
     }
   ],
-  "sources": "sources.bib"
+  "dc:source": "sources.bib"
 }
