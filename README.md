@@ -39,9 +39,10 @@ The `cldf/` folder contains:
 | `languages.csv` | The 446 languages with Glottocodes, ISO codes, coordinates, family classifications, country assignments, and AES endangerment ratings |
 | `parameters.csv` | The meaning registry (called `MeaningTable` in the master spreadsheet; CLDF calls these parameters), with Concepticon IDs and semantic domains where applicable, and `Broader_ID` links from specific to more general meanings |
 | `forms.csv` | Attested lexical forms with their roots, morphological analysis, plurals, segmentations, and source provenance |
-| `cognates.csv` / `cognatesets.csv` | Cognate codings (empty so far; populated as comparative work proceeds) |
+| `cognates.csv` / `cognatesets.csv` | Cognate codings: 296 Ik–Soo cognate sets so far, with segment slices and alignments |
+| `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
 | `orthographies.csv` | A registry of orthographic systems and transliteration conventions used in source materials |
-| `sources.bib` | A bibliographic register of 475 sources |
+| `sources.bib` | The 20 sources that EALex data currently draw on |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |
 
 A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
@@ -50,13 +51,14 @@ Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under
 
 ## Project status
 
-EALex is in the **early data phase**. The schema redesign and the first import, the Ik language (5,391 forms from Schrock 2017), are complete. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
+EALex is in the **early data phase**. The first two languages are in: Ik (5,446 forms, mainly from Schrock 2017) and Soo (1,656 forms, from Bernd Heine's materials), with a first set of Ik–Soo cognates and Ik loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
 
 Active work:
 
-1. Imports of the other two Kuliak languages, Nyang'i and Soo, with permission from the data's compilers
-2. Concepticon mapping pass for the comparative-anchor layer
-3. Systematic source acquisition and lexical data harvesting, language by language
+1. Kuliak: Nyang'i data, when available, and continued Ik–Soo cognate work
+2. Southern Nilotic: Sengwer, then Pokoot and Datooga, as permissions allow
+3. Concepticon mapping pass for the comparative-anchor layer
+4. Systematic source acquisition and lexical data harvesting, language by language
 
 ## Contributing
 
