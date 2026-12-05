@@ -22,6 +22,13 @@ Export rules
   they stay fixed.
 * Cached formula values are exported (open and save the master in Excel or
   LibreOffice first, so the values are current).
+* Release filter: only data from sources whose SourceTable Permission_Status
+  is in RELEASABLE ('granted', 'not_required') is exported. A blank status
+  counts as not releasable. Withheld: forms whose Source is not releasable;
+  cognates and borrowings whose own Source is not releasable or whose form
+  was withheld (a withheld donor form is only unlinked); cognate sets left
+  with no members; sources.bib entries for non-releasable sources.
+  IDs are still assigned to withheld rows, so numbering never collides.
 """
 import csv, os, re, sys
 
@@ -65,6 +72,42 @@ def read_sheet(name):
         if any(d.values()): out.append(d)
     return names, out
 
+# ── release filter ────────────────────────────────────────────────────────────
+RELEASABLE = {"granted", "not_required"}
+_, _sources = read_sheet("SourceTable")
+cleared = {r["ID"] for r in _sources if r.get("Permission_Status", "").lower() in RELEASABLE}
+
+def releasable(source_field):  # all listed sources must be cleared; no source = withheld
+    refs = [re.sub(r"\[.*?\]", "", s).strip() for s in source_field.split(";") if s.strip()]
+    return bool(refs) and all(s in cleared for s in refs)
+
+released_forms, live_sets = set(), set()
+
+def release_filter(sheet, rows):
+    kept = rows
+    if sheet == "FormTable":
+        kept = [r for r in rows if releasable(r.get("Source", ""))]
+        released_forms.update(r["ID"] for r in kept)
+        by_src = {}
+        for r in rows:
+            if r["ID"] not in released_forms:
+                by_src[r.get("Source") or "(no source)"] = by_src.get(r.get("Source") or "(no source)", 0) + 1
+        for s, n in sorted(by_src.items()):
+            print(f"  [withheld {n} forms from {s}]")
+    elif sheet == "CognateTable":
+        kept = [r for r in rows if r["Form_ID"] in released_forms and releasable(r.get("Source", ""))]
+        live_sets.update(r["Cognateset_ID"] for r in kept)
+    elif sheet == "CognatesetTable":
+        kept = [r for r in rows if r["ID"] in live_sets]
+    elif sheet == "BorrowingTable":
+        kept = [r for r in rows if r["Target_Form_ID"] in released_forms and releasable(r.get("Source", ""))]
+        for r in kept:
+            if r.get("Source_Form_ID") and r["Source_Form_ID"] not in released_forms:
+                r["Source_Form_ID"] = ""
+    if sheet != "FormTable" and len(kept) < len(rows):
+        print(f"  [withheld {len(rows) - len(kept)} {sheet} rows]")
+    return kept
+
 def clean(v):  # whole numbers read back as '12.0' from float cells; booleans as CLDF expects
     if v in ("True", "False"): return v.lower()
     return v[:-2] if re.fullmatch(r"-?\d+\.0", v) else v
@@ -87,6 +130,7 @@ for sheet, fname, exclude, rename in TABLES:
         if new_ids: print(f"  [{len(new_ids)} {sheet} rows had no ID: assigned {new_ids[0]} .. {new_ids[-1]}]")
         ids = [r["ID"] for r in rows]
         assert len(ids) == len(set(ids)), f"duplicate {sheet} IDs"
+    rows = release_filter(sheet, rows)
     if sheet == "LanguageTable" and "Macroarea" not in cols:
         cols.insert(cols.index("Family"), "Macroarea")
         for r in rows: r["Macroarea"] = "Africa"
@@ -101,7 +145,7 @@ _, sources = read_sheet("SourceTable")
 esc = lambda s: s.replace("{", "\\{").replace("}", "\\}").replace("&", "\\&")
 bib = []
 for r in sources:
-    if not r.get("ID"): continue
+    if not r.get("ID") or r["ID"] not in cleared: continue
     if r.get("Author"): r["Author"] = re.sub(r"\s*;\s*", " and ", r["Author"])  # BibTeX name separator
     fields = [f"  {b} = {{{esc(r[a])}}}" for a, b in [
         ("Author","author"),("Year","year"),("Title","title"),("Publisher","publisher"),
