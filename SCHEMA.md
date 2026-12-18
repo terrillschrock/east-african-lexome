@@ -383,7 +383,7 @@ A registry of orthographic systems used across the languages. Each orthography r
 Some master sheets exist only for running the project and are never published:
 
 - **PeopleTable** — people involved in EALex (contributors, permission contacts, community contacts), with contact details such as phone numbers and email addresses. It is private. It stays in the master, is never exported, and the master itself is never published or shared. Public credit for contributors goes in the release notes, CITATION.cff and source records, by name only.
-- **POSTable**, **MorphLabelTable** — the part-of-speech crosswalk and the morphological-label glossary.
+- **POSTable** — the part-of-speech crosswalk from each source's labels to `Part_Of_Speech`.
 - **Dashboard**, **Language_Summary**, **README** — working views of the master.
 
 The export script reads only the sheets it is told to export. As a safeguard, it also refuses to run if PeopleTable is ever added to the export, if an exported column looks like contact data, or if an email address or any of PeopleTable's phone numbers or emails would appear in the output.
