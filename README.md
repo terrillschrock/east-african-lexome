@@ -77,7 +77,7 @@ To contribute:
 1. Email **terrill.schrock@gmail.com** with a brief description of what you'd like to contribute (e.g., "wordlist for [language]" or "regional concept additions in domain X")
 2. The project lead will respond with the appropriate template spreadsheet
 3. Complete the spreadsheet and email it back
-4. Contributions are integrated into the master dataset and acknowledged in the project's release notes, with named-contributor anchor tags preserving attribution in the data itself
+4. Contributions are integrated into the master dataset and acknowledged in the project's release notes and in the data itself, through a source record in the contributor's name
 
 Researchers working on poorly-documented languages in scope of EALex (particularly in Sudan, South Sudan, and the smaller Kordofanian and Surmic groups) are especially encouraged to reach out — the SourceTable already documents where the documentation gaps are most acute, and EALex aims not just to be a data repository but a research roadmap.
 
