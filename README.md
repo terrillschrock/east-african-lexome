@@ -24,6 +24,8 @@ A separate `MeaningRelations` table records explicit semantic relationships betw
 
 For the full data model, see [SCHEMA.md](SCHEMA.md).
 
+The public files contain only data cleared for publication. The master spreadsheet they are generated from also holds private working material, including contact details of people involved in the project, which is never published (see [ETHICS.md](ETHICS.md)).
+
 ## Goal
 
 The project's working target is **one million attested lexical roots and stems** — an average of roughly 2,400 entries per language, though some languages will contribute many more (the project lead's own Ik dictionary, the first language imported, contributes more than 5,000 forms) and others far fewer.
@@ -37,12 +39,13 @@ The `cldf/` folder contains:
 | File | Contents |
 |---|---|
 | `languages.csv` | The 446 languages with Glottocodes, ISO codes, coordinates, family classifications, country assignments, and AES endangerment ratings |
+| `languagenodes.csv` | The Glottolog families and subfamilies above those languages, used for loan donors known only to a group |
 | `parameters.csv` | The meaning registry (called `MeaningTable` in the master spreadsheet; CLDF calls these parameters), with Concepticon IDs and semantic domains where applicable, and `Broader_ID` links from specific to more general meanings |
-| `forms.csv` | Attested lexical forms with their roots, morphological analysis, plurals, segmentations, and source provenance |
-| `cognates.csv` / `cognatesets.csv` | Cognate codings: 296 Ik–Soo cognate sets so far, with segment slices and alignments |
+| `forms.csv` | Attested lexical forms with their roots (grouped by `Root_ID`), morphological analysis, plurals, segmentations, and source provenance |
+| `cognates.csv` / `cognatesets.csv` | Cognate codings: 501 Kuliak cognate sets so far (1,328 root-level judgments), with segment slices and alignments |
 | `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
 | `orthographies.csv` | A registry of orthographic systems and transliteration conventions used in source materials |
-| `sources.bib` | The 20 sources that EALex data currently draw on |
+| `sources.bib` | The sources cleared for publication (openly licensed, or used with the rights holder's permission) |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |
 
 A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
@@ -51,12 +54,12 @@ Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under
 
 ## Project status
 
-EALex is in the **early data phase**. The first two languages are in: Ik (5,446 forms, mainly from Schrock 2017) and Soo (1,656 forms, from Bernd Heine's materials), with a first set of Ik–Soo cognates and Ik loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
+EALex is in the **early data phase**. The three Kuliak languages are in: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
 
 Active work:
 
-1. Kuliak: Nyang'i data, when available, and continued Ik–Soo cognate work
-2. Southern Nilotic: Sengwer, then Pokoot and Datooga, as permissions allow
+1. Kuliak: first DOI release, and continued cognate and loan work
+2. Southern Nilotic: Pokoot and Datooga, as permissions allow; openly licensed dictionaries from elsewhere in the region (e.g. Ruuli, Beja, Moro)
 3. Concepticon mapping pass for the comparative-anchor layer
 4. Systematic source acquisition and lexical data harvesting, language by language
 

@@ -139,6 +139,64 @@
       }
     },
     {
+      "url": "languagenodes.csv",
+      "dc:description": "Glottolog family and subfamily nodes above the languages in languages.csv (Glottolog CLDF v5.3). Used as donor-language values in borrowings.csv when the donor is known only to a group.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "datatype": {
+              "base": "string",
+              "format": "[a-zA-Z0-9_\\-]+"
+            },
+            "required": true
+          },
+          {
+            "name": "Name",
+            "datatype": "string"
+          },
+          {
+            "name": "Glottocode",
+            "datatype": {
+              "base": "string",
+              "format": "[a-z0-9]{4}[1-9][0-9]{3}"
+            }
+          },
+          {
+            "name": "Level",
+            "datatype": {
+              "base": "string",
+              "format": "family|subfamily"
+            }
+          },
+          {
+            "name": "Parent_ID",
+            "datatype": "string"
+          },
+          {
+            "name": "Comment",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "columnReference": [
+              "Parent_ID"
+            ],
+            "reference": {
+              "resource": "languagenodes.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
       "url": "parameters.csv",
       "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
       "tableSchema": {
@@ -176,11 +234,6 @@
           {
             "name": "Concepticon_Gloss",
             "datatype": "string"
-          },
-          {
-            "name": "Concepticon_Mapping_Notes",
-            "datatype": "string",
-            "dc:description": "Notes on the mapping to Concepticon."
           },
           {
             "name": "Semantic_Field",
@@ -243,16 +296,6 @@
             "required": true
           },
           {
-            "name": "Lexeme_ID",
-            "datatype": "string",
-            "dc:description": "Groups rows that record the same lexeme (e.g. variants or one form linked to several meanings). Not yet populated."
-          },
-          {
-            "name": "Parameter_ID",
-            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference",
-            "required": true
-          },
-          {
             "name": "Form",
             "datatype": "string",
             "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#form",
@@ -266,6 +309,14 @@
             "name": "Morphological_Analysis",
             "datatype": "string",
             "dc:description": "Morpheme-level analysis of the form (label inventory in SCHEMA.md)."
+          },
+          {
+            "name": "Root_ID",
+            "datatype": {
+              "base": "string",
+              "format": "root-[0-9]{8}"
+            },
+            "dc:description": "Groups forms of the same language that share a root (same Root); cognate judgments are made on roots"
           },
           {
             "name": "Root",
@@ -314,6 +365,11 @@
             "dc:description": "Subclass of Part_Of_Speech (e.g. transitivity), where recorded."
           },
           {
+            "name": "Parameter_ID",
+            "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference",
+            "required": true
+          },
+          {
             "name": "Source_Gloss",
             "datatype": "string",
             "dc:description": "Gloss as given in the source."
@@ -328,21 +384,13 @@
           },
           {
             "name": "Loan",
-            "datatype": "string"
+            "datatype": "boolean"
           },
           {
             "name": "Source",
             "datatype": "string",
             "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
             "separator": ";"
-          },
-          {
-            "name": "Data_Source_Type",
-            "datatype": {
-              "base": "string",
-              "format": "published|direct contribution|grey literature|"
-            },
-            "dc:description": "How this datum reached EALex: 'published' (formally published source in SourceTable), 'grey literature' (widely circulated but informally published material, e.g. PDFs), or 'direct contribution' (submitted directly by a linguist or fieldworker). Distinguishes the data streams described in the project's Ethics Statement."
           },
           {
             "name": "Source_Page",
@@ -400,6 +448,16 @@
             "required": true
           },
           {
+            "name": "Root_ID",
+            "datatype": "string",
+            "dc:description": "Root the cognate judgment was made on (see forms.csv Root_ID)"
+          },
+          {
+            "name": "Judgment_ID",
+            "datatype": "string",
+            "dc:description": "ID of the root-level judgment in the master CognateTable; one judgment yields one row per form of the root"
+          },
+          {
             "name": "Segment_Slice",
             "datatype": "string",
             "dc:description": "Slice of the form's segments belonging to the cognate (CLDF segmentSlice).",
@@ -424,10 +482,7 @@
           },
           {
             "name": "Doubt",
-            "datatype": {
-              "base": "boolean",
-              "format": "true|false"
-            }
+            "datatype": "boolean"
           },
           {
             "name": "Comment",
@@ -518,7 +573,7 @@
           {
             "name": "Source_Language",
             "datatype": "string",
-            "dc:description": "Donor language (LanguageTable ID or Glottolog code), when known."
+            "dc:description": "Donor language (languages.csv ID) or donor group (languagenodes.csv ID), when known"
           },
           {
             "name": "Doubt",
