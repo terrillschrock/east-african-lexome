@@ -29,6 +29,7 @@ A quick guide to every exported column that is EALex-specific or easy to misread
 | cognatesets.csv | Description | Short lowercase label for the set's core meaning |
 | borrowings.csv | Target_Form_ID / Source_Form_ID | Borrowed form / donor form (when the donor is in EALex) |
 | | Source_Language | Donor when known: a `languages.csv` ID, or a `languagenodes.csv` ID when the donor is known only to a group |
+| morphlabels.csv | ID, Language_ID, Label, Name, Description, Notes | Every label used in `Morphological_Analysis`, per language: `Name` and `Description` are the label's general meaning, `Notes` its use in that language |
 | languagenodes.csv | ID, Level, Parent_ID | Glottolog v5.3 family/subfamily nodes (`lexome_xxxx-nd`) above the languages in scope |
 | sources.bib | `note` | Language/region covered, source type, data stream (`published`, `grey literature`, `direct contribution`), license, comment |
 
@@ -38,7 +39,7 @@ A quick guide to every exported column that is EALex-specific or easy to misread
 
 ## Language conventions
 
-**Ik.** Form, Root, Plural_Form and Segments are in IPA with mid pitch written as low (it is low before high); only `Source_Form` and `Source_Plural` keep Schrock (2017) spelling. Labialized and palatalized consonants are segmented as C + `w`/`j`, except `ɦʲ`. The rhotic is written `r` (Schrock 2014's flap `ɾ` varies freely with a trill). Morphological labels: [IK_MORPHOLOGICAL_ANALYSIS.md](IK_MORPHOLOGICAL_ANALYSIS.md).
+**Ik.** Form, Root, Plural_Form and Segments are in IPA with mid pitch written as low (it is low before high); only `Source_Form` and `Source_Plural` keep Schrock (2017) spelling. Labialized and palatalized consonants are segmented as C + `w`/`j`, except `ɦʲ`. The rhotic is written `r` (Schrock 2014's flap `ɾ` varies freely with a trill). Morphological labels: `morphlabels.csv`.
 
 **Soo.** Forms come mainly from Heine (1987, 1988), with a few from Heine (1999) and Heine & Carlin (2010). Heine's orthography writes plain stops as capitals (B, D, G) and implosives as lowercase (b, d, g); EALex's IPA columns render these as b d ɡ and ɓ ɗ ɠ. Heine & Carlin (2010) swaps the two series throughout, and was corrected accordingly. `Source_*` columns keep the source spelling, including its tone marking as printed; IPA columns mark every unmarked vowel as low. Heine (2010) forms carry no tone. Segments split C + `w`/`j` as for Ik.
 

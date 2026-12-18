@@ -15,6 +15,7 @@ What it does:
 - **Cognates.** The master's CognateTable links roots (`Root_ID`). Each judgment is exported once per form with that Root_ID, with ID `<judgment ID>-<n>` and extra columns `Root_ID` and `Judgment_ID`.
 - Skips retired meanings (MeaningTable rows with a blank Name).
 - Writes `True`/`False` cells as CLDF `true`/`false`.
+- Writes `morphlabels.csv` from `MorphLabelTable`, one row per language and label, joining the per-language block (`Language_ID`, `Label`, `Notes`) to the master label list (`Name`, `Description`). The `Count` columns are not exported.
 - Writes `sources.bib` from `SourceTable` (multiple authors separated by `;` become BibTeX `and`).
 - Gives any FormTable, CognateTable or BorrowingTable row with a blank ID the next free `form-NNNNNNNN`, `cog-NNNNNNN` or `bor-NNNNNNN`. Existing IDs are never changed. The master itself is not modified, so paste the printed IDs back into the master when you publish.
 - Reads cached formula values: download the master from Google Sheets as .xlsx (or open and save it in Excel/LibreOffice) first.
