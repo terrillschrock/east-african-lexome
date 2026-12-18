@@ -26,6 +26,14 @@ For data contributed directly by linguists, EALex additionally commits to:
 - **Distinction between data streams.** The dataset records whether each form was extracted from a published source or contributed directly, so that downstream researchers can trace data lineage.
 - **Responsibility for unpublished material.** Because direct contributions involve previously unpublished data, EALex takes special care to honor takedown and correction requests promptly, recognizing that the relationships between contributing linguists and the communities they work with are ongoing.
 
+## Personal information about people involved
+
+EALex keeps a private record of the people involved in the project: contributing linguists, rights holders and the contacts who help secure permissions, and community contacts. That record holds contact details (phone numbers, email addresses, preferred means of contact) and is used only to run the project.
+
+- **It is never published.** It lives in a private sheet of the master spreadsheet, which is not shared, and is excluded from every public export. The export script refuses to run if contact data would reach the published files.
+- **Credit is separate from contact details.** People are credited publicly by name, in the release notes, the citation file and the source records, as they prefer, and never with their contact details.
+- **Removal on request.** Anyone may ask to have their details corrected or deleted from the private record, using the process below.
+
 ## AI involvement in data work
 
 EALex is being assembled with substantive assistance from a large language model (Anthropic's Claude) acting as a sustained collaborator. The model's role goes beyond drafting documentation and includes participation in data-level work: helping organize and structure source bibliographies, assisting with the semantic domain tagging of incoming forms during imports, generating candidate analyses of citation forms into roots for maintainer review, and stress-testing methodological decisions through dialogue. This is a more substantive AI involvement than is typical in linguistic dataset projects, and EALex acknowledges it explicitly here rather than letting it sit unremarked.
@@ -70,4 +78,4 @@ The statement is offered in the spirit of methodological transparency and good-f
 
 ---
 
-*Last updated: May 2026*
+*Last updated: December 2026*

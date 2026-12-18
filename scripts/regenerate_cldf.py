@@ -1,5 +1,5 @@
 """
-EALex CLDF Regeneration Script (v3, December 2026)
+EALex CLDF Regeneration Script (v4, December 2026)
 ===================================================
 Reads the master spreadsheet and writes CLDF-format files to the cldf/ folder.
 
@@ -11,17 +11,33 @@ USAGE
 
 Export rules
 ------------
-* Every column with a header in a master sheet is exported, in sheet order,
-  except those listed in EXCLUDE (internal bookkeeping).
-* Master names that differ from CLDF names are mapped in RENAME
+* Only the sheets listed in TABLES (plus SourceTable, for sources.bib) are
+  read for export. Every other sheet stays in the master only.
+* Private sheets: PeopleTable (contact details of people involved in EALex)
+  and the other sheets in PRIVATE_SHEETS are never exported. The script stops
+  if one is ever added to TABLES, if an exported column looks like contact
+  data (email, phone, ...), or if any email address or any value from
+  PeopleTable's contact columns turns up anywhere in the output. Files are
+  written to a temporary folder first and only copied into cldf/ after these
+  checks pass, so a failed check leaves cldf/ untouched.
+* Every column with a header in an exported sheet is exported, in sheet
+  order, except those listed as excluded in TABLES (internal bookkeeping and
+  look-up helpers). Duplicate headers stop the script.
+* Master names that differ from CLDF names are mapped in TABLES
   (MeaningTable -> parameters.csv; FormTable.Meaning_ID -> Parameter_ID).
 * FormTable, CognateTable and BorrowingTable rows with a blank ID get the next
   free number (form-NNNNNNNN, cog-NNNNNNN, bor-NNNNNNN).
   IDs already present are never changed. Because the master is not modified,
   paste the printed new IDs back into the master once you publish, so that
   they stay fixed.
+* Cognates: the master's CognateTable links roots (Root_ID), not forms, so
+  that a cognate judgment covers the whole semantic range of a root. On export
+  each judgment is expanded to one cognates.csv row per form with that
+  Root_ID, ordered by Form_ID. The exported ID is the judgment's ID plus a
+  running number (cog-0000001-1, cog-0000001-2, ...); Root_ID and
+  Judgment_ID are exported too.
 * Cached formula values are exported (open and save the master in Excel or
-  LibreOffice first, so the values are current).
+  LibreOffice first, or download it from Google Sheets as .xlsx).
 * Release filter: only data from sources whose SourceTable Permission_Status
   is in RELEASABLE ('granted', 'not_required') is exported. A blank status
   counts as not releasable. Withheld: forms whose Source is not releasable;
@@ -30,7 +46,7 @@ Export rules
   with no members; sources.bib entries for non-releasable sources.
   IDs are still assigned to withheld rows, so numbering never collides.
 """
-import csv, os, re, sys
+import csv, os, re, shutil, sys, tempfile
 
 try:
     from openpyxl import load_workbook
@@ -42,19 +58,30 @@ REPO_CLDF_FOLDER = os.path.expanduser("~/Documents/GitHub/east-african-lexome/cl
 if len(sys.argv) >= 3:
     SPREADSHEET, REPO_CLDF_FOLDER = sys.argv[1], sys.argv[2]
 
+# Sheets that must never be exported, whatever else changes.
+PRIVATE_SHEETS = {"PeopleTable"}
+# An exported column whose header matches this is treated as contact data.
+CONTACT_HEADER = re.compile(r"e-?mail|phone|whats\s*app|contact|active_medium|street|postal", re.I)
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+
 # sheet -> (output file, columns to leave out, {master name: CLDF name})
 TABLES = [
-    ("LanguageTable",   "languages.csv",     {"Citation_Policy_Notes", "Sources_acquired", "Data_extracted", "Data_imported", "Lexemes_collected"}, {}),
-    ("MeaningTable",    "parameters.csv",    {"Link_count"}, {}),
-    ("FormTable",       "forms.csv",         set(), {"Meaning_ID": "Parameter_ID"}),
-    # Language_ID and Root_Segments are lookup helpers for reading the sheet by eye
-    ("CognateTable",    "cognates.csv",      {"Language_ID", "Root_Segments"}, {}),
-    ("CognatesetTable", "cognatesets.csv",   {"Aligned_Forms"}, {}),
-    ("BorrowingTable",  "borrowings.csv",    {"Target_Language", "Target_Form_Root", "Source_Form_Root"}, {}),
-    ("OrthoRegistry",   "orthographies.csv", set(), {}),
+    ("LanguageTable",     "languages.csv",     {"Citation_Policy_Notes", "Sources_acquired", "Data_extracted", "Data_imported",
+                                                "Lexemes_collected", "Forms_collected", "Roots_collected"}, {}),
+    ("LanguagenodeTable", "languagenodes.csv", set(), {}),
+    ("MeaningTable",      "parameters.csv",    {"Link_count"}, {}),
+    ("FormTable",         "forms.csv",         set(), {"Meaning_ID": "Parameter_ID"}),
+    # Language_ID, Set_Description and Root_Segments are look-up helpers for reading the sheet by eye
+    ("CognateTable",      "cognates.csv",      {"Language_ID", "Set_Description", "Root_Segments"}, {}),
+    ("CognatesetTable",   "cognatesets.csv",   {"Aligned_Forms"}, {}),
+    ("BorrowingTable",    "borrowings.csv",    {"Target_Language", "Target_Form_Root", "Source_Form_Root"}, {}),
+    ("OrthoRegistry",     "orthographies.csv", set(), {}),
 ]
 # sheet -> (ID prefix, digits) for rows whose ID is blank
 AUTO_ID = {"FormTable": ("form", 8), "CognateTable": ("cog", 7), "BorrowingTable": ("bor", 7)}
+
+leaked = PRIVATE_SHEETS & {t[0] for t in TABLES}
+if leaked: sys.exit(f"STOP: private sheet(s) {sorted(leaked)} listed for export. Remove from TABLES.")
 
 if not os.path.exists(SPREADSHEET): sys.exit(f"Spreadsheet not found: {SPREADSHEET}")
 if not os.path.isdir(REPO_CLDF_FOLDER): sys.exit(f"cldf folder not found: {REPO_CLDF_FOLDER}")
@@ -66,11 +93,32 @@ def read_sheet(name):
     header = next(rows)
     keep = [i for i, h in enumerate(header) if h not in (None, "")]
     names = [str(header[i]).strip() for i in keep]
+    dupes = sorted({n for n in names if names.count(n) > 1})
+    if dupes: sys.exit(f"STOP: {name} has duplicate column headers {dupes}. Rename them in the master.")
     out = []
     for r in rows:
         d = {n: ("" if i >= len(r) or r[i] is None else str(r[i]).strip()) for n, i in zip(names, keep)}
         if any(d.values()): out.append(d)
     return names, out
+
+# Contact values from private sheets, used only to check that none reaches the output.
+private_values = set()
+for sheet in PRIVATE_SHEETS & set(wb.sheetnames):
+    names, rows = read_sheet(sheet)
+    for r in rows:
+        for c in names:
+            v = r.get(c, "")
+            if CONTACT_HEADER.search(c) and len(re.sub(r"\D", "", v)) >= 6 or EMAIL.search(v):
+                private_values.add(v)
+
+def check_private(label, cols, rows):
+    bad = [c for c in cols if CONTACT_HEADER.search(c)]
+    if bad: sys.exit(f"STOP: {label} would export contact-like column(s) {bad}. Nothing was written to cldf/.")
+    for r in rows:
+        for v in (r.values() if isinstance(r, dict) else r):
+            v = str(v)
+            if EMAIL.search(v) or v in private_values:
+                sys.exit(f"STOP: {label} contains contact data ({v[:3]}...). Nothing was written to cldf/.")
 
 # ── release filter ────────────────────────────────────────────────────────────
 RELEASABLE = {"granted", "not_required"}
@@ -81,13 +129,15 @@ def releasable(source_field):  # all listed sources must be cleared; no source =
     refs = [re.sub(r"\[.*?\]", "", s).strip() for s in source_field.split(";") if s.strip()]
     return bool(refs) and all(s in cleared for s in refs)
 
-released_forms, live_sets = set(), set()
+released_forms, live_sets, forms_by_root = set(), set(), {}
 
 def release_filter(sheet, rows):
     kept = rows
     if sheet == "FormTable":
         kept = [r for r in rows if releasable(r.get("Source", ""))]
         released_forms.update(r["ID"] for r in kept)
+        for r in kept:
+            if r.get("Root_ID"): forms_by_root.setdefault(r["Root_ID"], []).append(r["ID"])
         by_src = {}
         for r in rows:
             if r["ID"] not in released_forms:
@@ -108,9 +158,25 @@ def release_filter(sheet, rows):
         print(f"  [withheld {len(rows) - len(kept)} {sheet} rows]")
     return kept
 
+def expand_cognates(cols, rows):
+    """Root-level judgments -> one row per released form of the root."""
+    out, unmatched = [], []
+    for r in rows:
+        forms = sorted(forms_by_root.get(r["Root_ID"], []))
+        if not forms: unmatched.append(r["ID"]); continue
+        for k, fid in enumerate(forms, 1):
+            out.append({**r, "ID": f"{r['ID']}-{k}", "Judgment_ID": r["ID"], "Form_ID": fid})
+    if unmatched: print(f"  [{len(unmatched)} cognate judgments have no released form for their Root_ID]")
+    i = cols.index("Root_ID")
+    cols = cols[:1] + ["Form_ID"] + cols[1:i] + ["Root_ID", "Judgment_ID"] + cols[i + 1:]
+    return cols, out
+
 def clean(v):  # whole numbers read back as '12.0' from float cells; booleans as CLDF expects
     if v in ("True", "False"): return v.lower()
     return v[:-2] if re.fullmatch(r"-?\d+\.0", v) else v
+
+staging = tempfile.mkdtemp(prefix="ealex-cldf-")
+outputs = []
 
 for sheet, fname, exclude, rename in TABLES:
     names, rows = read_sheet(sheet)
@@ -119,6 +185,11 @@ for sheet, fname, exclude, rename in TABLES:
         retired = [r["ID"] for r in rows if not r["Name"]]
         rows = [r for r in rows if r["Name"]]
         if retired: print(f"  [skipped {len(retired)} retired meaning IDs: {', '.join(retired)}]")
+    if sheet not in AUTO_ID and "ID" in cols:  # e.g. a totals row under LanguageTable
+        blank = [r for r in rows if not r["ID"]]
+        if blank:
+            rows = [r for r in rows if r["ID"]]
+            print(f"  [skipped {len(blank)} {sheet} row(s) with no ID (totals or notes)]")
     if sheet in AUTO_ID:
         prefix, width = AUTO_ID[sheet]
         id_re = re.compile(rf"^{prefix}-(\d+)$")
@@ -130,14 +201,20 @@ for sheet, fname, exclude, rename in TABLES:
         if new_ids: print(f"  [{len(new_ids)} {sheet} rows had no ID: assigned {new_ids[0]} .. {new_ids[-1]}]")
         ids = [r["ID"] for r in rows]
         assert len(ids) == len(set(ids)), f"duplicate {sheet} IDs"
+    if sheet == "CognateTable" and "Form_ID" not in cols:
+        n = len(rows)
+        cols, rows = expand_cognates(cols, rows)
+        print(f"  [{n} root-level cognate judgments -> {len(rows)} form rows]")
     rows = release_filter(sheet, rows)
     if sheet == "LanguageTable" and "Macroarea" not in cols:
         cols.insert(cols.index("Family"), "Macroarea")
         for r in rows: r["Macroarea"] = "Africa"
-    with open(os.path.join(REPO_CLDF_FOLDER, fname), "w", newline="", encoding="utf-8") as f:
+    check_private(fname, cols, rows)
+    with open(os.path.join(staging, fname), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow([rename.get(c, c) for c in cols])
         for r in rows: w.writerow([clean(r.get(c, "")) for c in cols])
+    outputs.append(fname)
     print(f"  {fname:<18}{len(rows):>6} rows")
 
 # ── sources.bib ───────────────────────────────────────────────────────────────
@@ -150,9 +227,21 @@ for r in sources:
     fields = [f"  {b} = {{{esc(r[a])}}}" for a, b in [
         ("Author","author"),("Year","year"),("Title","title"),("Publisher","publisher"),
         ("Place","address"),("Journal","journal"),("Volume","volume"),("Pages","pages"),("URL","url")] if r.get(a)]
-    note = [f"{k}: {r[k]}" for k in ("Language_Covered","Region_Covered","Source_Type","License","Comment") if r.get(k)]
+    note = [f"{k}: {r[k]}" for k in ("Language_Covered","Region_Covered","Source_Type","Data_Stream","License","Comment") if r.get(k)]
     if note: fields.append(f"  note = {{{esc(' | '.join(note))}}}")
     bib.append(f"@{r.get('Type') or 'misc'}{{{r['ID']},\n" + ",\n".join(fields) + "\n}\n")
-with open(os.path.join(REPO_CLDF_FOLDER, "sources.bib"), "w", encoding="utf-8") as f:
+check_private("sources.bib", [], [bib])
+with open(os.path.join(staging, "sources.bib"), "w", encoding="utf-8") as f:
     f.write("\n".join(bib))
-print(f"  sources.bib       {len(bib):>6} entries\n\nDone. Review the diff, then commit and push.")
+outputs.append("sources.bib")
+print(f"  sources.bib       {len(bib):>6} entries")
+
+# ── final scan of everything staged, then copy into cldf/ ─────────────────────
+for fname in outputs:
+    text = open(os.path.join(staging, fname), encoding="utf-8").read()
+    if EMAIL.search(text) or any(v and v in text for v in private_values):
+        sys.exit(f"STOP: contact data found in {fname}. Nothing was written to cldf/. (Staged copy: {staging})")
+for fname in outputs:
+    shutil.copy(os.path.join(staging, fname), os.path.join(REPO_CLDF_FOLDER, fname))
+shutil.rmtree(staging)
+print("\nPrivacy checks passed. Done. Review the diff, then commit and push.")
