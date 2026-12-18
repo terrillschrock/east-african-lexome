@@ -1,0 +1,56 @@
+ID,Language_ID,Label,Name,Description,Notes
+lexome_ikkk-ug_ABST,lexome_ikkk-ug,ABST,abstractive,Nominalizer,abstractive
+lexome_ikkk-ug_AND,lexome_ikkk-ug,AND,andative,,Verbal extension
+lexome_ikkk-ug_COMPL,lexome_ikkk-ug,COMPL,completive,,Verbal extension
+lexome_ikkk-ug_INCH,lexome_ikkk-ug,INCH,inchoative,,Verbal extension
+lexome_ikkk-ug_INF.INTR,lexome_ikkk-ug,INF.INTR,intransitive infinitive,,Verb-root forms ending in n
+lexome_ikkk-ug_INF.TR,lexome_ikkk-ug,INF.TR,transitive infinitive,,Verb-root forms ending in s
+lexome_ikkk-ug_IPFV,lexome_ikkk-ug,IPFV,imperfective,,imperfective
+lexome_ikkk-ug_MID,lexome_ikkk-ug,MID,middle,,middle
+lexome_ikkk-ug_NOM,lexome_ikkk-ug,NOM,nominative,,"Replacive (replaces the final vowel of the morpheme it attaches to); always the last suffix; surfaces full, devoiced, or deleted"
+lexome_ikkk-ug_PASS,lexome_ikkk-ug,PASS,passive,,Passive: verb stem in -ɔs
+lexome_ikkk-ug_PAT,lexome_ikkk-ug,PAT,patientive,Nominalizer,Patientive nominalizer suffix
+lexome_ikkk-ug_PHYS1,lexome_ikkk-ug,PHYS1,physical attribute 1,,Physical property adjectival 1: verb stem in -dɔn
+lexome_ikkk-ug_PHYS2,lexome_ikkk-ug,PHYS2,physical attribute 2,,Physical property adjectival 2: verb stem in -mɔn
+lexome_ikkk-ug_PLUR,lexome_ikkk-ug,PLUR,pluractional,Distinct from PL (plural),Pluractional
+lexome_ikkk-ug_REAL,lexome_ikkk-ug,REAL,realis,,Realis
+lexome_ikkk-ug_RECIP,lexome_ikkk-ug,RECIP,reciprocal,,Reciprocal
+lexome_ikkk-ug_SGV,lexome_ikkk-ug,SGV,singulative,,Singulative
+lexome_ikkk-ug_STAT,lexome_ikkk-ug,STAT,stative,,Stative: verb suffix -an
+lexome_ikkk-ug_VEN,lexome_ikkk-ug,VEN,venitive,,Venitive
+lexome_ikkk-ug_root,lexome_ikkk-ug,root,root,Unanalyzable base,Unanalyzable base
+lexome_nyng-ug_1.SG.POSS,lexome_nyng-ug,1.SG.POSS,first person singular possessive,,First person possessive
+lexome_nyng-ug_2.SG.POSS,lexome_nyng-ug,2.SG.POSS,second person singular possessive,,Second person possessive
+lexome_nyng-ug_IT,lexome_nyng-ug,IT,itive,,Itive
+lexome_nyng-ug_SGV,lexome_nyng-ug,SGV,singulative,,Singulative
+lexome_nyng-ug_TT.F.SG,lexome_nyng-ug,TT.F.SG,Teso-Turkana feminine singular prefix,Borrowed Teso-Turkana gender prefix,"Borrowed Teso-Turkana gender prefix; not functional in Nyang'i, but some alternate in the plural"
+lexome_nyng-ug_TT.LOC.F,lexome_nyng-ug,TT.LOC.F,Teso-Turkana feminine locative prefix,Borrowed Teso-Turkana gender prefix,Borrowed Teso-Turkana locative/vocative gender prefix
+lexome_nyng-ug_TT.LOC.M,lexome_nyng-ug,TT.LOC.M,Teso-Turkana masculine locative prefix,Borrowed Teso-Turkana gender prefix,Borrowed Teso-Turkana locative/vocative gender prefix
+lexome_nyng-ug_TT.M.SG,lexome_nyng-ug,TT.M.SG,Teso-Turkana masculine singular prefix,Borrowed Teso-Turkana gender prefix,"Borrowed Teso-Turkana gender prefix; not functional in Nyang'i, but some alternate in the plural"
+lexome_nyng-ug_TT.N.SG,lexome_nyng-ug,TT.N.SG,Teso-Turkana neuter singular prefix,Borrowed Teso-Turkana gender prefix,"Borrowed Teso-Turkana gender prefix; not functional in Nyang'i, but some alternate in the plural"
+lexome_nyng-ug_TT.PL,lexome_nyng-ug,TT.PL,Teso-Turkana plural prefix,Borrowed Teso-Turkana gender prefix,Borrowed Teso-Turkana plural gender prefix
+lexome_nyng-ug_V,lexome_nyng-ug,V,undetermined suffix -V,Labeled by shape; function undetermined,Function not determined in Beer2017
+lexome_nyng-ug_VEN,lexome_nyng-ug,VEN,venitive,,Venitive
+lexome_nyng-ug_Vk,lexome_nyng-ug,Vk,undetermined suffix -Vk,Labeled by shape; function undetermined,Function not determined in Beer2017
+lexome_nyng-ug_Vn,lexome_nyng-ug,Vn,undetermined suffix -Vn,Labeled by shape; function undetermined,Function not determined in Beer2017
+lexome_nyng-ug_Vs,lexome_nyng-ug,Vs,undetermined suffix -Vs,Labeled by shape; function undetermined,Function not determined in Beer2017
+lexome_nyng-ug_VsV,lexome_nyng-ug,VsV,undetermined suffix -VsV,Labeled by shape; function undetermined,Function not determined in Beer2017
+lexome_nyng-ug_root,lexome_nyng-ug,root,root,Unanalyzable base,Unanalyzable base
+lexome_sooo-ug_ADJ.PL,lexome_sooo-ug,ADJ.PL,adjective plural,,Plural adjectival suffix
+lexome_sooo-ug_CAUS,lexome_sooo-ug,CAUS,causative,,Causative
+lexome_sooo-ug_COMPL,lexome_sooo-ug,COMPL,completive,,Completive: verb suffix -a
+lexome_sooo-ug_DEM.SG,lexome_sooo-ug,DEM.SG,singular demonstrative,,Singular demonstrative
+lexome_sooo-ug_DEM.SG.PRO,lexome_sooo-ug,DEM.SG.PRO,singular demonstrative pronoun,,Singular demonstrative pronoun
+lexome_sooo-ug_DUR,lexome_sooo-ug,DUR,durative,,Durative: verb suffix -es
+lexome_sooo-ug_HAB,lexome_sooo-ug,HAB,habitual,,Habitual
+lexome_sooo-ug_INTR,lexome_sooo-ug,INTR,intransitive,,Intransitive: verb suffix -os
+lexome_sooo-ug_IT,lexome_sooo-ug,IT,itive,,Itive: verb suffix -ua
+lexome_sooo-ug_LOC,lexome_sooo-ug,LOC,locative,,locative
+lexome_sooo-ug_NMLZ,lexome_sooo-ug,NMLZ,nominalizer,,nominalizer
+lexome_sooo-ug_PL,lexome_sooo-ug,PL,plural,,plural
+lexome_sooo-ug_RECIP,lexome_sooo-ug,RECIP,reciprocal,,reciprocal
+lexome_sooo-ug_SG,lexome_sooo-ug,SG,singular,,Singular: noun suffix -an
+lexome_sooo-ug_SGV,lexome_sooo-ug,SGV,singulative,,Singulative: noun suffix -at
+lexome_sooo-ug_STAT,lexome_sooo-ug,STAT,stative,,Stative: verb suffix -ug
+lexome_sooo-ug_VEN,lexome_sooo-ug,VEN,venitive,,Venitive: verb suffix -ac/-ec
+lexome_sooo-ug_root,lexome_sooo-ug,root,root,Unanalyzable base,Unanalyzable base

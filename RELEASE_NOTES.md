@@ -16,6 +16,7 @@ The first version of EALex that contains lexical data. The dataset is published 
 | Borrowings | 1,557 loanwords (Ik 1,209, Nyang'i 201, Soo 147), each with a donor language or language group |
 | Sources | 21 cleared for publication |
 | Orthographies | 6 |
+| Morphological labels | 45 labels, 55 language-specific uses |
 
 Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plural` and `Source_Singular`. Each form records its root, morphological analysis, plural or singular where recorded, and segmentation of the root.
 
@@ -25,6 +26,7 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 - Ik, Soo and Nyang'i forms imported; new meanings added for Soo and Nyang'i
 - `Root_ID` groups the forms of each root; cognate judgments are made on roots and exported once per form of the root
 - New `languagenodes.csv` (Glottolog family and subfamily nodes), used for loan donors known only to a group
+- New `morphlabels.csv`: every label used in `Morphological_Analysis`, with its meaning, per language
 - `Part_Of_Speech` reduced to 15 coarse codes and filled for every form
 - Release filter: only data from sources with permission `granted` or `not_required` is exported
 - Export script refuses to publish contact data from the private PeopleTable

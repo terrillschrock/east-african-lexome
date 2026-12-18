@@ -308,7 +308,7 @@
           {
             "name": "Morphological_Analysis",
             "datatype": "string",
-            "dc:description": "Morpheme-level analysis of the form (label inventory in SCHEMA.md)."
+            "dc:description": "Analysis of the citation form as 'root' plus labels (e.g. root-INF.INTR-NOM); labels are defined in morphlabels.csv."
           },
           {
             "name": "Root_ID",
@@ -352,7 +352,7 @@
           {
             "name": "Part_Of_Speech",
             "datatype": "string",
-            "dc:description": "Part of speech from EALex's small controlled vocabulary (e.g. N, V, ADV, CONJ.SUB). Verbatim source labels are in Source_POS. Not yet filled for every language."
+            "dc:description": "Coarse cross-linguistic part of speech, one of 15 codes: ADJ ADV COMP CONJ DEM INTER INTJ N NEG NUM PART PREP PRO QUANT V. The source's own label is in Source_POS, finer distinctions in POS_Subcategory."
           },
           {
             "name": "Source_POS",
@@ -615,6 +615,58 @@
             ],
             "reference": {
               "resource": "forms.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "url": "morphlabels.csv",
+      "dc:description": "Labels used in forms.csv Morphological_Analysis, per language. Name and Description give the label's general meaning; Notes its use in that language.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Language_ID and Label joined by '_'"
+          },
+          {
+            "name": "Language_ID",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Label",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Name",
+            "datatype": "string"
+          },
+          {
+            "name": "Description",
+            "datatype": "string"
+          },
+          {
+            "name": "Notes",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "columnReference": [
+              "Language_ID"
+            ],
+            "reference": {
+              "resource": "languages.csv",
               "columnReference": [
                 "ID"
               ]

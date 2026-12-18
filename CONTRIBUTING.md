@@ -8,7 +8,7 @@ EALex is currently maintained as a **curated dataset** by the project lead. Cont
 
 EALex welcomes contributions in several forms:
 
-- **Lexical data** for languages in scope — wordlists, dictionaries, or fieldnote data for one of the 422 East African languages
+- **Lexical data** for languages in scope — wordlists, dictionaries, or fieldnote data for one of the 446 East African languages
 - **Source identification** — pointing the project to a published source it doesn't yet have catalogued
 - **Corrections** — fixing errors in existing data, metadata, or documentation
 - **New language proposals** — suggesting languages or speech varieties that should be added to the scope
@@ -33,7 +33,7 @@ During the current project phase, lexical data contributions are handled by **em
 
 4. **Submission.** Email the completed spreadsheet back. Include in the message: confirmation that you have the right to share the data (per [ETHICS.md](ETHICS.md)), any community-imposed restrictions on the material, and how you'd like to be attributed.
 
-5. **Integration.** The maintainer reviews, normalizes against EALex conventions, and integrates into the master dataset. Contributions are acknowledged in release notes and, for substantial contributions, with named-contributor anchor tags in the data itself (e.g., `direct_contribution_<your_name>_<year>` on relevant rows).
+5. **Integration.** The maintainer reviews, normalizes against EALex conventions, and integrates into the master dataset. Contributions are acknowledged in release notes and in the data itself, through a source record in the contributor's name.
 
 ### Data quality expectations
 
@@ -76,7 +76,7 @@ Please include source citations or other evidence for the correction where possi
 
 ## Proposing new languages
 
-EALex's scope is built on Glottolog 5.2 with project-specific reconciliation. If you believe a language is missing from scope — particularly a cross-border variety, a recently recognized community, or a language without current Glottolog representation — open an issue or email with:
+EALex's scope is built on Glottolog CLDF v5.3 with a small number of documented divergences (see the Languages section of [SCHEMA.md](SCHEMA.md)). If you believe a language is missing from scope — particularly a cross-border variety, a recently recognized community, or a language without current Glottolog representation — open an issue or email with:
 
 - The language's name(s) and any alternative names
 - Geographic distribution and approximate speaker population
@@ -109,9 +109,11 @@ EALex doesn't currently have automated tests or CI, so contributions should incl
 
 ## A note on attribution
 
-EALex aims to preserve attribution in the data itself, not just in release notes. For lexical data contributions, the contributor's name is associated with the contributed rows via either the `Source` field (for published material the contributor authored) or `Sense_Origin` and contributor-specific anchor tags (for direct unpublished contributions). For substantial methodological contributions to the schema or documentation, acknowledgement is made in the relevant document and in release notes.
+EALex aims to preserve attribution in the data itself, not just in release notes. Every form carries a `Source`: for published material, the publication; for a direct, unpublished contribution, a source record in the contributor's name, marked as a direct contribution. Meanings contributed through community calls carry the contributor's name in their `Comment` (e.g., `2026 RVN call: <name>`). For substantial methodological contributions to the schema or documentation, acknowledgement is made in the relevant document and in release notes.
 
 Contributors who would prefer not to be named publicly should indicate this in their initial contact, and the project will arrange attribution accordingly (institutional attribution, pseudonymous attribution, or omission as preferred).
+
+Contact details shared with the project (email, phone) are kept privately and never published; see [ETHICS.md](ETHICS.md).
 
 ## Questions
 

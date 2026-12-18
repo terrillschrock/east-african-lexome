@@ -157,13 +157,23 @@ Regular, predictable inflections are not recorded. Lexically idiosyncratic ones 
 
 ### Morphological analysis
 
-The `Morphological_Analysis` field records how the citation form decomposes into the root plus its inflectional, derivational, or compositional material. For an Ik noun with citation form `kɔna` and root `kɔn-`, the analysis records the decomposition: `kɔn- + -a (nominative)`. For an Ik verb with citation form `atson` and root `ats-`, the analysis records: `ats- + -on (intransitive infinitive)`.
+The `Morphological_Analysis` field records how the citation form decomposes into the root plus its inflectional, derivational, or compositional material. An Ik noun in its nominative citation form is `root-NOM`; an Ik intransitive verb in its infinitive citation form is `root-INF.INTR-NOM`.
 
 This field is populated whenever the relationship between Form and Root requires explanation. For languages like Ik, Bantu languages, Semitic languages, and others where citation forms carry conventional inflection or class markers, this field is populated for most or all forms. For languages where Form equals Root, the field is typically blank or contains only a note about the form's compound or derivative status.
 
-For compounds and lexicalized derivatives, the analysis decomposes the form into its components (e.g., `blackbird` as `black + bird`, with a note that the compound has acquired non-compositional meaning).
+For compounds, each member is analysed and the members are joined with `+` (e.g., `root-NOM+root-NOM`).
 
-In the data, the analysis is written as a hyphen-separated string of `root` plus uppercase labels (e.g., `root-NOM`, `root-TR-INF`), one label per morpheme after the root. Label inventories are language-specific; the Ik inventory is in [IK_MORPHOLOGICAL_ANALYSIS.md](IK_MORPHOLOGICAL_ANALYSIS.md). Soo uses, among others, `SGV` (singulative), `SG`, `DUR`, `COMPL`, `STAT`, `IT`, `VEN` and `INTRS`. Suffixes whose function is undetermined are labelled by shape (`root-Vk`, `root-Vs`), not with a guessed function. The master's MorphLabelTable lists every label with its meaning, per language.
+Format:
+
+- The cell is a closed-vocabulary string of labels, with no free text; explanations go in `Comment`.
+- `root` (lowercase) stands for the unanalysable base; all other labels are UPPERCASE.
+- `-` separates affixes, in surface order, and the string always begins with `root` (prefixes, where analysed, precede it).
+- `+` separates compound members.
+- `.` joins two categories fused in one morpheme (Leipzig convention), e.g. `INF.TR`.
+- The analysis is underlying, not surface. Ik `NOM`, for example, is replacive (it replaces the final vowel of the morpheme it attaches to) and surfaces full, devoiced or deleted, but is always written; it is always the last suffix.
+- Suffixes whose function is undetermined are labelled by shape (`root-Vk`, `root-Vs`), not with a guessed function. A form with no analysable structure, including an unanalysable loan, is just `root`.
+
+Every label, with its meaning and per-language notes, is listed in the master's MorphLabelTable and exported as `morphlabels.csv`. A label is added there before it is used in the data.
 
 ### Part of speech
 
@@ -193,6 +203,53 @@ Whether data came from a publication or a direct contribution is a property of t
 
 ## Languages
 
+### Inventory scope
+
+The LanguageTable is a **mirror of Glottolog**, not an independently maintained list. Its membership and its Glottolog-derived fields are regenerated from a pinned release rather than edited in place.
+
+**Currently synchronised against Glottolog CLDF v5.3** (446 languoids). The pinned version is recorded here and in the README; a resync updates both. The reconciliation that set up this inventory is recorded in [RECONCILIATION.md](RECONCILIATION.md).
+
+Membership rules:
+
+| Rule | Definition |
+|---|---|
+| Region | The ten East African nations: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, Uganda. |
+| Geographic test | A languoid is in scope if it is **primarily** spoken in those countries, not merely present in them. Operationally, its Glottolog centre-point coordinate must fall inside one of the ten; single-country languoids qualify automatically. |
+| Level | Glottolog `level = language`, plus documented promotions (see below). |
+| Categories included | ordinary, extinct, unclassifiable. |
+| Categories excluded | pidgins and creoles, sign languages, bookkeeping nodes (Glottolog placeholders), and unattested languoids (those for which no linguistic data exists). |
+
+Extinct languoids are **retained**. EALex is an accumulating attestation record, and a fragmentary wordlist for a language that died in the nineteenth century is exactly the kind of attestation that has nowhere else to go. Unclassifiable languoids are retained for the same reason: they typically have fragmentary data. Unattested languoids are excluded because there is nothing to attest.
+
+Sign languages are out of scope: EALex records spoken lexical forms with phonological transcriptions and cognate relationships, and signed languages need a different representation than FormTable provides.
+
+Pidgins and creoles are also excluded. EALex is organised around inherited lexical material and the cognate relationships that follow from descent; contact languages assemble their lexicon by a different mechanism, and admitting them would place forms into cognate sets on terms the data model does not express. Identifying them cannot rely on Glottolog's family labels alone: Glottolog files its `pidg1258` pseudo-family separately, but classifies Arabic-lexifier creoles such as Nubi and Juba Arabic under Afro-Asiatic, and English- and Portuguese-lexifier creoles under Indo-European. Exclusions are therefore maintained as an explicit list, not derived from a family filter.
+
+The geographic test depends on coordinate precision. Boundary datasets at 1:110m cannot resolve points within roughly 25 km of a border, and applying such a test mechanically produces obvious errors (it will place Afar in Djibouti and drop Dahalik, Makonde and Segeju). Where a coordinate test disagrees with Glottolog's country list near a border, the country list governs and the case is recorded rather than silently decided.
+
+### Documented divergences from Glottolog
+
+EALex diverges from Glottolog at four points. **These divergences are not recoverable from Glottolog and will be lost by a naive resync.** Any regeneration must reapply them.
+
+| Languoid | Divergence | Rationale |
+|---|---|---|
+| Sengwer (`seng1286`) | Glottolog codes it a dialect of Markweeta (`mark1255`); EALex treats it as a language. | Treated as distinct in the documentation literature. |
+| Labwor (`labw1238`) | Glottolog codes it a dialect of Acholi (`acol1236`); EALex treats it as a language. | Project decision. |
+| Ketebo | No Glottocode or ISO 639-3 assigned. | Included on independent ethnolinguistic grounds; see the blank-code convention below. |
+| Lango-Logire-Logir | EALex uses `lang1322`. | `imot1234` (Imotong) is a dialect node of it and is not used as a language identifier. |
+
+### Resync procedure
+
+Language metadata is the one part of EALex that is **replaced rather than accumulated**. Form data is never overwritten (see "Lexome scope"), but the LanguageTable mirrors an external authority, so replacement is correct there. Version pinning does the work that accumulation does elsewhere.
+
+On each Glottolog release:
+
+1. Pull from the versioned `glottolog-cldf` release (a tagged DOI release, never `master`) and record the version string.
+2. Regenerate only the Glottolog-derived fields: Name, Glottocode, ISO639P3code, Latitude, Longitude, Family, Country, Endangerment. Regenerate LanguagenodeTable from the same release.
+3. Never touch project-owned fields: ID, Comment, Citation_Policy_Notes, Sources_acquired, Data_imported, Forms_collected, Roots_collected, EA_Countries, Subfamily.
+4. Reapply the documented divergences above.
+5. Produce a **diff, not an overwrite**. The valuable output is the change report. Retired or merged Glottocodes are the real risk: a retired code silently breaks `FormTable.Language_ID` and BorrowingTable donor references in a way an endangerment change never will.
+
 ### Identification
 
 Each language has:
@@ -207,7 +264,7 @@ The blank-code convention applies when EALex includes a language on independent 
 ### Geographic and genealogical metadata
 
 - **Latitude, Longitude** — point coordinates, typically the geographic center of the speech community or the location of the largest population concentration
-- **Country** — the primary country of the language's distribution. For cross-border languages, this is the country with the largest population concentration or strongest historical center
+- **Country** — the primary country of the language's distribution. For cross-border languages, this is the country with the largest population concentration or strongest historical center. This may diverge from the country implied by the Glottolog coordinate; where they conflict, the documentary literature governs and the conflict is noted in the row's Comment (e.g. Ngasa, whose Glottolog point falls on the Kenyan side of the border while the literature places the language on the Tanzanian slopes of Kilimanjaro)
 - **EA_Countries** — pipe-separated ISO 3166 codes for all East African countries where the language is spoken (e.g., `KE|SS|UG`)
 - **Family** — the broad language family (Nilotic, Atlantic-Congo, Afro-Asiatic, etc.)
 - **Subfamily** — finer-grained subfamily classification
@@ -215,7 +272,11 @@ The blank-code convention applies when EALex includes a language on independent 
 ### Sociolinguistic metadata
 
 - **Speaker_Population** — estimated number of speakers, when known
-- **Endangerment** — AES (Agglomerated Endangerment Scale) status: `not_endangered`, `threatened`, `shifting`, `moribund`, `nearly_extinct`. Visualized via row-color fill in the spreadsheet encoding
+- **Endangerment** — AES (Agglomerated Endangerment Scale) status. Six levels: `not_endangered`, `threatened`, `shifting`, `moribund`, `nearly_extinct`, `extinct`. Blank where Glottolog carries no AES rating. Visualized via row-color fill in the spreadsheet encoding.
+
+  AES values are inherited from Glottolog, which relays Ethnologue's assessment. The underlying evidence is often thin and sometimes carries an explicit confidence figure (Nyang'i's is recorded at 20 percent certainty). The value is therefore a pointer to a judgment, not a measurement.
+
+  Where the project holds better information than the source, the value may be overridden locally. An override must be documented per-language in the row's Comment, never applied silently, and must be listed among the documented divergences above so that a resync reapplies it. **No local overrides are currently in force.**
 
 ### Citation policy
 

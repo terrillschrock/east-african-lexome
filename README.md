@@ -6,7 +6,7 @@ EALex aims to bring "lexomics" to a region whose linguistic richness has long be
 
 ## Scope
 
-EALex covers **446 languages** spoken across **ten East African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory is built on Glottolog 5.3 with project-specific reconciliation decisions (documented per-language in the dataset) where Ethnologue, regional expertise, or geographic considerations warranted divergence. A small number of languages without current Glottolog entries are included on independent ethnolinguistic grounds, with the absence of standard identifiers documented in the data.
+EALex covers **446 languages** spoken across **ten East African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory mirrors Glottolog CLDF v5.3 (pinned; regenerated on each Glottolog release rather than edited in place), with four documented divergences where regional expertise or the documentation literature warranted it: two dialects promoted to languages (Sengwer, Labwor), one language with no Glottolog entry (Ketebo), and one identifier correction. See the Languages section of [SCHEMA.md](SCHEMA.md) and [RECONCILIATION.md](RECONCILIATION.md).
 
 The languages span many families. The largest are Atlantic-Congo (170 languages, largely Bantu), Afro-Asiatic (64), and Nilotic (59), followed by Central Sudanic, Ta-Ne-Omotic, Nubian, Surmic, Heibanic and others, plus 19 isolates and unclassified languages.
 
@@ -44,6 +44,7 @@ The `cldf/` folder contains:
 | `forms.csv` | Attested lexical forms with their roots (grouped by `Root_ID`), morphological analysis, plurals, segmentations, and source provenance |
 | `cognates.csv` / `cognatesets.csv` | Cognate codings: 501 Kuliak cognate sets so far (1,328 root-level judgments), with segment slices and alignments |
 | `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
+| `morphlabels.csv` | The labels used in morphological analyses, with their meanings, per language |
 | `orthographies.csv` | A registry of orthographic systems and transliteration conventions used in source materials |
 | `sources.bib` | The sources cleared for publication (openly licensed, or used with the rights holder's permission) |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |

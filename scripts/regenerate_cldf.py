@@ -11,8 +11,8 @@ USAGE
 
 Export rules
 ------------
-* Only the sheets listed in TABLES (plus SourceTable, for sources.bib) are
-  read for export. Every other sheet stays in the master only.
+* Only the sheets listed in TABLES, plus SourceTable (for sources.bib) and
+  MorphLabelTable (for morphlabels.csv), are read for export. Every other sheet stays in the master only.
 * Private sheets: PeopleTable (contact details of people involved in EALex)
   and the other sheets in PRIVATE_SHEETS are never exported. The script stops
   if one is ever added to TABLES, if an exported column looks like contact
@@ -216,6 +216,31 @@ for sheet, fname, exclude, rename in TABLES:
         for r in rows: w.writerow([clean(r.get(c, "")) for c in cols])
     outputs.append(fname)
     print(f"  {fname:<18}{len(rows):>6} rows")
+
+# ── morphlabels.csv ───────────────────────────────────────────────────────────
+# MorphLabelTable has two blocks side by side: the master label list (A-D:
+# Label, Name, Description, Count) and per-language use (E-H: Language_ID,
+# Label, Notes, Count). Exported as one row per language and label.
+ml = list(wb["MorphLabelTable"].iter_rows(values_only=True))
+hdr = [str(h).strip() if h else "" for h in ml[0]]
+if hdr[:3] != ["Label", "Name", "Description"] or hdr[4:7] != ["Language_ID", "Label", "Notes"]:
+    sys.exit(f"STOP: MorphLabelTable layout changed ({hdr[:8]}). Update the morphlabels export.")
+s = lambda v: "" if v is None else str(v).strip()
+master = {s(r[0]): (s(r[1]), s(r[2])) for r in ml[1:] if s(r[0])}
+labels = []
+for r in ml[1:]:
+    if len(r) > 5 and s(r[5]):
+        if s(r[5]) not in master: sys.exit(f"STOP: MorphLabelTable label {s(r[5])} ({s(r[4])}) is not in the master list.")
+        labels.append({"ID": f"{s(r[4])}_{s(r[5])}", "Language_ID": s(r[4]), "Label": s(r[5]), "Name": master[s(r[5])][0],
+                       "Description": master[s(r[5])][1], "Notes": s(r[6])})
+labels.sort(key=lambda d: (d["Language_ID"], d["Label"]))
+ml_cols = ["ID", "Language_ID", "Label", "Name", "Description", "Notes"]
+check_private("morphlabels.csv", ml_cols, labels)
+with open(os.path.join(staging, "morphlabels.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f); w.writerow(ml_cols)
+    for d in labels: w.writerow([d[c] for c in ml_cols])
+outputs.append("morphlabels.csv")
+print(f"  {'morphlabels.csv':<18}{len(labels):>6} rows")
 
 # ── sources.bib ───────────────────────────────────────────────────────────────
 _, sources = read_sheet("SourceTable")
