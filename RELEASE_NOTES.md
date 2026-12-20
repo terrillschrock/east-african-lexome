@@ -33,7 +33,7 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 - New forms columns: `Morphological_Analysis`, `Root_ID`, `Root`, `Segments`, `Plural_Form`, `Source_Plural`, `Singular_Form`, `Source_Singular`, `Part_Of_Speech`, `Source_POS`, `POS_Subcategory`, `Source_Gloss`, `Dialect`
 - Removed forms columns: `LoanSource_Language`, `LoanSource_Form_ID`, `Cognate_ID`, `Cognate_Set_ID`, `Collector`, `Collection_Date`, `Elicitation_Context`, `Data_Source_Type` (now `Data_Stream` per source)
 - New `borrowings.csv` (CLDF BorrowingTable)
-- Cognate model: etymon-based cognate sets with a `Transmission` column; no proto-form columns
+- Cognate model: **etymon-based cognates**. Sets include borrowed reflexes as well as inherited ones, and a `Transmission` column records which is which (`inherited` 489, `unknown` 834, `borrowed` 5). Most `unknown` values are loans that entered Kuliak at a stage that can't yet be determined. Filter to `inherited` for an inheritance-only view (see SCHEMA.md). There are no proto-form columns
 - New parameters columns: `Broader_ID` (general/specific hierarchy), `Source_Language`; `Semantic_Field` now `ID Label` pairs separated by `; `, and every meaning has at least one
 - New SourceTable fields for tone, ATR/phonation and vowel-length marking
 - Sources and orthographies trimmed (from 475 and 20 to 21 and 6); orthography IDs now lowercase (`ortho-ikkk-lingo`)

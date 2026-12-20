@@ -468,9 +468,9 @@
             "name": "Transmission",
             "datatype": {
               "base": "string",
-              "format": "inherited|borrowed|unknown|"
+              "format": "inherited|borrowed|unknown"
             },
-            "dc:description": "How the form came to reflect the cognate set's etymon. EALex cognate sets group all reflexes of one etymon, whatever the route (see SCHEMA.md)."
+            "dc:description": "How this reflex reached the language: inherited (from an ancestral form within the family), borrowed (directly, from an identifiable donor), or unknown (stage undetermined; for Kuliak mostly loans that entered at Proto-Ik, Proto-West Kuliak or Proto-Kuliak level, which may be inherited within Kuliak)."
           },
           {
             "name": "Alignment",
@@ -517,7 +517,8 @@
             }
           }
         ]
-      }
+      },
+      "dc:description": "Etymon-based cognates: each cognate set groups all reflexes of one etymon, including borrowed reflexes, not only inherited ones. Transmission marks each judgment as inherited, borrowed or unknown; filter to Transmission = inherited for an inheritance-only view. Judgments are made on roots and exported once per form of the root (see Judgment_ID)."
     },
     {
       "url": "cognatesets.csv",
@@ -542,7 +543,8 @@
             "datatype": "string"
           }
         ]
-      }
+      },
+      "dc:description": "Etymon-based cognate sets: a set groups all reflexes of one etymon, however they reached each language (inheritance, borrowing or diffusion). See cognates.csv Transmission."
     },
     {
       "url": "borrowings.csv",

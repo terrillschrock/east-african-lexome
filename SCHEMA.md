@@ -331,17 +331,33 @@ The table is populated opportunistically as imports and analysis surface relatio
 
 CognateTable and CognatesetTable record cognacy. The CognateTable is the only place cognacy is recorded.
 
-**Judgments are made on roots.** Each master CognateTable row links one root (`Root_ID`) to one cognate set. A root's senses can drift apart, and different senses of one root may correspond best to different senses of its cognate in another language; judging the root keeps that whole semantic range inside the set instead of tying it to one sense.
+### Etymon-based cognates
+
+**EALex cognate sets are etymon-based, not inheritance-based.** A cognate set groups *all reflexes of a single etymon*, however each reached its language: by inheritance, by borrowing, or by diffusion through a contact area. Borrowed reflexes are members of the set, not exclusions from it. An inherited Ik form and its re-borrowed Teso-Turkana doublet therefore sit in the same set, and so do a Turkanic loan in Ik and the same loan in Soo.
+
+This is a deliberate departure from the convention of most cognate databases and of tools such as LingPy and EDICTOR, where "cognate" means "inherited from a common ancestor" and loans are excluded or coded separately. In East Africa, where Kuliak, Nilotic, Cushitic and Bantu languages have a long history of borrowing from each other, an inheritance-only coding would hide much of the lexical history the database exists to record, and would force a decision (inherited or borrowed?) that often cannot honestly be made.
+
+Every judgment therefore carries a `Transmission` value, so that users can recover a narrower view:
+
+- `inherited` — the reflex descends from an ancestral form within the family (for Kuliak, a native Kuliak etymon, not a loan).
+- `borrowed` — the language borrowed this reflex directly, from an identified or identifiable donor.
+- `unknown` — the stage cannot be determined. For Kuliak this mostly means the etymon entered by borrowing (typically from Teso-Turkana or another Eastern Nilotic source), but at an undetermined stage: Proto-Ik, Proto-West Kuliak or Proto-Kuliak. Such a reflex may be a direct loan in this language, or inherited within Kuliak from a loan into an ancestor.
+
+**For inheritance-only work,** filter to `Transmission = inherited`. This gives a conservative set that leaves out many old loans which may behave like inherited material inside Kuliak. Adding `unknown` gives those too. Borrowing claims tied to specific forms are in `borrowings.csv`.
+
+### Judgments are made on roots
+
+Each master CognateTable row links one root (`Root_ID`) to one cognate set. A root's senses can drift apart, and different senses of one root may correspond best to different senses of its cognate in another language; judging the root keeps that whole semantic range inside the set instead of tying it to one sense.
 
 **Export.** CLDF needs a form on every cognate row, so the export expands each root-level judgment to one row per form of that root, ordered by Form_ID. The exported row ID is the judgment ID plus a running number (`cog-0000001-1`, `cog-0000001-2`), and each row also carries `Root_ID` and `Judgment_ID`. The judgment ID is the stable identifier; the running number can shift if a sense is later added to or removed from the root. Users who want one form per language per set (as LingPy and EDICTOR expect) can filter by meaning.
 
-**Definition.** EALex uses a broad, etymon-based definition: a cognate set groups *all reflexes of a single etymon*, however they reached each language — inheritance, borrowing, or diffusion. An inherited Ik form and its re-borrowed Teso-Turkana doublet therefore sit in the same set. This differs from the inheritance-only convention of most cognate databases; the `Transmission` column lets users recover that narrower view.
+### Columns
 
 CognateTable columns:
 
 - `Root_ID`, `Cognateset_ID` — the link (in the export, also `Form_ID` and `Judgment_ID`)
 - `Segment_Slice` — which segments of the root's `Segments` belong to the cognate, counted by segment position starting at 1 (e.g., `1:3`); blank means the whole form
-- `Transmission` — `inherited`, `borrowed`, or `unknown`
+- `Transmission` — `inherited`, `borrowed`, or `unknown` (see [Etymon-based cognates](#etymon-based-cognates))
 - `Alignment` — the sliced segments only, aligned so that every member of a set has the same number of positions (gaps as `-`). Alignments compare roots, not citation forms. Where one source writes a labialized or palatalized consonant as one unit (`ɡʷ`) and another as two (`kʼ w`), the Alignment splits it into C + `w` / `j` so that correspondences line up (`kʼ:ɡ`, `w:w`); `Segments` and the forms keep each source's own analysis. Gaps are kept for real absences, not for differences of analysis. Contrastive unit phonemes (Ik `ɦʲ`) are not split. Because of this, an Alignment with its gaps removed may not match `Segments` exactly.
 - `Alignment_Method` — `manual`, or `SCA (draft)` for LingPy-suggested alignments not yet edited; an edited alignment becomes `manual`
 - `Doubt`, `Comment`, `Source`
