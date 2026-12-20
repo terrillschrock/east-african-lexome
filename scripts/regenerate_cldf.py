@@ -11,8 +11,9 @@ USAGE
 
 Export rules
 ------------
-* Only the sheets listed in TABLES, plus SourceTable (for sources.bib) and
-  MorphLabelTable (for morphlabels.csv), are read for export. Every other sheet stays in the master only.
+* Only the sheets listed in TABLES, plus SourceTable (for sources.bib),
+  MorphLabelTable (for morphlabels.csv) and POStable (for partsofspeech.csv),
+  are read for export. Every other sheet stays in the master only.
 * Private sheets: PeopleTable (contact details of people involved in EALex)
   and the other sheets in PRIVATE_SHEETS are never exported. The script stops
   if one is ever added to TABLES, if an exported column looks like contact
@@ -245,6 +246,36 @@ with open(os.path.join(staging, "morphlabels.csv"), "w", newline="", encoding="u
     for d in labels: w.writerow([d[c] for c in ml_cols])
 outputs.append("morphlabels.csv")
 print(f"  {'morphlabels.csv':<18}{len(labels):>6} rows")
+
+# ── partsofspeech.csv ─────────────────────────────────────────────────────────
+# POStable has two blocks side by side: the 15 Part_Of_Speech codes (A-C: ID,
+# Name, Description) and the crosswalk from each source's labels (D-H:
+# Language_ID, Source, Source_POS, Part_Of_Speech, Count). Exported as one row
+# per source label, with its code's Name and Description; rows from sources
+# that are not cleared for release are withheld.
+pt = list(wb["POStable"].iter_rows(values_only=True))
+hdr = [s(h) for h in pt[0]]
+if hdr[:7] != ["ID", "Name", "Description", "Language_ID", "Source", "Source_POS", "Part_Of_Speech"]:
+    sys.exit(f"STOP: POStable layout changed ({hdr[:8]}). Update the partsofspeech export.")
+codes = {s(r[0]): (s(r[1]), s(r[2])) for r in pt[1:] if s(r[0])}
+pos, pos_withheld = [], 0
+for r in pt[1:]:
+    if len(r) < 7 or not s(r[5]): continue
+    code = s(r[6])
+    if code not in codes: sys.exit(f"STOP: POStable maps {s(r[5])} ({s(r[4])}) to {code}, which is not in the code list.")
+    if s(r[4]) not in cleared: pos_withheld += 1; continue
+    pos.append({"ID": f"{s(r[3])}_{s(r[4])}_{s(r[5])}", "Language_ID": s(r[3]), "Source": s(r[4]), "Source_POS": s(r[5]),
+                "Part_Of_Speech": code, "Name": codes[code][0], "Description": codes[code][1]})
+pos.sort(key=lambda d: (d["Part_Of_Speech"], d["Language_ID"], d["Source"], d["Source_POS"]))
+if len({d["ID"] for d in pos}) < len(pos): sys.exit("STOP: POStable has duplicate Language_ID/Source/Source_POS rows.")
+if pos_withheld: print(f"  [withheld {pos_withheld} POStable rows from uncleared sources]")
+pos_cols = ["ID", "Language_ID", "Source", "Source_POS", "Part_Of_Speech", "Name", "Description"]
+check_private("partsofspeech.csv", pos_cols, pos)
+with open(os.path.join(staging, "partsofspeech.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f); w.writerow(pos_cols)
+    for d in pos: w.writerow([d[c] for c in pos_cols])
+outputs.append("partsofspeech.csv")
+print(f"  {'partsofspeech.csv':<18}{len(pos):>6} rows")
 
 # ── sources.bib ───────────────────────────────────────────────────────────────
 _, sources = read_sheet("SourceTable")

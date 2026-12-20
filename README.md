@@ -45,6 +45,7 @@ The `cldf/` folder contains:
 | `cognates.csv` / `cognatesets.csv` | **Etymon-based cognates**: each set groups all reflexes of one etymon, *including borrowed ones*, and a `Transmission` column marks each as inherited, borrowed or unknown (see [SCHEMA.md](SCHEMA.md#etymon-based-cognates)). 501 Kuliak sets so far (1,328 root-level judgments), with segment slices and alignments |
 | `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
 | `morphlabels.csv` | The labels used in morphological analyses, with their meanings, per language |
+| `partsofspeech.csv` | The 15 coarse part-of-speech codes, and how each source's own labels map onto them |
 | `orthographies.csv` | A registry of orthographic systems and transliteration conventions used in source materials |
 | `sources.bib` | The sources cleared for publication (openly licensed, or used with the rights holder's permission) |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |

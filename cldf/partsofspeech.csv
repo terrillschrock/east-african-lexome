@@ -1,0 +1,55 @@
+ID,Language_ID,Source,Source_POS,Part_Of_Speech,Name,Description
+lexome_nyng-ug_Beer2014_adj,lexome_nyng-ug,Beer2014,adj,ADJ,adjective,"Noun modifiers, where the source treats adjectives as a distinct class"
+lexome_sooo-ug_Heine1987_a.,lexome_sooo-ug,Heine1987,a.,ADJ,adjective,"Noun modifiers, where the source treats adjectives as a distinct class"
+lexome_ikkk-ug_Schrock2017_adv,lexome_ikkk-ug,Schrock2017,adv,ADV,adverb,
+lexome_nyng-ug_Beer2014_adv,lexome_nyng-ug,Beer2014,adv,ADV,adverb,
+lexome_sooo-ug_Heine1987_adv.,lexome_sooo-ug,Heine1987,adv.,ADV,adverb,
+lexome_sooo-ug_Heine2010_adv.,lexome_sooo-ug,Heine2010,adv.,ADV,adverb,
+lexome_ikkk-ug_Schrock2017_compl,lexome_ikkk-ug,Schrock2017,compl,COMP,complementizer,
+lexome_ikkk-ug_Schrock2017_conj.coord,lexome_ikkk-ug,Schrock2017,conj.coord,CONJ,conjunction,Coordinating and subordinating conjunctions
+lexome_ikkk-ug_Schrock2017_conj.sub,lexome_ikkk-ug,Schrock2017,conj.sub,CONJ,conjunction,Coordinating and subordinating conjunctions
+lexome_nyng-ug_Beer2014_coord.conj,lexome_nyng-ug,Beer2014,coord.conj,CONJ,conjunction,Coordinating and subordinating conjunctions
+lexome_sooo-ug_Heine1987_conj.,lexome_sooo-ug,Heine1987,conj.,CONJ,conjunction,Coordinating and subordinating conjunctions
+lexome_sooo-ug_Heine1987_conj.coord,lexome_sooo-ug,Heine1987,conj.coord,CONJ,conjunction,Coordinating and subordinating conjunctions
+lexome_ikkk-ug_Schrock2017_dem,lexome_ikkk-ug,Schrock2017,dem,DEM,demonstrative,
+lexome_sooo-ug_Heine1987_dem.,lexome_sooo-ug,Heine1987,dem.,DEM,demonstrative,
+lexome_sooo-ug_Heine1987_int.,lexome_sooo-ug,Heine1987,int.,INTER,interrogative,Question words
+lexome_ikkk-ug_Schrock2017_intj,lexome_ikkk-ug,Schrock2017,intj,INTJ,interjection,Includes exclamations
+lexome_nyng-ug_Beer2014_intj,lexome_nyng-ug,Beer2014,intj,INTJ,interjection,Includes exclamations
+lexome_sooo-ug_Heine1987_excl.,lexome_sooo-ug,Heine1987,excl.,INTJ,interjection,Includes exclamations
+lexome_ikkk-ug_Heine1999_n.,lexome_ikkk-ug,Heine1999,n.,N,noun,Includes collective and plural-only nouns
+lexome_ikkk-ug_Schrock2017_n,lexome_ikkk-ug,Schrock2017,n,N,noun,Includes collective and plural-only nouns
+lexome_nyng-ug_Beer2014_n,lexome_nyng-ug,Beer2014,n,N,noun,Includes collective and plural-only nouns
+lexome_nyng-ug_Beer2017_n,lexome_nyng-ug,Beer2017,n,N,noun,Includes collective and plural-only nouns
+lexome_nyng-ug_Schrock2008_n,lexome_nyng-ug,Schrock2008,n,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine1987_coll.n.,lexome_sooo-ug,Heine1987,coll.n.,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine1987_n.,lexome_sooo-ug,Heine1987,n.,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine1987_n.pl.,lexome_sooo-ug,Heine1987,n.pl.,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine1988_n.,lexome_sooo-ug,Heine1988,n.,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine2010_n.,lexome_sooo-ug,Heine2010,n.,N,noun,Includes collective and plural-only nouns
+lexome_sooo-ug_Heine1987_neg.,lexome_sooo-ug,Heine1987,neg.,NEG,negator,
+lexome_ikkk-ug_Schrock2017_num,lexome_ikkk-ug,Schrock2017,num,NUM,numeral,
+lexome_nyng-ug_Beer2014_num,lexome_nyng-ug,Beer2014,num,NUM,numeral,
+lexome_sooo-ug_Heine1987_num.,lexome_sooo-ug,Heine1987,num.,NUM,numeral,
+lexome_sooo-ug_Heine1987_part.,lexome_sooo-ug,Heine1987,part.,PART,particle,Uninflected function words outside the other classes
+lexome_ikkk-ug_Schrock2017_prep,lexome_ikkk-ug,Schrock2017,prep,PREP,preposition,
+lexome_nyng-ug_Beer2014_prep,lexome_nyng-ug,Beer2014,prep,PREP,preposition,
+lexome_sooo-ug_Heine1987_prep.,lexome_sooo-ug,Heine1987,prep.,PREP,preposition,
+lexome_ikkk-ug_Schrock2017_pro,lexome_ikkk-ug,Schrock2017,pro,PRO,pronoun,
+lexome_ikkk-ug_Schrock2026_pro.,lexome_ikkk-ug,Schrock2026,pro.,PRO,pronoun,
+lexome_nyng-ug_Beer2014_pro,lexome_nyng-ug,Beer2014,pro,PRO,pronoun,
+lexome_sooo-ug_Heine1987_pron.,lexome_sooo-ug,Heine1987,pron.,PRO,pronoun,
+lexome_ikkk-ug_Schrock2017_quant,lexome_ikkk-ug,Schrock2017,quant,QUANT,quantifier,
+lexome_ikkk-ug_Heine1999_v.,lexome_ikkk-ug,Heine1999,v.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_ikkk-ug_Schrock2017_v,lexome_ikkk-ug,Schrock2017,v,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_ikkk-ug_Schrock2026_v.,lexome_ikkk-ug,Schrock2026,v.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_nyng-ug_Beer2014_v,lexome_nyng-ug,Beer2014,v,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_cop.,lexome_sooo-ug,Heine1987,cop.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_v.,lexome_sooo-ug,Heine1987,v.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_v.a.,lexome_sooo-ug,Heine1987,v.a.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_v.i.,lexome_sooo-ug,Heine1987,v.i.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_v.s.,lexome_sooo-ug,Heine1987,v.s.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_v.t.,lexome_sooo-ug,Heine1987,v.t.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine1987_vi.,lexome_sooo-ug,Heine1987,vi.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine2010_v.,lexome_sooo-ug,Heine2010,v.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
+lexome_sooo-ug_Heine2010_v.t.,lexome_sooo-ug,Heine2010,v.t.,V,verb,Includes copulas; transitivity and other verb subtypes go in POS_Subcategory
