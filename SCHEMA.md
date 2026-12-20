@@ -197,7 +197,7 @@ Whether data came from a publication or a direct contribution is a property of t
 
 ### Loan flag
 
-`Loan` is a true/false flag indicating that the form is borrowed. Details of each borrowing (donor language and donor form) are recorded in the BorrowingTable, not on the form (see [Borrowings](#borrowings)). Cognacy is likewise recorded only in the CognateTable; forms carry no cognate columns.
+`Loan` is a true/false flag indicating that the form is borrowed. As with `Transmission = borrowed` (see [Etymon-based cognates](#etymon-based-cognates)), this covers loans into the language itself or into one of its ancestors, at a stage that is often unknown. A root judged `borrowed` in the CognateTable has all its forms flagged. Details of each borrowing (donor language and donor form) are recorded in the BorrowingTable, not on the form (see [Borrowings](#borrowings)). Cognacy is likewise recorded only in the CognateTable; forms carry no cognate columns.
 
 ---
 
@@ -374,7 +374,7 @@ Cognate work began with Ik and Soo and now covers all three Kuliak languages (Ik
 
 ## Borrowings
 
-The BorrowingTable (CLDF `BorrowingTable`) records loanwords. Each row links a borrowed form (`Target_Form_ID`) to its donor: `Source_Form_ID` when the donor form is itself in EALex, otherwise only `Source_Language` when known. `Source_Language` is a LanguageTable ID when the donor language is known, or a language-node ID (e.g., `lexome_tkic-nd` Teso-Turkana, `lexome_enil-nd` Eastern Nilotic) when the donor can only be placed in a group. Each loan is tagged with the lowest node the evidence supports. `Doubt`, `Comment` and `Source` qualify the claim. Every form whose `Loan` flag is true has a BorrowingTable row.
+The BorrowingTable (CLDF `BorrowingTable`) records loanwords. Each row links a borrowed form (`Target_Form_ID`) to its donor: `Source_Form_ID` when the donor form is itself in EALex, otherwise only `Source_Language` when known. `Source_Language` is a LanguageTable ID when the donor language is known, or a language-node ID (e.g., `lexome_tkic-nd` Turkanic, `lexome_tstk-nd` Teso-Turkana, `lexome_enil-nd` Eastern Nilotic) when the donor can only be placed in a group. Each loan is tagged with the lowest node the evidence supports. `Doubt`, `Comment` and `Source` qualify the claim. Every form whose `Loan` flag is true has a BorrowingTable row.
 
 The master's `Target_Language`, `Target_Form_Root` and `Source_Form_Root` columns are look-up helpers and are not exported.
 
