@@ -470,7 +470,7 @@
               "base": "string",
               "format": "inherited|borrowed|unknown"
             },
-            "dc:description": "How this reflex reached the language: inherited (from an ancestral form within the family), borrowed (directly, from an identifiable donor), or unknown (stage undetermined; for Kuliak mostly loans that entered at Proto-Ik, Proto-West Kuliak or Proto-Kuliak level, which may be inherited within Kuliak)."
+            "dc:description": "How this reflex reached the language: inherited (from an ancestral form within the family); borrowed (the etymon is a known loan, into this language or an ancestor, at a stage that is often unknown, e.g. Proto-Ik, Proto-West Kuliak or Proto-Kuliak); or unknown (not yet determined)."
           },
           {
             "name": "Alignment",
