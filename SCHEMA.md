@@ -23,7 +23,7 @@ Supporting entities:
 - **Language nodes** — Glottolog families and subfamilies above the languages, used where a donor is known only to a group
 - **OrthoRegistry** — orthographic systems referenced by sources
 
-The master also holds internal tables that are never exported: the POS crosswalk, dashboards, and a private PeopleTable of contact details (see [Private and internal tables](#private-and-internal-tables)).
+The master also holds internal tables that are never exported: dashboards and a private PeopleTable of contact details (see [Private and internal tables](#private-and-internal-tables)).
 
 The data model is **root-centric**: forms exist primarily to record the etymologically interesting roots and stems of each language. Spontaneously inflected forms (a plural derived from a singular citation, a past tense of a present citation), transparent derivations, and multi-word expressions are excluded by design — see "Lexome scope" below. The `Root` field carries the root, in IPA, not the citation form. Morphological analysis describes how the citation form decomposes into the root plus any inflectional or derivational material.
 
