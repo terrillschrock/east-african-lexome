@@ -14,7 +14,9 @@ abstract: >-
   Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania,
   Uganda). The dataset is published in CLDF (Cross-Linguistic Data Format)
   and serves as research infrastructure for African historical linguistics
-  in the era of computational and quantitative methods.
+  in the era of computational and quantitative methods. Version 0.2.0
+  contains the Kuliak languages (Ik, Nyang'i, Soo): 7,902 forms from 6,494
+  roots, with cognate sets and loanword data.
 keywords:
   - East Africa
   - African languages
@@ -23,15 +25,97 @@ keywords:
   - lexicostatistics
   - lexomics
   - CLDF
+  - cognates
+  - loanwords
   - Bantu
   - Cushitic
   - Kordofanian
   - Ik
   - Kuliak
+  - Nyang'i
+  - Soo
   - Nilotic
   - Omotic
   - Semitic
   - Surmic
 license: CC-BY-4.0
 version: "0.2.0"
-date-released: 2026-10-11
+date-released: 2026-12-25
+references:
+  - type: book
+    title: "The Ik language: Dictionary and grammar sketch"
+    authors:
+      - family-names: Schrock
+        given-names: Terrill
+        orcid: "https://orcid.org/0009-0004-9035-6461"
+    year: 2017
+    publisher:
+      name: Language Science Press
+      city: Berlin
+    url: "http://langsci-press.org/catalog/book/98"
+  - type: book
+    title: "Ik Dictionary"
+    authors:
+      - family-names: Heine
+        given-names: Bernd
+    year: 1999
+    publisher:
+      name: Rüdiger Köppe
+      city: Cologne
+  - type: unpublished
+    title: "The So language of Eastern Uganda"
+    authors:
+      - family-names: Heine
+        given-names: Bernd
+    year: 1987
+    notes: "Unpublished manuscript, Cologne."
+  - type: book
+    title: "Plants of the So (Uganda)"
+    authors:
+      - family-names: Heine
+        given-names: Bernd
+      - family-names: König
+        given-names: Christa
+    year: 1988
+    collection-title: "Plant Concepts and Plant Use: An Ethnobotanical Survey of the Semi-Arid and Arid Lands of East Africa"
+    volume: 2
+    publisher:
+      name: Breitenbach Publishers
+      city: Saarbrücken
+  - type: unpublished
+    title: "A dictionary of So, a Nilo-Saharan language of NE Uganda"
+    authors:
+      - family-names: Heine
+        given-names: Bernd
+      - family-names: Carlin
+        given-names: Eithne
+    editors:
+      - family-names: Blench
+        given-names: Roger
+    year: 2010
+    notes: "Unpublished manuscript, Cambridge."
+  - type: data
+    title: "Nyang'i lexical data"
+    authors:
+      - family-names: Beer
+        given-names: Samuel James
+    year: 2014
+    notes: "Unpublished wordlist, contributed to EALex by the author."
+  - type: thesis
+    title: "Grammatical Contraction in Nyang'i: A Descriptive and Comparative Study"
+    authors:
+      - family-names: Beer
+        given-names: Samuel James
+    year: 2017
+    thesis-type: PhD dissertation
+    institution:
+      name: University of Colorado Boulder
+    url: "https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/xd07gs71v"
+  - type: data
+    title: "Nyang'i wordlist"
+    authors:
+      - family-names: Schrock
+        given-names: Terrill
+        orcid: "https://orcid.org/0009-0004-9035-6461"
+    year: 2008
+    notes: "Unpublished fieldwork wordlist."

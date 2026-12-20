@@ -10,7 +10,7 @@ The first version of EALex that contains lexical data. The dataset is published 
 |---|---|
 | Languages | 446 (Glottolog CLDF v5.3, with documented divergences) |
 | Language nodes | 337 Glottolog families and subfamilies |
-| Forms | 7,902, from 6,494 roots: Ik 5,448 (mainly Schrock 2017, *The Ik Language: Dictionary and Grammar Sketch*, Language Science Press); Soo 1,655 (Heine 1987, 1988, 1999; Heine & Carlin 2010); Nyang'i 799 (Beer 2014, 2017) |
+| Forms | 7,902, from 6,494 roots: Ik 5,448 (mainly Schrock 2017, *The Ik Language: Dictionary and Grammar Sketch*, Language Science Press; also Heine 1999); Soo 1,655 (Heine 1987, 1988; Heine & Carlin 2010); Nyang'i 799 (Beer 2014, 2017) |
 | Meanings | 5,959, of which 4,818 are linked to at least one form |
 | Cognates | 501 cognate sets, 1,328 root-level judgments (Ik 564, Soo 406, Nyang'i 358), exported as 1,793 form rows |
 | Borrowings | 1,557 loanwords (Ik 1,209, Nyang'i 201, Soo 147), each with a donor language or language group |
