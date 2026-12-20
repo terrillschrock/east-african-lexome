@@ -42,7 +42,7 @@ The `cldf/` folder contains:
 | `languagenodes.csv` | The Glottolog families and subfamilies above those languages, used for loan donors known only to a group |
 | `parameters.csv` | The meaning registry (called `MeaningTable` in the master spreadsheet; CLDF calls these parameters), with Concepticon IDs and semantic domains where applicable, and `Broader_ID` links from specific to more general meanings |
 | `forms.csv` | Attested lexical forms with their roots (grouped by `Root_ID`), morphological analysis, plurals, segmentations, and source provenance |
-| `cognates.csv` / `cognatesets.csv` | Cognate codings: 501 Kuliak cognate sets so far (1,328 root-level judgments), with segment slices and alignments |
+| `cognates.csv` / `cognatesets.csv` | **Etymon-based cognates**: each set groups all reflexes of one etymon, *including borrowed ones*, and a `Transmission` column marks each as inherited, borrowed or unknown (see [SCHEMA.md](SCHEMA.md#etymon-based-cognates)). 501 Kuliak sets so far (1,328 root-level judgments), with segment slices and alignments |
 | `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
 | `morphlabels.csv` | The labels used in morphological analyses, with their meanings, per language |
 | `orthographies.csv` | A registry of orthographic systems and transliteration conventions used in source materials |
