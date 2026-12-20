@@ -45,6 +45,10 @@ Export rules
   was withheld (a withheld donor form is only unlinked); cognate sets left
   with no members; sources.bib entries for non-releasable sources.
   IDs are still assigned to withheld rows, so numbering never collides.
+* EALex.xlsx: the same public tables are also written to one workbook in the
+  repo root (one tab per CSV, plus a sources tab and an About tab), for people
+  who prefer spreadsheets. It is built from the staged CSVs after the privacy
+  checks, so it never holds anything cldf/ doesn't.
 """
 import csv, os, re, shutil, sys, tempfile
 
@@ -266,7 +270,67 @@ for fname in outputs:
     text = open(os.path.join(staging, fname), encoding="utf-8").read()
     if EMAIL.search(text) or any(v and v in text for v in private_values):
         sys.exit(f"STOP: contact data found in {fname}. Nothing was written to cldf/. (Staged copy: {staging})")
+
+# ── EALex.xlsx: the same public data in one workbook, for spreadsheet users ──
+# Built from the staged CSVs after the privacy scan, so it holds exactly what cldf/ holds.
+from openpyxl import Workbook
+from openpyxl.styles import Font
+from datetime import date
+
+TAB_NAMES = {"parameters.csv": "meanings (parameters)"}
+NUM = re.compile(r"-?(0|[1-9]\d{0,14})(\.\d+)?")  # no leading zeros, so IDs like 0012 stay text
+
+def cell(v):
+    if NUM.fullmatch(v): return float(v) if "." in v else int(v)
+    return v
+
+def add_tab(title, header, rows):
+    ws = book.create_sheet(title[:31])
+    ws.append(header)
+    for r in rows: ws.append([cell(v) for v in r])
+    for c in ws[1]: c.font = Font(bold=True)
+    ws.freeze_panes = "A2"
+    ws.auto_filter.ref = ws.dimensions
+
+book = Workbook()
+about = book.active
+about.title = "About"
+for line in [
+    "East African Lexome (EALex)",
+    f"Generated {date.today().isoformat()} from the CLDF files in the cldf/ folder of",
+    "https://github.com/terrillschrock/east-african-lexome",
+    "",
+    "Each tab holds the same rows as one file in cldf/ (languages.csv, forms.csv, ...).",
+    "The CLDF files are the authoritative version; this workbook is a convenience copy.",
+    "Tables link by ID: e.g. forms.Parameter_ID -> meanings.ID, forms.Language_ID -> languages.ID.",
+    "See README.md and SCHEMA.md in the repository for what each column means.",
+    "",
+    "License: CC BY 4.0 (semantic domain IDs from SIL Rapid Word Collection, CC BY-SA 4.0).",
+    "Please cite EALex as given in README.md.",
+]:
+    about.append([line])
+about["A1"].font = Font(bold=True, size=14)
+about.column_dimensions["A"].width = 100
+
+for fname in outputs:
+    if not fname.endswith(".csv"): continue
+    with open(os.path.join(staging, fname), encoding="utf-8", newline="") as f:
+        rows = list(csv.reader(f))
+    add_tab(TAB_NAMES.get(fname, fname[:-4]), rows[0], rows[1:])
+
+# sources.bib as a table: the same fields the .bib holds, cleared sources only
+SRC_COLS = ["ID", "Author", "Year", "Title", "Publisher", "Place", "Journal", "Volume", "Pages", "URL",
+            "Language_Covered", "Region_Covered", "Source_Type", "License"]
+src_rows = [[r.get(c, "") for c in SRC_COLS] for r in sources if r.get("ID") in cleared]
+check_private("sources tab", SRC_COLS, src_rows)
+add_tab("sources", SRC_COLS, src_rows)
+
+xlsx_path = os.path.join(os.path.dirname(os.path.abspath(REPO_CLDF_FOLDER)), "EALex.xlsx")
+book.save(os.path.join(staging, "EALex.xlsx"))
+
 for fname in outputs:
     shutil.copy(os.path.join(staging, fname), os.path.join(REPO_CLDF_FOLDER, fname))
+shutil.copy(os.path.join(staging, "EALex.xlsx"), xlsx_path)
 shutil.rmtree(staging)
+print(f"  EALex.xlsx        written to {xlsx_path}")
 print("\nPrivacy checks passed. Done. Review the diff, then commit and push.")

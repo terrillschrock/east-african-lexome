@@ -49,6 +49,8 @@ The `cldf/` folder contains:
 | `sources.bib` | The sources cleared for publication (openly licensed, or used with the rights holder's permission) |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |
 
+**Prefer spreadsheets?** [EALex.xlsx](EALex.xlsx) in the top folder holds the same data in one Excel workbook, with one tab per file above plus a sources tab. It opens in Excel, LibreOffice or Google Sheets. To get it, click the file and then the download button. The CSV files in `cldf/` are the authoritative version, and the workbook is regenerated from them with every update.
+
 A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
 
 Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under CC BY-SA 4.0. RWC domain IDs serve as etic organizational scaffolding rather than claims about indigenous semantic structure.
