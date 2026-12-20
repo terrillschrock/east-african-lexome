@@ -46,12 +46,17 @@ Export rules
   was withheld (a withheld donor form is only unlinked); cognate sets left
   with no members; sources.bib entries for non-releasable sources.
   IDs are still assigned to withheld rows, so numbering never collides.
+* Unicode: every value read from the master is normalized to NFC (e.g.
+  a + U+0301 -> U+00E1), so text typed with different keyboards or imported
+  from different sources matches. Vowel + diacritic pairs with no precomposed
+  form (ɔ̀, ɛ́) stay two code points, which is correct NFC. The master is not
+  modified; the script prints how many cells it changed.
 * EALex.xlsx: the same public tables are also written to one workbook in the
   repo root (one tab per CSV, plus a sources tab and an About tab), for people
   who prefer spreadsheets. It is built from the staged CSVs after the privacy
   checks, so it never holds anything cldf/ doesn't.
 """
-import csv, os, re, shutil, sys, tempfile
+import csv, os, re, shutil, sys, tempfile, unicodedata
 
 try:
     from openpyxl import load_workbook
@@ -93,6 +98,14 @@ if not os.path.isdir(REPO_CLDF_FOLDER): sys.exit(f"cldf folder not found: {REPO_
 print(f"Reading: {SPREADSHEET}\nWriting: {REPO_CLDF_FOLDER}\n")
 wb = load_workbook(SPREADSHEET, data_only=True, read_only=True)
 
+nfc_changed = 0
+def nfc(v):  # NFC-normalize and strip one cell; count cells that change
+    global nfc_changed
+    t = str(v).strip()
+    n = unicodedata.normalize("NFC", t)
+    if n != t: nfc_changed += 1
+    return n
+
 def read_sheet(name):
     rows = wb[name].iter_rows(values_only=True)
     header = next(rows)
@@ -102,7 +115,7 @@ def read_sheet(name):
     if dupes: sys.exit(f"STOP: {name} has duplicate column headers {dupes}. Rename them in the master.")
     out = []
     for r in rows:
-        d = {n: ("" if i >= len(r) or r[i] is None else str(r[i]).strip()) for n, i in zip(names, keep)}
+        d = {n: ("" if i >= len(r) or r[i] is None else nfc(r[i])) for n, i in zip(names, keep)}
         if any(d.values()): out.append(d)
     return names, out
 
@@ -230,7 +243,7 @@ ml = list(wb["MorphLabelTable"].iter_rows(values_only=True))
 hdr = [str(h).strip() if h else "" for h in ml[0]]
 if hdr[:3] != ["Label", "Name", "Description"] or hdr[4:7] != ["Language_ID", "Label", "Notes"]:
     sys.exit(f"STOP: MorphLabelTable layout changed ({hdr[:8]}). Update the morphlabels export.")
-s = lambda v: "" if v is None else str(v).strip()
+s = lambda v: "" if v is None else nfc(v)
 master = {s(r[0]): (s(r[1]), s(r[2])) for r in ml[1:] if s(r[0])}
 labels = []
 for r in ml[1:]:
@@ -364,4 +377,5 @@ for fname in outputs:
 shutil.copy(os.path.join(staging, "EALex.xlsx"), xlsx_path)
 shutil.rmtree(staging)
 print(f"  EALex.xlsx        written to {xlsx_path}")
+if nfc_changed: print(f"  [NFC-normalized {nfc_changed} cell reads; the master still has the un-normalized text]")
 print("\nPrivacy checks passed. Done. Review the diff, then commit and push.")
