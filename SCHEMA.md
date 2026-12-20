@@ -340,10 +340,10 @@ This is a deliberate departure from the convention of most cognate databases and
 Every judgment therefore carries a `Transmission` value, so that users can recover a narrower view:
 
 - `inherited` — the reflex descends from an ancestral form within the family (for Kuliak, a native Kuliak etymon, not a loan).
-- `borrowed` — the language borrowed this reflex directly, from an identified or identifiable donor.
-- `unknown` — the stage cannot be determined. For Kuliak this mostly means the etymon entered by borrowing (typically from Teso-Turkana or another Eastern Nilotic source), but at an undetermined stage: Proto-Ik, Proto-West Kuliak or Proto-Kuliak. Such a reflex may be a direct loan in this language, or inherited within Kuliak from a loan into an ancestor.
+- `borrowed` — the etymon is known to be a loan, borrowed into this language or into one of its ancestors. The stage is often not known: a Teso-Turkana loan in Ik may have entered Ik itself, or Proto-West Kuliak or Proto-Kuliak and been inherited from there. `borrowed` records that the etymon is a loan, not that this language borrowed it directly.
+- `unknown` — whether the reflex is inherited or borrowed has not yet been determined.
 
-**For inheritance-only work,** filter to `Transmission = inherited`. This gives a conservative set that leaves out many old loans which may behave like inherited material inside Kuliak. Adding `unknown` gives those too. Borrowing claims tied to specific forms are in `borrowings.csv`.
+**For inheritance-only work,** filter to `Transmission = inherited`. `unknown` reflexes may turn out to be either, so leave them out for a strict view. Borrowing claims tied to specific forms, with their donors, are in `borrowings.csv`.
 
 ### Judgments are made on roots
 

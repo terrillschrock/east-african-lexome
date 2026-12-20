@@ -23,7 +23,7 @@ A quick guide to every exported column that is EALex-specific or easy to misread
 | cognates.csv | ID | Judgment ID plus a running number per form of the root (`cog-0000001-1`); the running number can shift if senses are added |
 | | Root_ID / Judgment_ID | The root the judgment was made on / the judgment's ID in the master. Judgments are made on roots; each is exported once per form of the root |
 | | Segment_Slice | Positions in the root's Segments that belong to the cognate, counted from 1 (blank = whole root) |
-| | Transmission | `inherited`, `borrowed` or `unknown`. Cognate sets are **etymon-based**: they group all reflexes of one etymon, borrowed ones included. Filter to `inherited` for an inheritance-only view. `unknown` mostly marks loans that entered Kuliak at an undetermined stage (Proto-Ik, Proto-West Kuliak or Proto-Kuliak) |
+| | Transmission | `inherited`, `borrowed` or `unknown`. Cognate sets are **etymon-based**: they group all reflexes of one etymon, borrowed ones included. Filter to `inherited` for an inheritance-only view. `borrowed` means the etymon is a loan into this language *or an ancestor*, at a stage that is often unknown; `unknown` means not yet determined |
 | | Alignment | The sliced segments only, aligned to equal width within the set; labialized/palatalized consonants split into C + `w`/`j` here even when Segments keeps them whole |
 | | Alignment_Method | `manual`, or `SCA (draft)` for LingPy suggestions not yet edited |
 | cognatesets.csv | Description | Short lowercase label for the set's core meaning |
