@@ -678,6 +678,67 @@
       }
     },
     {
+      "url": "partsofspeech.csv",
+      "dc:description": "Crosswalk from each source's part-of-speech labels (forms.csv Source_POS) to the 15 coarse EALex Part_Of_Speech codes. Name and Description give the code's meaning.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "ID",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Language_ID, Source and Source_POS joined by '_'"
+          },
+          {
+            "name": "Language_ID",
+            "datatype": "string",
+            "required": true
+          },
+          {
+            "name": "Source",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Source ID, as in sources.bib"
+          },
+          {
+            "name": "Source_POS",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "Label as used in the source"
+          },
+          {
+            "name": "Part_Of_Speech",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "EALex code: ADJ ADV COMP CONJ DEM INTER INTJ N NEG NUM PART PREP PRO QUANT V"
+          },
+          {
+            "name": "Name",
+            "datatype": "string"
+          },
+          {
+            "name": "Description",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "columnReference": [
+              "Language_ID"
+            ],
+            "reference": {
+              "resource": "languages.csv",
+              "columnReference": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
       "url": "orthographies.csv",
       "dc:description": "Custom registry of orthography systems used in source materials.",
       "tableSchema": {

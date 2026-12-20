@@ -27,6 +27,8 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 - `Root_ID` groups the forms of each root; cognate judgments are made on roots and exported once per form of the root
 - New `languagenodes.csv` (Glottolog family and subfamily nodes), used for loan donors known only to a group
 - New `morphlabels.csv`: every label used in `Morphological_Analysis`, with its meaning, per language
+- New `partsofspeech.csv`: the 15 `Part_Of_Speech` codes with definitions, and the crosswalk from each source's labels
+- New `EALex.xlsx`: all public tables in one Excel workbook
 - `Part_Of_Speech` reduced to 15 coarse codes and filled for every form
 - Release filter: only data from sources with permission `granted` or `not_required` is exported
 - Export script refuses to publish contact data from the private PeopleTable
