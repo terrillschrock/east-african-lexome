@@ -285,14 +285,7 @@ Four columns track the project's progress per language. They feed the Dashboard 
 
 ## Sources
 
-The SourceTable is the project's bibliography. Each source represents a publication, dataset, or direct contribution from which forms are extracted. Sources are tiered by coverage:
-
-- Pan-regional comparative wordlists and surveys
-- Family-level comparative studies
-- Language-specific dictionaries, grammars, and field notes
-- Direct contributions from named linguists
-
-Source records include standard bibliographic fields (author, year, title, publisher, etc.) plus EALex-specific provenance metadata: `Data_Stream` (`published`, `grey literature` or `direct contribution`), the orthography the source uses, copyright holder, license and permission status, and three data-quality fields — `Tone_Marking`, `ATR_Phonation_Marking` and `Vowel_Length_Marking` (`yes` / `partial` / `no` / `unknown`) — recording whether the source marks these features. A source lacking tone marking is not excluded; the field makes the gap explicit so untoned forms are never mistaken for toned ones.
+The SourceTable is the project's bibliography: the publications, datasets, databases and direct contributions that EALex draws on, including sources identified for future work. Each record has standard bibliographic fields (`Type`, author, year, title, publisher, etc.), what the source covers (`Language_Covered`, `Region_Covered`), what kind of resource it is (`Source_Type`: dictionary, grammar, wordlist, database, misc), and EALex-specific provenance metadata: `Data_Stream` (`published`, `grey literature` or `direct contribution`), the orthography the source uses, copyright holder, license and permission status, and three data-quality fields — `Tone_Marking`, `ATR_Phonation_Marking` and `Vowel_Length_Marking` (`yes` / `partial` / `no` / `unknown`) — recording whether the source marks these features. A source lacking tone marking is not excluded; the field makes the gap explicit so untoned forms are never mistaken for toned ones.
 
 ### Permission status and the release filter
 
