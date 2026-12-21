@@ -18,7 +18,7 @@ The first version of EALex that contains lexical data. The dataset is published 
 | Orthographies | 6 |
 | Morphological labels | 45 labels, 55 language-specific uses |
 
-Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plural` and `Source_Singular`. Each form records its root, morphological analysis, plural or singular where recorded, and segmentation of the root.
+Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plural` and `Source_Singular`. Each form records its morphological analysis, lexical root, root segmentation, and plural or singular/singulative where recorded.
 
 ### Changes since v0.1.0 (April 2026)
 
@@ -45,10 +45,9 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 ### Known limitations
 
 - Three languages have forms so far. This is a first release of the infrastructure plus the Kuliak languages, not yet a broad comparative resource.
-- Soo and Nyang'i data come largely from semi-speakers and vary from token to token; treat apparent irregularities with caution.
+- Soo and Nyang'i data come largely from semi-speakers and may vary from token to token; treat apparent irregularities with caution.
 - A form links to one meaning (CLDF's `Parameter_ID` takes a single value). The senses of one root are grouped by `Root_ID`, and very specific meanings connect to general ones through `Broader_ID`.
 - Because cognate judgments cover a root's whole range of meaning, a set may contain several senses per language. Filter by meaning if a tool expects one form per language per set.
-- Many alignments are LingPy drafts (`Alignment_Method` = `SCA (draft)`) still awaiting manual review.
 - No donor forms are linked in `borrowings.csv` yet (`Source_Form_ID` is empty until donor-language data is imported).
 - The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
 
