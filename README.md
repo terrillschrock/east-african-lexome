@@ -2,7 +2,7 @@
 
 A comprehensive, machine-readable lexical database for the languages of East Africa — designed as research infrastructure for African historical linguistics in the era of computational and quantitative methods.
 
-EALex aims to bring "lexomics" to a region whose linguistic richness has long been studied through patchwork sources rather than as an integrated whole. The project is structured as a **lexome**: a registry of the lexical roots, stems, and admitted compounds from which each language's lexicon is generated, rather than a catalog of every form each language has ever produced. The goal is to document the etymologically heritable substrate of East African languages, organized for both cross-linguistic comparison and language-specific lexicography.
+EALex aims to bring "lexomics" to a region whose linguistic richness has long been studied through patchwork sources rather than as an integrated whole. The project is structured as a **lexome**: a registry of the lexical roots and stems from which each language's lexicon is generated, rather than a catalog of every form each language has ever produced. The goal is to document the etymologically heritable substrate of East African languages, organized for both cross-linguistic comparison and language-specific lexicography.
 
 ## Scope
 
@@ -28,7 +28,7 @@ The public files contain only data cleared for publication. The master spreadshe
 
 ## Goal
 
-The project's working target is **one million attested lexical roots and stems** — an average of roughly 2,400 entries per language, though some languages will contribute many more (the project lead's own Ik dictionary, the first language imported, contributes more than 5,000 forms) and others far fewer.
+The project's working target is **one million attested lexical roots and stems** — an average of roughly 2,400 entries per language.
 
 ## Data format
 
@@ -65,7 +65,7 @@ Active work:
 1. Kuliak: first DOI release, and continued cognate and loan work
 2. Southern Nilotic: Pökoot and Sengwer data in preparation for import
 3. Openly licensed dictionaries of Ruuli, Beja, and Moro in pipeline
-4. Eastern Nilotic on the horizon
+4. Eastern Nilotic and Great Lakes Bantu on the horizon
 5. Systematic source acquisition and lexical data harvesting, language by language
 
 ## Contributing
@@ -109,7 +109,7 @@ EALex is maintained by **Terrill Schrock**, a linguist with eight years of field
 
 ## A note on AI collaboration
 
-EALex is being built with the assistance of Anthropic's Claude as a sustained thinking partner and drafting tool. The AI plays a substantial role in strategizing, drafting and refining documentation, structuring the data model, stress-testing methodological decisions through dialogue, assisting with semantic domain tagging at scale during import, and editing data at scale. The AI's outputs are reviewed, edited, and verified by the maintainer at every stage. Decisions about scholarly substance — the scope of the language inventory, the lexome model and root-centric architecture, the reconciliation of Glottolog and Ethnologue, override decisions for individual languages, and the project's overall methodological framing — remain the maintainer's. EALex is offered in the spirit of methodological transparency about how the project is being assembled.
+EALex is built with substantial help from Anthropic's Claude AI, used as a working collaborator throughout the project. Claude helped shape the documentation and data model and now writes and runs the import scripts, applies the maintainer's conventions across whole datasets (orthography, tone, segmentation, roots, POS), proposes meaning links, semantic-domain tags, and cognate candidates, and keeps the master and its CLDF export up to date. The maintainer reviews all AI output, and every scholarly decision remains his. See the Ethics Statement for details.
 
 ## Acknowledgements
 
