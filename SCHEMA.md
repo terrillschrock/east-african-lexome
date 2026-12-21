@@ -38,8 +38,8 @@ The lexome contains the building blocks from which each language's lexicon is ge
 ### Admitted
 
 - **Lexical roots** — the morphological units that bear etymological identity, recorded in the form the language's tradition supports (a bare root where the language allows it, or an abstract bound root where the language requires affixation for all surface forms). Bound roots are marked with the language's conventional marker (often a trailing hyphen).
-- **Stems** — root plus derivational morphology, where the stem rather than the root is the language's standard citation form. The choice between root and stem is per-language and recorded in the language's `Comment` in LanguageTable.
-- **Citation forms with conventional inflection** — many languages cite nouns and verbs with obligatory inflectional morphology: Ik nouns in the singular nominative, Bantu nouns with their noun-class prefix, Semitic verbs in a 3sg perfect, and so on. The citation form is admitted as the lexome entry shape for that language; the Root field captures the underlying morphological identity, and Morphological_Analysis records the decomposition.
+- **Stems** — root plus derivational morphology, where the stem rather than the root is the language's standard citation form. The choice between root and stem is per-language and documented in each language's citation policy (LanguageTable `Citation_Policy_Notes`).
+- **Citation forms with conventional inflection** — many languages cite nouns and verbs with obligatory inflectional morphology: Ik nouns in the singular nominative, Bantu nouns with their noun-class prefix, Semitic verbs in a 3sg perfect, and so on. The citation form is admitted as the lexome entry shape per the language's citation policy; the Root field captures the underlying morphological identity, and Morphological_Analysis records the decomposition.
 - **Compounds with stable lexical identity** — admitted when the compound has acquired meaning or distribution that isn't fully predictable from its components.
 - **Lexicalized derivatives** — admitted when the meaning of the derivative has specialized beyond what the derivational process predicts.
 - **Bound lexical morphemes** — admitted when they carry lexical content, regardless of restricted distribution. Includes cranberry morphs, fossilized roots, and similar.
@@ -235,7 +235,7 @@ On each Glottolog release:
 
 1. Pull from the versioned `glottolog-cldf` release (a tagged DOI release, never `master`) and record the version string.
 2. Regenerate only the Glottolog-derived fields: Name, Glottocode, ISO639P3code, Latitude, Longitude, Family, Country, Endangerment. Regenerate LanguagenodeTable from the same release.
-3. Never touch project-owned fields: ID, Comment, Sources_acquired, Data_imported, Forms_collected, Roots_collected, EA_Countries, Subfamily.
+3. Never touch project-owned fields: ID, Comment, Citation_Policy_Notes, Sources_acquired, Data_imported, Forms_collected, Roots_collected, EA_Countries, Subfamily.
 4. Reapply the documented divergences above.
 5. Produce a **diff, not an overwrite**. The valuable output is the change report. Retired or merged Glottocodes are the real risk: a retired code silently breaks `FormTable.Language_ID` and BorrowingTable donor references in a way an endangerment change never will.
 
@@ -267,6 +267,10 @@ The blank-code convention applies when EALex includes a language on independent 
   AES values are inherited from Glottolog, which relays Ethnologue's assessment. The underlying evidence is often thin and sometimes carries an explicit confidence figure (Nyang'i's is recorded at 20 percent certainty). The value is therefore a pointer to a judgment, not a measurement.
 
   Where the project holds better information than the source, the value may be overridden locally. An override must be documented per-language in the row's Comment, never applied silently, and must be listed among the documented divergences above so that a resync reapplies it. **No local overrides are currently in force.**
+
+### Citation policy
+
+The `Citation_Policy_Notes` field documents per-language conventions for what counts as a lexome entry: whether forms are recorded as roots, stems, or full citation forms; what morphological stripping is applied to get from the citation form to the Root; and how bound roots are marked. Most languages share patterns; each gets its own brief note as it's imported. The field is a working note in the master and is not exported.
 
 ### Progress tracking
 
