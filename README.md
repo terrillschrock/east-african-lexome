@@ -20,7 +20,7 @@ EALex's data model has three core entities:
 - **Meanings** — semantic nodes that one or more languages have lexicalized. The registry contains both densely-attested comparative concepts (drawn from SIL CAWL, Leipzig-Jakarta, Swadesh, and community contributions) and sparsely-attested language-specific senses surfaced during import. A meaning's position on the core-to-satellite continuum is observed from attestation density, not assigned a priori.
 - **Languages** — the 446 East African speech varieties in scope, with geographic, genealogical, sociolinguistic, and per-language citation-policy metadata.
 
-A separate `MeaningRelations` table records explicit semantic relationships between meanings — synonymy, colexification, taxonomic siblings, attested semantic shifts — providing a home for emic observations about how specific languages organize semantic space.
+A separate `MeaningRelations` table (not yet utilized) records explicit semantic relationships between meanings — synonymy, colexification, taxonomic siblings, attested semantic shifts — providing a home for emic observations about how specific languages organize semantic space.
 
 For the full data model, see [SCHEMA.md](SCHEMA.md).
 
@@ -63,9 +63,10 @@ EALex is in the **early data phase**. The three Kuliak languages are in: Ik (5,4
 Active work:
 
 1. Kuliak: first DOI release, and continued cognate and loan work
-2. Southern Nilotic: Pokoot and Datooga, as permissions allow; openly licensed dictionaries from elsewhere in the region (e.g. Ruuli, Beja, Moro)
-3. Concepticon mapping pass for the comparative-anchor layer
-4. Systematic source acquisition and lexical data harvesting, language by language
+2. Southern Nilotic: Pökoot and Sengwer data in preparation for import
+3. Openly licensed dictionaries of Ruuli, Beja, and Moro in pipeline
+4. Eastern Nilotic on the horizon
+5. Systematic source acquisition and lexical data harvesting, language by language
 
 ## Contributing
 
@@ -108,7 +109,7 @@ EALex is maintained by **Terrill Schrock**, a linguist with eight years of field
 
 ## A note on AI collaboration
 
-EALex is being built with the assistance of Anthropic's Claude as a sustained thinking partner and drafting tool. The AI plays a substantial role in compiling and organizing the source bibliography, drafting and refining documentation, structuring the data model, stress-testing methodological decisions through dialogue, and — looking ahead — assisting with semantic domain tagging at scale during import. The AI's outputs are reviewed, edited, and verified by the maintainer at every stage. Decisions about scholarly substance — the scope of the language inventory, the lexome model and root-centric architecture, the reconciliation of Glottolog and Ethnologue, override decisions for individual languages, and the project's overall methodological framing — remain the maintainer's. EALex is offered in the spirit of methodological transparency about how the project is being assembled.
+EALex is being built with the assistance of Anthropic's Claude as a sustained thinking partner and drafting tool. The AI plays a substantial role in strategizing, drafting and refining documentation, structuring the data model, stress-testing methodological decisions through dialogue, assisting with semantic domain tagging at scale during import, and editing data at scale. The AI's outputs are reviewed, edited, and verified by the maintainer at every stage. Decisions about scholarly substance — the scope of the language inventory, the lexome model and root-centric architecture, the reconciliation of Glottolog and Ethnologue, override decisions for individual languages, and the project's overall methodological framing — remain the maintainer's. EALex is offered in the spirit of methodological transparency about how the project is being assembled.
 
 ## Acknowledgements
 
