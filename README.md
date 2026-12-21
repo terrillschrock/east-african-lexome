@@ -109,7 +109,7 @@ EALex is maintained by **Terrill Schrock**, a linguist with eight years of field
 
 ## A note on AI collaboration
 
-EALex is built with substantial help from Anthropic's Claude AI, used as a working collaborator throughout the project. Claude helped shape the documentation and data model and now writes and runs the import scripts, applies the maintainer's conventions across datasets (orthography, tone, segmentation, roots, POS), proposes meaning links, semantic-domain tags, and cognate candidates, and keeps the master and its CLDF export up to date. The maintainer reviews all AI output, and every scholarly decision remains his. See the Ethics Statement for details.
+EALex is built with substantial help from Anthropic's Claude AI, used as a working collaborator throughout the project. Claude helped shape the documentation and data model and now writes and runs the import scripts, applies the maintainer's conventions across datasets (orthography, tone, segmentation, roots, POS), proposes meaning links, semantic-domain tags, and cognate candidates, and keeps the master and its CLDF export up to date. The maintainer reviews all AI output, and every scholarly decision remains his. See the [Ethics Statement](ETHICS.md) for details.
 
 ## Acknowledgements
 
