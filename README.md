@@ -1,12 +1,12 @@
 # East African Lexome (EALex)
 
-A comprehensive, machine-readable lexical database for the languages of East Africa — designed as research infrastructure for African historical linguistics in the era of computational and quantitative methods.
+A comprehensive, machine-readable lexical database for the languages of Eastern Africa — designed as research infrastructure for Africanist etymology and historical linguistics in the era of computational and quantitative methods.
 
 EALex aims to bring "lexomics" to a region whose linguistic richness has long been studied through patchwork sources rather than as an integrated whole. The project is structured as a **lexome**: a registry of the lexical roots and stems from which each language's lexicon is generated, rather than a catalog of every form each language has ever produced. The goal is to document the etymologically heritable substrate of East African languages, organized for both cross-linguistic comparison and language-specific lexicography.
 
 ## Scope
 
-EALex covers **446 languages** spoken across **ten East African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory mirrors Glottolog CLDF v5.3 (pinned; regenerated on each Glottolog release rather than edited in place), with four documented divergences where regional expertise or the documentation literature warranted it: two dialects promoted to languages (Sengwer, Labwor), one language with no Glottolog entry (Ketebo), and one identifier correction. See the Languages section of [SCHEMA.md](SCHEMA.md) and [RECONCILIATION.md](RECONCILIATION.md).
+EALex covers **446 languages** spoken across **ten Eastern African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory mirrors Glottolog CLDF v5.3 (pinned; regenerated on each Glottolog release rather than edited in place), with four documented divergences where regional expertise or the documentation literature warranted it: two dialects promoted to languages (Sengwer, Labwor), one language with no Glottolog entry (Ketebo), and one identifier correction. See the Languages section of [SCHEMA.md](SCHEMA.md) and [RECONCILIATION.md](RECONCILIATION.md).
 
 The languages span many families. The largest are Atlantic-Congo (170 languages, largely Bantu), Afro-Asiatic (64), and Nilotic (59), followed by Central Sudanic, Ta-Ne-Omotic, Nubian, Surmic, Heibanic and others, plus 19 isolates and unclassified languages.
 
@@ -20,7 +20,7 @@ EALex's data model has three core entities:
 - **Meanings** — semantic nodes that one or more languages have lexicalized. The registry contains both densely-attested comparative concepts (drawn from SIL CAWL, Leipzig-Jakarta, Swadesh, and community contributions) and sparsely-attested language-specific senses surfaced during import. A meaning's position on the core-to-satellite continuum is observed from attestation density, not assigned a priori.
 - **Languages** — the 446 East African speech varieties in scope, with geographic, genealogical, sociolinguistic, and per-language citation-policy metadata.
 
-A separate `MeaningRelations` table (not yet utilized) records explicit semantic relationships between meanings — synonymy, colexification, taxonomic siblings, attested semantic shifts — providing a home for emic observations about how specific languages organize semantic space.
+A separate `MeaningRelations` table (not yet exported) records explicit semantic relationships between meanings — synonymy, colexification, taxonomic siblings, attested semantic shifts — providing a home for emic observations about how specific languages organize semantic space.
 
 For the full data model, see [SCHEMA.md](SCHEMA.md).
 
@@ -109,7 +109,7 @@ EALex is maintained by **Terrill Schrock**, a linguist with eight years of field
 
 ## A note on AI collaboration
 
-EALex is built with substantial help from Anthropic's Claude AI, used as a working collaborator throughout the project. Claude helped shape the documentation and data model and now writes and runs the import scripts, applies the maintainer's conventions across whole datasets (orthography, tone, segmentation, roots, POS), proposes meaning links, semantic-domain tags, and cognate candidates, and keeps the master and its CLDF export up to date. The maintainer reviews all AI output, and every scholarly decision remains his. See the Ethics Statement for details.
+EALex is built with substantial help from Anthropic's Claude AI, used as a working collaborator throughout the project. Claude helped shape the documentation and data model and now writes and runs the import scripts, applies the maintainer's conventions across datasets (orthography, tone, segmentation, roots, POS), proposes meaning links, semantic-domain tags, and cognate candidates, and keeps the master and its CLDF export up to date. The maintainer reviews all AI output, and every scholarly decision remains his. See the Ethics Statement for details.
 
 ## Acknowledgements
 
