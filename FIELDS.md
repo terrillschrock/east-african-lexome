@@ -31,7 +31,7 @@ A quick guide to every exported column that is EALex-specific or easy to misread
 | | Source_Language | Donor when known: a `languages.csv` ID, or a `languagenodes.csv` ID when the donor is known only to a group |
 | morphlabels.csv | ID, Language_ID, Label, Name, Description, Notes | Every label used in `Morphological_Analysis`, per language: `Name` and `Description` are the label's general meaning, `Notes` its use in that language |
 | partsofspeech.csv | ID, Language_ID, Source, Source_POS, Part_Of_Speech, Name, Description | Crosswalk from each source's labels (`Source_POS` in forms.csv) to the 15 `Part_Of_Speech` codes; `Name` and `Description` define the code |
-| languagenodes.csv | ID, Level, Parent_ID | Glottolog v5.3 family/subfamily nodes (`lexome_xxxx-nd`) above the languages in scope |
+| languagenodes.csv | ID, Level, Parent_ID | Glottolog v5.4 family/subfamily nodes (`lexome_xxxx-nd`) above the languages in scope |
 | sources.bib | `note` | Language/region covered, source type, data stream (`published`, `grey literature`, `direct contribution`), license, comment |
 
 **IDs** are a prefix plus a zero-padded number: `form-NNNNNNNN`, `root-NNNNNNNN`, `meaning-NNNNNN`, `cog-NNNNNNN`, `cogset-NNNNNN`, `bor-NNNNNNN`. They are never reused or renumbered once published; deleted rows leave gaps. Retired meaning IDs stay in the master with a blank name and are not exported.

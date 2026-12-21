@@ -76,7 +76,7 @@ Please include source citations or other evidence for the correction where possi
 
 ## Proposing new languages
 
-EALex's scope is built on Glottolog CLDF v5.3 with a small number of documented divergences (see the Languages section of [SCHEMA.md](SCHEMA.md)). If you believe a language is missing from scope — particularly a cross-border variety, a recently recognized community, or a language without current Glottolog representation — open an issue or email with:
+EALex's scope is built on Glottolog CLDF v5.4 with a small number of documented divergences (see the Languages section of [SCHEMA.md](SCHEMA.md)). If you believe a language is missing from scope — particularly a cross-border variety, a recently recognized community, or a language without current Glottolog representation — open an issue or email with:
 
 - The language's name(s) and any alternative names
 - Geographic distribution and approximate speaker population

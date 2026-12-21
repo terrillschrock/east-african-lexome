@@ -196,7 +196,7 @@ Whether data came from a publication or a direct contribution is a property of t
 
 The LanguageTable is a **mirror of Glottolog**, not an independently maintained list. Its membership and its Glottolog-derived fields are regenerated from a pinned release rather than edited in place.
 
-**Currently synchronised against Glottolog CLDF v5.3** (446 languoids). The pinned version is recorded here and in the README; a resync updates both. The reconciliation that set up this inventory is recorded in [RECONCILIATION.md](RECONCILIATION.md).
+**Currently synchronised against Glottolog CLDF v5.4** (446 languoids). The pinned version is recorded here and in the README; a resync updates both. The reconciliation that set up this inventory is recorded in [RECONCILIATION.md](RECONCILIATION.md).
 
 Membership rules:
 
@@ -374,7 +374,7 @@ Donor forms are linked retroactively as donor-language data is imported; until t
 
 ## Language nodes
 
-LanguagenodeTable (exported as `languagenodes.csv`) lists the Glottolog v5.3 family and subfamily nodes above the languages in LanguageTable. IDs are `lexome_xxxx-nd`; each row has `Name`, `Glottocode`, `Level` (`family` or `subfamily`) and `Parent_ID`. Its main use is as a donor value in the BorrowingTable.
+LanguagenodeTable (exported as `languagenodes.csv`) lists the Glottolog v5.4 family and subfamily nodes above the languages in LanguageTable. IDs are `lexome_xxxx-nd`; each row has `Name`, `Glottocode`, `Level` (`family` or `subfamily`) and `Parent_ID`. Its main use is as a donor value in the BorrowingTable.
 
 ---
 

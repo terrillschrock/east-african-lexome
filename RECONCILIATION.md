@@ -62,6 +62,17 @@ provenance could not be recovered. No local overrides are currently in force.
 Distribution: not endangered 236 · threatened 83 · shifting 89 · moribund 13 ·
 nearly extinct 4 · extinct 29 · unrated 6.
 
+## Resync to v5.4 (December 2026)
+
+Resynced to `glottolog-cldf` **v5.4** (pinned tag) on 2026-12-21. Names, ISO codes,
+coordinates, countries, family and level were unchanged for all 445 languages with a
+Glottocode, and v5.4 adds no new languages in the ten countries. Changes applied:
+
+- Endangerment (AES): Terik not endangered → shifting; Hehe and Kerewe not endangered → threatened.
+- Language node `sida1247` renamed Sidaama-Hadiyya-Kambaata → Northern Highland East Cushitic (EALex ID `lexome_shka-nd` unchanged).
+- Njalgulgule (`njal1239`) is now classified under Nyala Dajuic within Western Dajuic. Its Subfamily value is project-owned and was left as Western Dajuic.
+- LanguageTable `Source_Name` now reads `Glottolog CLDF v5.4` for every language with a Glottocode (it previously mixed v5.2 and v5.3 labels; all names were checked against v5.3 and v5.4).
+
 ## Open items
 
 1. **Geographic edge cases.** Country resolution was tested against Natural Earth
