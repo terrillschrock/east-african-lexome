@@ -10,7 +10,7 @@ EALex covers **446 languages** spoken across **ten Eastern African nations**: Bu
 
 The languages span many families. The largest are Atlantic-Congo (170 languages, largely Bantu), Afro-Asiatic (64), and Nilotic (59), followed by Central Sudanic, Ta-Ne-Omotic, Nubian, Surmic, Heibanic and others, plus 19 isolates and unclassified languages.
 
-About 42 percent of the languages in scope (187 of 446) are classified as threatened, shifting, moribund, or nearly extinct under Glottolog's Agglomerated Endangerment Status (AES) ratings, and a further 27 are extinct, making documentation efforts time-sensitive.
+About 43 percent of the languages in scope (190 of 446) are classified as threatened, shifting, moribund, or nearly extinct under Glottolog's Agglomerated Endangerment Status (AES) ratings, and a further 27 are extinct, making documentation efforts time-sensitive.
 
 ## What's in the lexome
 
