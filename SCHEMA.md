@@ -408,7 +408,7 @@ The full lexome encoded in CLDF, with `parameters.csv` (MeaningTable) containing
 `Segments` holds the space-separated segmentation of `Root` (not of `Form`), in IPA, and is the input for alignment and cognate-detection tools. (For the separate handling of labialized consonants in cognate alignments, see [Cognates](#cognates).) Conventions:
 
 - Segmentation follows the phonological analysis behind the source, where there is one. Labialized and palatalized consonants are single segments (`kʷ`) where the source's analysis treats them as unit phonemes, and two segments, C + `w` / `j` (`k w ɛ̀ t á`), where it does not. So Ik (Schrock) and Soo (Carlin) split them, while Nyang'i (Beer) keeps them as units.
-- Contrastive unit phonemes stay single segments even where similar sequences are split, e.g. Ik `ɦʲ`. In the few Ik forms taken from Heine (1999), his `lʲ` is kept as a unit, since it is his rendering of that sound.
+- Contrastive unit phonemes stay single segments even where similar sequences are split, e.g. Ik `ɦʲ`.
 - Every vowel carries a tone mark; unmarked (low) vowels are written with a grave accent.
 - Ik's single rhotic is written `r`, although Schrock (2014) analyses it as a flap `ɾ` with a trill allophone; the two vary freely, and `r` aligns Ik with the other Kuliak data.
 
