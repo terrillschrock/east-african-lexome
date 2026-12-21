@@ -6,7 +6,7 @@ EALex aims to bring "lexomics" to a region whose linguistic richness has long be
 
 ## Scope
 
-EALex covers **446 languages** spoken across **ten Eastern African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory mirrors Glottolog CLDF v5.3 (pinned; regenerated on each Glottolog release rather than edited in place), with four documented divergences where regional expertise or the documentation literature warranted it: two dialects promoted to languages (Sengwer, Labwor), one language with no Glottolog entry (Ketebo), and one identifier correction. See the Languages section of [SCHEMA.md](SCHEMA.md) and [RECONCILIATION.md](RECONCILIATION.md).
+EALex covers **446 languages** spoken across **ten Eastern African nations**: Burundi, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda. The languoid inventory mirrors Glottolog CLDF v5.4 (pinned; regenerated on each Glottolog release rather than edited in place), with four documented divergences where regional expertise or the documentation literature warranted it: two dialects promoted to languages (Sengwer, Labwor), one language with no Glottolog entry (Ketebo), and one identifier correction. See the Languages section of [SCHEMA.md](SCHEMA.md) and [RECONCILIATION.md](RECONCILIATION.md).
 
 The languages span many families. The largest are Atlantic-Congo (170 languages, largely Bantu), Afro-Asiatic (64), and Nilotic (59), followed by Central Sudanic, Ta-Ne-Omotic, Nubian, Surmic, Heibanic and others, plus 19 isolates and unclassified languages.
 
