@@ -38,7 +38,7 @@ The lexome contains the building blocks from which each language's lexicon is ge
 ### Admitted
 
 - **Lexical roots** — the morphological units that bear etymological identity, recorded in the form the language's tradition supports (a bare root where the language allows it, or an abstract bound root where the language requires affixation for all surface forms). Bound roots are marked with the language's conventional marker (often a trailing hyphen).
-- **Stems** — root plus derivational morphology, where the stem rather than the root is the language's standard citation form. The choice between root and stem is per-language and documented in each language's citation policy.
+- **Stems** — root plus derivational morphology, where the stem rather than the root is the language's standard citation form. The choice between root and stem is per-language and documented in each language's citation policy (LanguageTable `Citation_Policy_Notes`).
 - **Citation forms with conventional inflection** — many languages cite nouns and verbs with obligatory inflectional morphology: Ik nouns in the singular nominative, Bantu nouns with their noun-class prefix, Semitic verbs in a 3sg perfect, and so on. The citation form is admitted as the lexome entry shape per the language's citation policy; the Root field captures the underlying morphological identity, and Morphological_Analysis records the decomposition.
 - **Compounds with stable lexical identity** — admitted when the compound has acquired meaning or distribution that isn't fully predictable from its components.
 - **Lexicalized derivatives** — admitted when the meaning of the derivative has specialized beyond what the derivational process predicts.
@@ -66,36 +66,30 @@ Meanings are not curated comparative concepts in the lexibank sense, though a cu
 
 Meanings vary in attestation density. Some are densely attested across most languages in scope (BODY, WATER, EAT, NUMBERS); these are at the core end of the continuum. Some are attested in only one or a handful of languages (CLEAR LIQUID IN THE STOMACH OF A SLAUGHTERED ELEPHANT, specific ritual roles, specific ethnobotanical categories); these are at the satellite end.
 
-The continuum is observed rather than imposed. A meaning's position is a function of how many forms attest it across the imported corpus, and shifts as the corpus grows. The classification is computed (currently by hit count) rather than assigned.
+The continuum is observed rather than imposed. A meaning's position is a function of how many forms attest it across the imported corpus, and shifts as the corpus grows. The classification is computed rather than assigned: MeaningTable's `Link_count` counts the forms linked to each meaning (a working column, not exported).
 
 ### Comparative anchors
 
-A subset of meanings carry one or more **comparative anchor** tags indicating their provenance from established comparative concept lists. These anchors enable interoperability with the lexibank tradition and serve as a curated comparative-wordlist backbone.
+A subset of meanings are tied to established comparative concept lists, recorded in four columns, each holding the item's number or ID on that list:
 
-Anchor values (pipe-separated, multi-value):
+- `CAWL_ID` — SIL Comparative African Wordlist
+- `Swadesh_100` — Swadesh 100-item list
+- `Swadesh_207` — Swadesh 207-item list
+- `LJ_100` — Leipzig-Jakarta 100-item list
 
-- `CAWL` — SIL Comparative African Wordlist
-- `LJ100` — Leipzig-Jakarta 100-item list
-- `Swadesh100` — Swadesh 100-item list
-- `Swadesh207` — Swadesh 207-item list
-- `RVN_<contributor>_<year>` — contributions from community calls to the Rift Valley Network mailing list, with named contributors and year
-- `EALEX_<year>` — maintainer's curated additions
-- `imported_from_<dataset_id>` — organic growth from imported datasets keyed to Concepticon
+A meaning may be on several lists. These anchors enable interoperability with the lexibank tradition. They are annotation, not gatekeeping: meanings are admitted to the registry regardless of anchor status.
 
-A meaning may carry multiple anchors (a CAWL item that is also on LJ100 is tagged both). Meanings without any comparative anchor are language-specific senses extracted during import. The anchor layer is annotation, not gatekeeping; meanings are admitted to the registry regardless of anchor status.
+### Meaning origin
 
-### Sense origin
+`Source_Language` records the language whose import created the meaning, because no existing meaning matched the form being imported (e.g., `lexome_ikkk-ug`). It is blank for meanings that came from the comparative lists rather than from an import.
 
-Each meaning records how it entered the registry:
+### Broader meanings
 
-- `seed` — present in the initial CAWL/Swadesh/LJ-derived seed layer
-- `direct_contribution` — contributed by a named linguist via call or correspondence
-- `maintainer_curation` — added by the project maintainer based on independent knowledge
-- `extracted` — created during import to host a form whose meaning didn't match any existing entry
+`Broader_ID` links a specific meaning to a more general one (e.g., a particular kind of honeycomb to *honeycomb*), so that language-specific meanings stay connected to the general meanings other languages lexicalize.
 
 ### Concepticon mapping
 
-Meanings that correspond to entries in the Concepticon catalog carry a `Concepticon_ID` referencing the Concepticon Set ID. This is a partial overlay — populated for most comparative-anchor meanings and almost no language-specific meanings — and provides stable cross-dataset identifiers for the meanings where it applies. Non-obvious mapping decisions go in `Comment`.
+Meanings that correspond to entries in the Concepticon catalog carry a `Concepticon_ID` referencing the Concepticon Set ID, with the matching `Concepticon_Gloss`. This is a partial overlay — populated for most comparative-anchor meanings and almost no language-specific meanings — and provides stable cross-dataset identifiers for the meanings where it applies. Non-obvious mapping decisions go in `Comment`.
 
 ### Semantic field
 
@@ -108,14 +102,9 @@ Tagging conventions:
 
 The RWC hierarchy is used as an organizational tool for finding and browsing meanings, not as a claim about indigenous semantic structure. Domain assignment is part of the import workflow; for sources without pre-existing tags, an AI-assisted suggestion tool generates candidates that the maintainer reviews.
 
-### Glosses
+### Name
 
-Each meaning has two display fields:
-
-- **Gloss** — natural-language form, in English, used for human display, search, and AI processing. Conventions: verbs without "to" (`walk`, not `to walk`); modifiers in natural English position (`dwarf mongoose`); articles dropped; lowercase except proper nouns; numerals as digits when part of quantities (`20-liter`); parenthetical disambiguators for sense ambiguity or argument-structure splits (`light (adj, pale)`, `walk (vi)`).
-- **Sort_Key** — head-first comma-separated form for dictionary-style sorting (`mongoose, dwarf`; `jerrycan, 20-liter`). Identical to Gloss when the gloss is already a single word or starts with its semantic head.
-
-The two fields exist because they do different work: Gloss optimizes for natural-language display and tool compatibility; Sort_Key optimizes for sorted browsing by semantic head.
+Each meaning's `Name` is a natural-language English gloss, used for display, search, and AI processing. Conventions: verbs without "to" (`walk`, not `to walk`); modifiers in natural English position (`dwarf mongoose`); articles dropped; lowercase except proper nouns; American spelling; numerals as digits when part of quantities (`20-liter`); parenthetical disambiguators for sense ambiguity or argument-structure splits (`light (adj, pale)`, `walk (vi)`).
 
 ### Etic scaffolding
 
@@ -127,7 +116,7 @@ Meaning-level apparatus — comparative anchors, RWC domain tags, Concepticon ID
 
 ### What a form represents
 
-A form is a lexical entry in a specific language, linked to a meaning. Forms are the empirical data of the lexome — what the languages actually use to express each meaning.
+A form is a lexical entry in a specific language, linked to a meaning by `Meaning_ID` (exported as CLDF `Parameter_ID`). `Source_Gloss` keeps the source's own gloss, with English spelling errors corrected and spelling standardized to American English. Forms are the empirical data of the lexome — what the languages actually use to express each meaning.
 
 A single meaning typically has multiple forms attesting it across languages (one per language that lexicalizes the meaning). A single language may have multiple forms linked to the same meaning when grammatical packagings differ (e.g., a noun and a verb both meaning "hunger") or when synonymy/dialectal variation produces multiple lexicalizations.
 
@@ -153,7 +142,7 @@ Regular, predictable inflections are not recorded. Lexically idiosyncratic ones 
 
 ### Root grouping
 
-`Root_ID` (`root-NNNNNNNN`) groups the rows of one language that share a root: the several senses of one word (since `Parameter_ID` takes a single value), and a noun and a verb built on the same root. Rows with the same `Root` get the same `Root_ID`, unless they are homonyms, which are split. Root_IDs are the unit of cognate judgment (see [Cognates](#cognates)). They replace the earlier, never-populated `Lexeme_ID`.
+`Root_ID` (`root-NNNNNNNN`) groups the rows of one language that share a root: the several senses of one word (since `Meaning_ID` takes a single value), and a noun and a verb built on the same root. Rows with the same `Root` get the same `Root_ID`, unless they are homonyms, which are split. Root_IDs are the unit of cognate judgment (see [Cognates](#cognates)). They replace the earlier, never-populated `Lexeme_ID`.
 
 ### Morphological analysis
 
@@ -256,6 +245,7 @@ Each language has:
 
 - **ID** — an EALex-specific identifier in the format `lexome_<short>-<country>` (e.g., `lexome_ikkk-ug` for Ik in Uganda). The short code is typically a 4-character abbreviation; the country suffix is a 2-character lowercase ISO 3166 code indicating the language's primary country of distribution.
 - **Name** — the canonical name used by EALex
+- **Source_Name** — where the name was taken from (e.g., a Glottolog release)
 - **Glottocode** — Glottolog identifier when one exists; blank when no Glottolog entry covers the language
 - **ISO639P3code** — ISO 639-3 code when one exists; blank when none assigned
 
@@ -280,7 +270,7 @@ The blank-code convention applies when EALex includes a language on independent 
 
 ### Citation policy
 
-The `Citation_Policy_Notes` field documents per-language conventions for what counts as a lexome entry — whether forms are recorded as roots, stems, or full citation forms; what morphological stripping is applied; what conventions mark bound roots. Most languages share patterns; each gets its own brief note as it's imported.
+The `Citation_Policy_Notes` field documents per-language conventions for what counts as a lexome entry: whether forms are recorded as roots, stems, or full citation forms; what morphological stripping is applied to get from the citation form to the Root; and how bound roots are marked. Most languages share patterns; each gets its own brief note as it's imported. The field is a working note in the master and is not exported.
 
 ### Progress tracking
 
@@ -411,17 +401,14 @@ The EALex master spreadsheet is the source of truth. A regeneration script produ
 
 ### Top-level CLDF dataset
 
-The full lexome encoded in CLDF, with `MeaningTable` containing all meanings (comparative-anchored and language-specific) and `FormTable` containing all forms. This is the comprehensive view of EALex.
-
-### Nested comparative wordlist
-
-A CLDF-conformant Wordlist nested in `cldf/comparative/`, filtered to comparative-anchored meanings. This provides lexibank-style interoperability for researchers running comparative analyses. The comparative wordlist is a fully CLDF-conformant Wordlist in its own right, with its own metadata file declaring conformance.
+The full lexome encoded in CLDF, with `parameters.csv` (MeaningTable) containing all meanings (comparative-anchored and language-specific) and `FormTable` containing all forms. This is the comprehensive view of EALex.
 
 ### Segmentation
 
 `Segments` holds the space-separated segmentation of `Root` (not of `Form`), in IPA, and is the input for alignment and cognate-detection tools. (For the separate handling of labialized consonants in cognate alignments, see [Cognates](#cognates).) Conventions:
 
-- Labialized and palatalized consonants are written as two segments, C + `w` / `j` (e.g., `k w ɛ̀ t á`), since neither Ik nor Soo analysis treats them as unit phonemes. Ik `ɦʲ` is the one exception and stays a single segment.
+- Segmentation follows the phonological analysis behind the source, where there is one. Labialized and palatalized consonants are single segments (`kʷ`) where the source's analysis treats them as unit phonemes, and two segments, C + `w` / `j` (`k w ɛ̀ t á`), where it does not. So Ik (Schrock) and Soo (Carlin) split them, while Nyang'i (Beer) keeps them as units.
+- Contrastive unit phonemes stay single segments even where similar sequences are split, e.g. Ik `ɦʲ`. In the few Ik forms taken from Heine (1999), his `lʲ` is kept as a unit, since it is his rendering of that sound.
 - Every vowel carries a tone mark; unmarked (low) vowels are written with a grave accent.
 - Ik's single rhotic is written `r`, although Schrock (2014) analyses it as a flap `ɾ` with a trill allophone; the two vary freely, and `r` aligns Ik with the other Kuliak data.
 
@@ -429,7 +416,7 @@ A CLDF-conformant Wordlist nested in `cldf/comparative/`, filtered to comparativ
 
 ## Encoding notes
 
-The current encoding is a multi-sheet Excel workbook with one sheet per entity. The regeneration script reads the workbook and emits CLDF CSVs.
+The current encoding is a multi-sheet Google Sheets spreadsheet with one sheet per entity. The regeneration script reads an export of it and emits CLDF CSVs.
 
 This encoding is a pragmatic medium-term choice. The conceptual model described above is what migrates when EALex eventually adopts a database-backed architecture (PostgreSQL or similar). At that point:
 

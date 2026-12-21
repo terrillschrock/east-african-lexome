@@ -32,7 +32,7 @@ The project's working target is **one million attested lexical roots and stems**
 
 ## Data format
 
-EALex is published in [CLDF (Cross-Linguistic Data Format)](https://cldf.clld.org/) at the top level, with extensions documented in SCHEMA.md to support EALex's lexome model. The top-level CLDF dataset describes the full lexome including language-specific senses; a nested comparative wordlist provides lexibank-style interoperability for researchers using comparative concepts as the unit of analysis.
+EALex is published in [CLDF (Cross-Linguistic Data Format)](https://cldf.clld.org/) at the top level, with extensions documented in SCHEMA.md to support EALex's lexome model. The CLDF dataset describes the full lexome, including language-specific senses.
 
 The `cldf/` folder contains:
 
@@ -52,7 +52,7 @@ The `cldf/` folder contains:
 
 **Prefer spreadsheets?** [EALex.xlsx](EALex.xlsx) in the top folder holds the same data in one Excel workbook, with one tab per file above plus a sources tab. It opens in Excel, LibreOffice or Google Sheets. To get it, click the file and then the download button. The CSV files in `cldf/` are the authoritative version, and the workbook is regenerated from them with every update.
 
-A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
+A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table described in SCHEMA.md is not yet exported.
 
 Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under CC BY-SA 4.0. RWC domain IDs serve as etic organizational scaffolding rather than claims about indigenous semantic structure.
 
