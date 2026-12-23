@@ -50,7 +50,7 @@ The `cldf/` folder contains:
 | `sources.bib` | The sources cleared for publication (openly licensed, or used with the rights holder's permission) |
 | `Wordlist-metadata.json` | The CLDF schema describing the dataset structure |
 
-**Prefer spreadsheets?** [EALex.xlsx](EALex.xlsx) in the top folder holds the same data in one Excel workbook, with one tab per file above plus a sources tab. It opens in Excel, LibreOffice or Google Sheets. To get it, click the file and then the download button. The CSV files in `cldf/` are the authoritative version, and the workbook is regenerated from them with every update.
+**Prefer a spreadsheet?** [EALex.xlsx](EALex.xlsx) in the top folder holds the same data in one Excel workbook, with one tab per file above plus a sources tab. It opens in Excel, LibreOffice or Google Sheets. To get it, click the file and then the download button. The CSV files in `cldf/` are the authoritative version, and the workbook is regenerated from them with every update.
 
 A column-by-column guide to the newer fields is in [FIELDS.md](FIELDS.md). The `MeaningRelations` table described in SCHEMA.md is not yet exported.
 
@@ -58,7 +58,7 @@ Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under
 
 ## Project status
 
-EALex is in the **early data phase**. The three Kuliak languages of Uganda are in: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
+EALex is in the **early data phase**. The three Kuliak languages of Uganda are in as inaugural datasets: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
 
 Active work:
 
