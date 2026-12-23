@@ -1,6 +1,6 @@
 # East African Lexome (EALex)
 
-A comprehensive, machine-readable lexical database for the languages of Eastern Africa — designed as research infrastructure for Africanist etymology and historical linguistics in the era of computational and quantitative methods.
+A comprehensive, machine-readable lexical database for the languages of Eastern Africa — designed as research infrastructure for Africanist etymology and historical linguistics in the era of big(ger) data and computational and quantitative methods capable of handling it.
 
 EALex aims to bring "lexomics" to a region whose linguistic richness has long been studied through patchwork sources rather than as an integrated whole. The project is structured as a lexical "genome" or **lexome**: a registry of the lexical roots and stems from which each language's lexicon is generated, rather than a catalog of every form each language has ever produced. The goal is to document the etymological substrate of East African languages, organized for both cross-linguistic comparison and language-specific lexicography.
 
