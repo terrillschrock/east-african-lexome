@@ -74,18 +74,22 @@ EALex is currently maintained as a **curated dataset** by the project lead, with
 
 ### Lexical data contributions
 
-During the current phase, lexical data is collected by **email** rather than through GitHub directly. This keeps the contribution process accessible to linguists and area specialists who may not be familiar with version control workflows.
+Lexical data is contributed through spreadsheets rather than through GitHub directly, so linguists and area specialists don't need to know version control. There are two ways to work:
+
+**Shared Google Sheet (preferred).** The project lead sets up a Google Sheet for your contribution, based on the EALex template, and shares it with you. You enter or paste your data directly. The project lead can follow along, answer questions and resolve problems as the work goes, so the data needs little back-and-forth once it's done. You need a Google account to edit.
+
+**Emailed spreadsheet.** If you'd rather work offline or don't use Google, the project lead will send you the template as an Excel file. You fill it in and email it back.
 
 To contribute:
 
-1. Email **terrill.schrock@gmail.com** with a brief description of what you'd like to contribute (e.g., "wordlist for [language]" or "regional concept additions in domain X")
-2. The project lead will respond with the appropriate template spreadsheet
-3. Complete the spreadsheet and email it back
-4. Contributions are integrated into the master dataset and acknowledged in the project's release notes and in the data itself, through a source record in the contributor's name
+1. Email **terrill.schrock@gmail.com** with a brief description of what you'd like to contribute (e.g., "wordlist for [language]" or "regional concept additions in domain X"), and say which way you'd like to work.
+2. The project lead will share a Google Sheet or send the template spreadsheet.
+3. Complete the spreadsheet. A shared sheet is done when you say so. An emailed one, when you send it back.
+4. Contributions are integrated into the master dataset and acknowledged in the project's release notes and in the data itself, through a source record in the contributor's name.
 
-Researchers working on poorly-documented languages in scope of EALex (particularly in Sudan, South Sudan, and the smaller Kordofanian and Surmic groups) are especially encouraged to reach out — the SourceTable already documents where the documentation gaps are most acute, and EALex aims not just to be a data repository but a research roadmap.
+A lexome covering 446 languages is far beyond what one person can build. EALex depends on the knowledge and data of researchers working on many languages and language families across the region, from well-studied languages to those with little documentation. If you work on a language in scope, your contribution is welcome, whether it's a full dictionary, a wordlist, or corrections to data already in EALex. The SourceTable shows where documentation is thinnest, so EALex also serves as a map of where contributions would help most.
 
-All contributors are asked to review the project's [Ethics Statement](ETHICS.md) and the [Contributing Guide](CONTRIBUTING.md), which describe how published-source data and direct contributions are handled, the takedown and correction process, and EALex's broader ethical commitments.
+All contributors are asked to review the project's [Ethics Statement](ETHICS.md) and the [Contributing Guide](CONTRIBUTING.md). They describe how published-source data and direct contributions are handled, the takedown and correction process, and EALex's broader ethical commitments.
 
 ### Issue reports
 
