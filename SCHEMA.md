@@ -81,7 +81,7 @@ A meaning may be on several lists. These anchors enable interoperability with th
 
 ### Meaning origin
 
-`Source_Language` records the language whose import created the meaning, because no existing meaning matched the form being imported (e.g., `lexome_ikkk-ug`). It is blank for meanings that came from the comparative lists rather than from an import.
+`Source_Language` records the language whose import created the meaning, because no existing meaning matched the form being imported (e.g., `lexome_ikkk-ug`). It is blank for meanings that came from the comparative lists, input solicited from the Rift Valley Network, and the maintainer's perusal of numberous dictionaries, rather than from an import.
 
 ### Broader meanings
 
