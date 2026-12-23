@@ -1,6 +1,6 @@
 # Ethics Statement
 
-The East African Lexome (EALex) is committed to building research infrastructure that honors speakers and communities while serving those interested in learning about the history and development of East African languages. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
+The East African Lexome (EALex) is committed to building research infrastructure that honors speakers and communities while serving scholars and laypeople interested in learning about the history and development of East African languages. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
 
 ## Foundational acknowledgement
 
@@ -42,7 +42,7 @@ Three commitments govern how AI involvement is handled:
 
 - **Maintainer review of all AI-generated data.** AI work reaches the dataset in two ways, and each is reviewed. Rule-based transformations follow conventions the maintainer has set, and their output is spot-checked by the maintainer, who corrects errors as they are found. Candidate analyses (meaning links, domain tags, root analyses, cognate judgments) are accepted, changed, or rejected by the maintainer. Decisions of scholarly substance remain the maintainer's.
 - **Documentation of AI-assisted decisions.** The conventions applied to each source are documented in the project's schema and notes, and the patterns of AI involvement are described in the release notes for each version.
-- **Bias acknowledgment.** AI models trained on globally-distributed text data have known biases toward overrepresented languages and concepts. For East African languages — many of which are underrepresented in the training data of any large language model — AI suggestions are particularly likely to be wrong in specific, language-specific ways (folk-taxonomic categories that don't fit Indo-European-shaped expectations, ritual or pastoralist vocabulary outside the model's distribution, tonal and morphological structures that diverge from common patterns).
+- **Bias acknowledgment.** AI models trained on globally-distributed text data have known biases toward overrepresented languages and concepts. For East African languages — many of which are underrepresented in training data — AI suggestions are particularly likely to be wrong in specific, language-specific ways (folk-taxonomic categories that don't fit Indo-European-shaped expectations, ritual or pastoralist vocabulary outside the model's distribution, tonal and morphological structures that diverge from common patterns).
 
 ## Correction and takedown process
 
