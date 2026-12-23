@@ -58,7 +58,7 @@ Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under
 
 ## Project status
 
-EALex is in the **early data phase**. The three Kuliak languages are in: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
+EALex is in the **early data phase**. The three Kuliak languages of Uganda are in: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
 
 Active work:
 
@@ -105,7 +105,7 @@ EALex's semantic domain tagging draws on the SIL Rapid Word Collection domain hi
 
 ## Maintainer
 
-EALex is maintained by **Terrill Schrock**, a linguist with eight years of fieldwork on Ik, one of three remaining Kuliak languages of northeastern Uganda. Author of *A Grammar of Ik* (LOT, 2014) and *The Ik Language: Dictionary and Grammar Sketch* (Language Science Press, 2017).
+EALex is maintained by **Terrill B. Schrock**, a linguist with eight years of fieldwork on Ik, one of three remaining Kuliak languages of northeastern Uganda. Author of *A Grammar of Ik* (LOT, 2014) and *The Ik Language: Dictionary and Grammar Sketch* (Language Science Press, 2017).
 
 ## A note on AI collaboration
 
