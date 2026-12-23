@@ -23,15 +23,18 @@ This is the contribution path most directly relevant to EALex's mission. Linguis
 
 ### Workflow
 
-During the current project phase, lexical data contributions are handled by **email** rather than through GitHub directly. This keeps the process accessible to linguists who may not be familiar with version control workflows, and lets the maintainer review contributions in context before they enter the master dataset.
+Lexical data contributions are made through spreadsheets rather than through GitHub directly. This keeps the process accessible to linguists who may not be familiar with version control workflows, and lets the maintainer review contributions in context before they enter the master dataset. There are two ways to work:
 
-1. **Initial contact.** Email **terrill.schrock@gmail.com** with a brief description: the language(s) involved, the approximate size and nature of the data (number of forms, what dictionary or fieldwork it draws on), and whether the data is published, unpublished, or a mix.
+- **Shared Google Sheet (preferred).** The maintainer sets up a Google Sheet for your contribution and shares it with you. You work in it directly, and the maintainer can follow along, answer questions and resolve problems as you go. You need a Google account to edit.
+- **Emailed spreadsheet.** If you'd rather work offline or don't use Google, the maintainer sends the template as an Excel file and you email it back when it's done.
 
-2. **Template provision.** The maintainer will respond with a contributor template — a spreadsheet aligned with EALex's FormTable schema, with the columns you'll need to populate and the conventions explained. The template will be tailored to the data type you're contributing (full dictionary import, focused wordlist, supplementary additions to existing data, etc.).
+1. **Initial contact.** Email **terrill.schrock@gmail.com** with a brief description: the language(s) involved, the approximate size and nature of the data (number of forms, what dictionary or fieldwork it draws on), whether the data is published, unpublished, or a mix, and whether you'd like to work in a shared Google Sheet or an emailed spreadsheet.
+
+2. **Template provision.** The maintainer will share a Google Sheet or send a contributor template. Either way it is a spreadsheet aligned with EALex's FormTable schema, with the columns you'll need to populate and the conventions explained. The template will be tailored to the data type you're contributing (full dictionary import, focused wordlist, supplementary additions to existing data, etc.).
 
 3. **Data preparation.** Fill out the template per the conventions in the accompanying notes. The level of completeness expected depends on what's available: at minimum, citation form, English gloss, and source attribution; ideally also root analysis, broad IPA transcription, semantic domain, and part of speech. Don't let perfect be the enemy of contribution — partial data is welcome and can be augmented later.
 
-4. **Submission.** Email the completed spreadsheet back. Include in the message: confirmation that you have the right to share the data (per [ETHICS.md](ETHICS.md)), any community-imposed restrictions on the material, and how you'd like to be attributed.
+4. **Submission.** In a shared sheet, let the maintainer know when the data is ready. Otherwise, email the completed spreadsheet back. Either way, include: confirmation that you have the right to share the data (per [ETHICS.md](ETHICS.md)), any community-imposed restrictions on the material, and how you'd like to be attributed.
 
 5. **Integration.** The maintainer reviews, normalizes against EALex conventions, and integrates into the master dataset. Contributions are acknowledged in release notes and in the data itself, through a source record in the contributor's name.
 
@@ -49,9 +52,9 @@ For most contributions, this means:
 
 The maintainer will help with any of the more technical fields if you're uncertain.
 
-### Languages that especially need contributions
+### Contributions from across the region
 
-Researchers working on poorly-documented languages in scope of EALex — particularly in **Sudan, South Sudan, and the smaller Kordofanian and Surmic groups** — are especially encouraged to reach out. The SourceTable already documents where the documentation gaps are most acute, and EALex aims not just to be a data repository but a research roadmap.
+A lexome covering 446 languages is far beyond what one person can build. EALex depends on the knowledge and data of researchers working on many languages and language families across the region, from well-studied languages to those with little documentation. Full dictionaries, focused wordlists and corrections to existing data are all welcome. The SourceTable shows where documentation is thinnest, so EALex also serves as a map of where contributions would help most.
 
 If you're considering contributing data for a language you're not sure is in scope, just ask.
 
