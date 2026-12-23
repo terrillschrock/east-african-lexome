@@ -1,6 +1,6 @@
 # Ethics Statement
 
-The East African Lexome (EALex) is committed to building research infrastructure that honors speakers and communities while serving scholars and laypeople interested in learning about the history and development of East African languages. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
+EALex is committed to building research infrastructure that honors the speakers and communities of East Africa's languages while serving scholars and general readers interested in the history and development of those languages. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
 
 ## Foundational acknowledgement
 
