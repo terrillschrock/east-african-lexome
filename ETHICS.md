@@ -1,6 +1,6 @@
 # Ethics Statement
 
-The East African Lexome (EALex) is committed to building research infrastructure that serves the languages and communities of East Africa, not just the scholars who study them. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
+The East African Lexome (EALex) is committed to building research infrastructure that honors speakers and communities while serving those interested in learning about the history and development of East African languages. This document articulates the ethical principles guiding the project at its current stage and the directions it intends to grow.
 
 ## Foundational acknowledgement
 
@@ -36,15 +36,13 @@ EALex keeps a private record of the people involved in the project: contributing
 
 ## AI involvement in data work
 
-EALex is built with substantial help from a large language model (Anthropic's Claude), used as a working collaborator throughout the project. Its role reaches well into the data itself. Claude writes and runs the scripts that import sources, applies the maintainer's conventions across whole datasets (orthography, tone, segmentation, roots, part of speech, morphological labels), proposes meaning links, semantic-domain tags and cognate candidates, and edits the master dataset directly. This is more AI involvement than is typical in linguistic dataset projects, and EALex states it plainly here.
+EALex is built with substantial help from a large language model (Anthropic's Claude), used as a working collaborator throughout the project. Its role reaches well into the data itself. Claude writes and runs the scripts that import sources, applies the maintainer's conventions across whole datasets (orthography, tone, segmentation, roots, part of speech, morphological labels), proposes meaning links, semantic-domain tags and cognate candidates, and edits the master dataset directly.
 
 Three commitments govern how AI involvement is handled:
 
 - **Maintainer review of all AI-generated data.** AI work reaches the dataset in two ways, and each is reviewed. Rule-based transformations follow conventions the maintainer has set, and their output is spot-checked by the maintainer, who corrects errors as they are found. Candidate analyses (meaning links, domain tags, root analyses, cognate judgments) are accepted, changed, or rejected by the maintainer. Decisions of scholarly substance remain the maintainer's.
 - **Documentation of AI-assisted decisions.** The conventions applied to each source are documented in the project's schema and notes, and the patterns of AI involvement are described in the release notes for each version.
-- **Bias acknowledgment.** AI models trained on globally-distributed text data have known biases toward overrepresented languages and concepts. For East African languages — many of which are underrepresented in the training data of any large language model — AI suggestions are particularly likely to be wrong in specific, language-specific ways (folk-taxonomic categories that don't fit Indo-European-shaped expectations, ritual or pastoralist vocabulary outside the model's distribution, tonal and morphological structures that diverge from common patterns). This is one reason maintainer review is non-negotiable. The bias is acknowledged, not solved.
-
-This section expands on the short note on AI collaboration in the project README. The detail belongs here because data-level AI involvement is a methodological matter with ethical implications.
+- **Bias acknowledgment.** AI models trained on globally-distributed text data have known biases toward overrepresented languages and concepts. For East African languages — many of which are underrepresented in the training data of any large language model — AI suggestions are particularly likely to be wrong in specific, language-specific ways (folk-taxonomic categories that don't fit Indo-European-shaped expectations, ritual or pastoralist vocabulary outside the model's distribution, tonal and morphological structures that diverge from common patterns).
 
 ## Correction and takedown process
 
