@@ -1,8 +1,8 @@
 ID,Target_Form_ID,Source_Form_ID,Source_Language,Doubt,Comment,Source
-bor-0000001,form-00000072,,lexome_tkic-nd,false,Added from cognate judgment cog-0000986.,Schrock2017
-bor-0000002,form-00000409,,lexome_snil-nd,false,Added from cognate judgment cog-0000165.,Schrock2017
-bor-0000003,form-00000410,,lexome_snil-nd,false,Added from cognate judgment cog-0000165.,Schrock2017
-bor-0000004,form-00000737,,lexome_tstk-nd,false,Added from cognate judgment cog-0001014.,Schrock2017
+bor-0000001,form-00000072,,lexome_tstk-nd,false,,Schrock2017
+bor-0000002,form-00000409,,lexome_snil-nd,false,,Schrock2017
+bor-0000003,form-00000410,,lexome_snil-nd,false,,Schrock2017
+bor-0000004,form-00000737,,lexome_tstk-nd,false,,Schrock2017
 bor-0000005,form-00002832,,lexome_enil-nd,false,,Schrock2017
 bor-0000006,form-00002833,,lexome_enil-nd,false,,Schrock2017
 bor-0000007,form-00002834,,lexome_enil-nd,false,,Schrock2017
@@ -162,7 +162,7 @@ bor-0000160,form-00002998,,lexome_enil-nd,false,,Schrock2017
 bor-0000161,form-00002999,,lexome_enil-nd,false,,Schrock2017
 bor-0000162,form-00003000,,lexome_enil-nd,false,,Schrock2017
 bor-0000163,form-00003001,,lexome_enil-nd,false,,Schrock2017
-bor-0000164,form-00003056,,lexome_swah-tz,false,,Schrock2017
+bor-0000164,form-00003056,,lexome_swah-tz,false,From maharagwe?,Schrock2017
 bor-0000165,form-00003189,,lexome_enil-nd,false,,Schrock2017
 bor-0000166,form-00003190,,lexome_enil-nd,false,,Schrock2017
 bor-0000167,form-00003191,,lexome_enil-nd,false,,Schrock2017
@@ -1022,9 +1022,9 @@ bor-0001020,form-00004710,,lexome_tkic-nd,false,,Schrock2017
 bor-0001021,form-00004713,,lexome_tkic-nd,false,,Schrock2017
 bor-0001022,form-00004714,,lexome_tkic-nd,false,,Schrock2017
 bor-0001023,form-00004715,,lexome_tkic-nd,false,,Schrock2017
-bor-0001024,form-00004762,,lexome_tkic-nd,false,Added from cognate judgment cog-0001034.,Schrock2017
-bor-0001025,form-00004763,,lexome_tkic-nd,false,Added from cognate judgment cog-0001036.,Schrock2017
-bor-0001026,form-00004778,,lexome_tstk-nd,false,Added from cognate judgment cog-0001210.,Schrock2017
+bor-0001024,form-00004762,,lexome_tkic-nd,false,,Schrock2017
+bor-0001025,form-00004763,,lexome_tkic-nd,false,,Schrock2017
+bor-0001026,form-00004778,,lexome_tstk-nd,false,,Schrock2017
 bor-0001027,form-00004880,,lexome_tkic-nd,false,,Schrock2017
 bor-0001028,form-00004881,,lexome_tkic-nd,false,,Schrock2017
 bor-0001029,form-00004882,,lexome_tkic-nd,false,,Schrock2017
@@ -1215,385 +1215,385 @@ bor-0001213,form-00005138,,lexome_tkic-nd,false,,Schrock2017
 bor-0001214,form-00005144,,lexome_tkic-nd,false,,Schrock2017
 bor-0001215,form-00005145,,lexome_tkic-nd,false,,Schrock2017
 bor-0001216,form-00005146,,lexome_tkic-nd,false,,Schrock2017
-bor-0001217,form-00007120,,lexome_tkic-nd,false,,Beer2014
-bor-0001218,form-00007121,,lexome_tkic-nd,false,Karimojong akiɲaŋ.,Beer2014
-bor-0001219,form-00007123,,lexome_tkic-nd,false,,Beer2014
-bor-0001220,form-00007132,,lexome_tkic-nd,false,Karimojong àpák.,Beer2014
-bor-0001221,form-00007133,,lexome_tkic-nd,false,,Beer2014
-bor-0001222,form-00007134,,lexome_tkic-nd,false,,Beer2014
-bor-0001223,form-00007138,,lexome_tkic-nd,false,,Beer2014
-bor-0001224,form-00007139,,lexome_tkic-nd,false,Karimojong arok.,Beer2014
-bor-0001225,form-00007141,,lexome_tkic-nd,false,,Beer2014
-bor-0001226,form-00007151,,lexome_tkic-nd,false,Karimojong aki-baŋ.,Beer2014
-bor-0001227,form-00007152,,lexome_tkic-nd,false,Karimojong aki-bap.,Beer2014
-bor-0001228,form-00007153,,lexome_tkic-nd,false,Karimojong aki-bap.,Beer2014
-bor-0001229,form-00007155,,lexome_tkic-nd,false,Karimojong abebenukat 'wing'.,Beer2014
-bor-0001230,form-00007161,,lexome_tkic-nd,false,Karimojong aki-bele.,Beer2014
-bor-0001231,form-00007162,,lexome_tkic-nd,false,Karimojong aki-bele.,Beer2014
-bor-0001232,form-00007166,,lexome_tkic-nd,false,Karimojong aki-biler.,Beer2014
-bor-0001233,form-00007207,,lexome_tkic-nd,false,Cf. Karimojong jwijwi.,Beer2014
-bor-0001234,form-00007213,,lexome_tkic-nd,false,Cf. Karimojong aki-curu.,Beer2014
-bor-0001235,form-00007223,,lexome_tkic-nd,false,Cf. Karimojong aki-dep.,Beer2014
-bor-0001236,form-00007230,,lexome_tkic-nd,false,Cf. Karimojong aki-dik.,Beer2014
-bor-0001237,form-00007243,,lexome_tkic-nd,false,Karimojong a-duduŋ.,Beer2014
-bor-0001238,form-00007256,,lexome_tkic-nd,false,,Beer2014
-bor-0001239,form-00007258,,lexome_tkic-nd,false,,Beer2014
-bor-0001240,form-00007259,,lexome_tkic-nd,false,,Beer2014
-bor-0001241,form-00007265,,lexome_tkic-nd,false,Karimojong ekedon.,Beer2014
-bor-0001242,form-00007268,,lexome_tkic-nd,false,Karimojong emeret.,Beer2014
-bor-0001243,form-00007269,,lexome_tkic-nd,false,Karimojong emuja.,Beer2014
-bor-0001244,form-00007270,,lexome_tkic-nd,false,Karimojong emuron.,Beer2014
-bor-0001245,form-00007271,,lexome_tkic-nd,false,,Beer2014
-bor-0001246,form-00007272,,lexome_tkic-nd,false,,Beer2014
-bor-0001247,form-00007275,,lexome_tkic-nd,false,Karimojong esaa.,Beer2014
-bor-0001248,form-00007278,,lexome_tkic-nd,false,,Beer2014
-bor-0001249,form-00007288,,lexome_tkic-nd,false,,Beer2014
-bor-0001250,form-00007290,,lexome_enil-nd,false,Added from cognate judgment cog-0000963.,Beer2014
-bor-0001251,form-00007293,,lexome_tkic-nd,false,Karimojong a-es-ikin.,Beer2014
-bor-0001252,form-00007294,,lexome_tkic-nd,false,Karimojong a-es-ikin.,Beer2014
-bor-0001253,form-00007296,,lexome_tkic-nd,false,Karimojong a-es-ikin.,Beer2014
-bor-0001254,form-00007297,,lexome_tkic-nd,false,Karimojong a-es-ikin.,Beer2014
-bor-0001255,form-00007298,,lexome_tkic-nd,false,Karimojong a-es-ikin.,Beer2014
-bor-0001256,form-00007325,,lexome_tkic-nd,false,Karimojong aki-gum.,Beer2014
-bor-0001257,form-00007359,,lexome_swah-tz,false,Ultimately from Swahili sukari 'sugar'.,Beer2014
-bor-0001258,form-00007372,,lexome_swah-tz,false,Swahili ɟana.,Beer2014
-bor-0001259,form-00007379,,lexome_tkic-nd,false,Karimojong akiɟip.,Beer2014
-bor-0001260,form-00007384,,lexome_tkic-nd,false,Cf. Karimojong aki-joro.,Beer2014
-bor-0001261,form-00007389,,lexome_tkic-nd,false,,Beer2014
-bor-0001262,form-00007390,,lexome_tkic-nd,false,,Beer2014
-bor-0001263,form-00007394,,lexome_tkic-nd,false,Karimojong aki-kad.,Beer2014
-bor-0001264,form-00007395,,lexome_tkic-nd,false,Karimojong kaikai.,Beer2014
-bor-0001265,form-00007397,,lexome_tkic-nd,false,Karimojong akakaɲ.,Beer2014
-bor-0001266,form-00007398,,lexome_tkic-nd,false,Karimojong ekamiciru.,Beer2014
-bor-0001267,form-00007409,,lexome_tkic-nd,false,Karimojong ekasikout.,Beer2014
-bor-0001268,form-00007421,,lexome_tkic-nd,false,Karimojong ɲekikep.,Beer2014
-bor-0001269,form-00007422,,lexome_tkic-nd,false,Karimojong aki-likor.,Beer2014
-bor-0001270,form-00007425,,lexome_tkic-nd,false,,Beer2014
-bor-0001271,form-00007429,,lexome_tkic-nd,false,Karimojong ekisiŋit.,Beer2014
-bor-0001272,form-00007430,,lexome_tkic-nd,false,Karimojong kitete.,Beer2014
-bor-0001273,form-00007432,,lexome_tkic-nd,false,Karimojong akidikidi.,Beer2014
-bor-0001274,form-00007443,,lexome_tkic-nd,false,Karimojong a-korodod.,Beer2014
-bor-0001275,form-00007458,,lexome_tkic-nd,false,Karimojong akoɲait.,Beer2014
-bor-0001276,form-00007474,,lexome_tkic-nd,false,Karimojong akuri.,Beer2014
-bor-0001277,form-00007475,,lexome_tkic-nd,false,Karimojong akuri.,Beer2014
-bor-0001278,form-00007493,,lexome_tkic-nd,false,Karimojong aki-kʷaŋa.,Beer2014
-bor-0001279,form-00007512,,lexome_tkic-nd,false,Added from cognate judgment cog-0000148.,Beer2014
-bor-0001280,form-00007513,,lexome_enil-nd,false,Karimojong esidepidep.,Beer2014
-bor-0001281,form-00007514,,lexome_tkic-nd,false,Cf. Karimojong aki-lodakin.,Beer2014
-bor-0001282,form-00007516,,lexome_enil-nd,false,Cf. Karimojong ɲaodɪt.,Beer2014
-bor-0001283,form-00007517,,lexome_enil-nd,false,Cf. Karimojong edoketa 'bridge'.,Beer2014
-bor-0001284,form-00007518,,lexome_enil-nd,false,,Beer2014
-bor-0001285,form-00007519,,lexome_enil-nd,false,,Beer2014
-bor-0001286,form-00007520,,lexome_enil-nd,false,,Beer2014
-bor-0001287,form-00007521,,lexome_enil-nd,false,Karimojong egoluut.,Beer2014
-bor-0001288,form-00007522,,lexome_enil-nd,false,Karimojong eloit.,Beer2014
-bor-0001289,form-00007523,,lexome_enil-nd,false,,Beer2014
-bor-0001290,form-00007524,,lexome_tkic-nd,false,,Beer2014
-bor-0001291,form-00007525,,lexome_enil-nd,false,,Beer2014
-bor-0001292,form-00007526,,lexome_enil-nd,false,,Beer2014
-bor-0001293,form-00007527,,lexome_enil-nd,false,,Beer2014
-bor-0001294,form-00007528,,lexome_enil-nd,false,,Beer2014
-bor-0001295,form-00007529,,lexome_enil-nd,false,"Includes Karimojong alede, lokibobo, and ebokobokoliŋa.",Beer2014
-bor-0001296,form-00007530,,lexome_enil-nd,false,Cf. Karimojong edokole.,Beer2014
-bor-0001297,form-00007531,,lexome_enil-nd,false,Cf. Karimojong ekitela 'sandy stretch of land'.,Beer2014
-bor-0001298,form-00007532,,lexome_enil-nd,false,,Beer2014
-bor-0001299,form-00007533,,lexome_enil-nd,false,,Beer2014
-bor-0001300,form-00007534,,lexome_enil-nd,false,Karimojong ekulam.,Beer2014
-bor-0001301,form-00007535,,lexome_enil-nd,false,Karimojong ŋileec.,Beer2014
-bor-0001302,form-00007536,,lexome_enil-nd,false,Karimojong lokekek.,Beer2014
-bor-0001303,form-00007537,,lexome_tkic-nd,false,,Beer2014
-bor-0001304,form-00007538,,lexome_enil-nd,false,Karimojong aki-letete.,Beer2014
-bor-0001305,form-00007539,,lexome_enil-nd,false,,Beer2014
-bor-0001306,form-00007542,,lexome_enil-nd,false,,Beer2014
-bor-0001307,form-00007543,,lexome_enil-nd,false,,Beer2014
-bor-0001308,form-00007544,,lexome_tkic-nd,false,,Beer2014
-bor-0001309,form-00007545,,lexome_enil-nd,false,,Beer2014
-bor-0001310,form-00007546,,lexome_enil-nd,false,,Beer2014
-bor-0001311,form-00007547,,lexome_enil-nd,false,,Beer2014
-bor-0001312,form-00007548,,lexome_enil-nd,false,,Beer2014
-bor-0001313,form-00007549,,lexome_enil-nd,false,,Beer2014
-bor-0001314,form-00007550,,lexome_enil-nd,false,,Beer2014
-bor-0001315,form-00007551,,lexome_enil-nd,false,Karimojong apokipok.,Beer2014
-bor-0001316,form-00007552,,lexome_enil-nd,false,Karimojong ɲopol.,Beer2014
-bor-0001317,form-00007553,,lexome_enil-nd,false,,Beer2014
-bor-0001318,form-00007554,,lexome_enil-nd,true,,Beer2014
-bor-0001319,form-00007556,,lexome_enil-nd,false,,Beer2014
-bor-0001320,form-00007557,,lexome_enil-nd,false,,Beer2014
-bor-0001321,form-00007558,,lexome_enil-nd,false,,Beer2014
-bor-0001322,form-00007559,,lexome_enil-nd,false,,Beer2014
-bor-0001323,form-00007560,,lexome_enil-nd,false,,Beer2014
-bor-0001324,form-00007561,,lexome_enil-nd,false,Karimojong eutune.,Beer2014
-bor-0001325,form-00007562,,lexome_enil-nd,false,,Beer2014
-bor-0001326,form-00007563,,lexome_enil-nd,false,,Beer2014
-bor-0001327,form-00007564,,lexome_enil-nd,false,,Beer2014
-bor-0001328,form-00007565,,lexome_enil-nd,false,,Beer2014
-bor-0001329,form-00007598,,lexome_tkic-nd,false,Karimojong aki-myelimyel.,Beer2014
-bor-0001330,form-00007603,,lexome_tkic-nd,false,,Beer2014
-bor-0001331,form-00007612,,lexome_tkic-nd,false,Karimojong aki-muryakin.,Beer2014
-bor-0001332,form-00007620,,lexome_enil-nd,false,,Beer2014
-bor-0001333,form-00007625,,lexome_enil-nd,false,Karimojong naludo.,Beer2014
-bor-0001334,form-00007627,,lexome_enil-nd,false,Karimojong amukeke.,Beer2014
-bor-0001335,form-00007629,,lexome_enil-nd,false,Karimojong aŋolemoru.,Beer2014
-bor-0001336,form-00007632,,lexome_enil-nd,false,,Beer2014
-bor-0001337,form-00007633,,lexome_enil-nd,false,,Beer2014
-bor-0001338,form-00007634,,lexome_enil-nd,false,Karimojong apunoka.,Beer2014
-bor-0001339,form-00007635,,lexome_enil-nd,false,,Beer2014
-bor-0001340,form-00007638,,lexome_tkic-nd,false,Added from cognate judgment cog-0001122.,Beer2014
-bor-0001341,form-00007644,,lexome_tkic-nd,false,Added from cognate judgment cog-0000787.,Beer2014
-bor-0001342,form-00007645,,lexome_tkic-nd,false,Karimojong nioriain.,Beer2014
-bor-0001343,form-00007651,,lexome_tkic-nd,false,,Beer2014
-bor-0001344,form-00007652,,lexome_tkic-nd,false,,Beer2014
-bor-0001345,form-00007653,,lexome_tkic-nd,false,Karimojong a-bubura.,Beer2014
-bor-0001346,form-00007654,,lexome_tkic-nd,false,,Beer2014
-bor-0001347,form-00007655,,lexome_tkic-nd,false,,Beer2014
-bor-0001348,form-00007657,,lexome_tkic-nd,false,Added from cognate judgment cog-0001303.,Beer2014
-bor-0001349,form-00007658,,lexome_tkic-nd,false,Karimojong akalees.,Beer2014
-bor-0001350,form-00007659,,lexome_tkic-nd,false,,Beer2014
-bor-0001351,form-00007661,,lexome_tkic-nd,false,,Beer2014
-bor-0001352,form-00007662,,lexome_tkic-nd,false,,Beer2014
-bor-0001353,form-00007663,,lexome_tkic-nd,false,Karimojong emakata.,Beer2014
-bor-0001354,form-00007664,,lexome_tkic-nd,false,,Beer2014
-bor-0001355,form-00007665,,lexome_tkic-nd,false,,Beer2014
-bor-0001356,form-00007666,,lexome_tkic-nd,false,Karimojong amia.,Beer2014
-bor-0001357,form-00007667,,lexome_tkic-nd,false,,Beer2014
-bor-0001358,form-00007668,,lexome_tkic-nd,false,Karimojong emuron.,Beer2014
-bor-0001359,form-00007669,,lexome_tkic-nd,false,,Beer2014
-bor-0001360,form-00007670,,lexome_tkic-nd,false,Karimojong anam.,Beer2014
-bor-0001361,form-00007672,,lexome_tkic-nd,false,Karimojong aŋali.,Beer2014
-bor-0001362,form-00007673,,lexome_tkic-nd,false,,Beer2014
-bor-0001363,form-00007674,,lexome_tkic-nd,false,,Beer2014
-bor-0001364,form-00007675,,lexome_tkic-nd,false,,Beer2014
-bor-0001365,form-00007676,,lexome_tkic-nd,false,Karimojong aporesit.,Beer2014
-bor-0001366,form-00007677,,lexome_tkic-nd,false,,Beer2014
-bor-0001367,form-00007678,,lexome_tkic-nd,false,,Beer2014
-bor-0001368,form-00007679,,lexome_tkic-nd,false,,Beer2014
-bor-0001369,form-00007680,,lexome_tkic-nd,false,Karimojong apuðerit.,Beer2014
-bor-0001370,form-00007682,,lexome_tkic-nd,false,Karimojong arira.,Beer2014
-bor-0001371,form-00007683,,lexome_tkic-nd,false,Karimojong aruba.,Beer2014
-bor-0001372,form-00007684,,lexome_tkic-nd,false,,Beer2014
-bor-0001373,form-00007685,,lexome_tkic-nd,false,,Beer2014
-bor-0001374,form-00007686,,lexome_tkic-nd,false,,Beer2014
-bor-0001375,form-00007687,,lexome_tkic-nd,false,,Beer2014
-bor-0001376,form-00007688,,lexome_tkic-nd,false,,Beer2014
-bor-0001377,form-00007689,,lexome_tkic-nd,false,,Beer2014
-bor-0001378,form-00007690,,lexome_tkic-nd,false,,Beer2014
-bor-0001379,form-00007691,,lexome_tkic-nd,false,,Beer2014
-bor-0001380,form-00007694,,lexome_tkic-nd,false,Karimojong eɲuurui.,Beer2014
-bor-0001381,form-00007695,,lexome_tkic-nd,false,,Beer2014
-bor-0001382,form-00007697,,lexome_tkic-nd,false,,Beer2014
-bor-0001383,form-00007698,,lexome_tkic-nd,false,,Beer2014
-bor-0001384,form-00007699,,lexome_tkic-nd,false,,Beer2014
-bor-0001385,form-00007701,,lexome_tkic-nd,false,Karimojong ebulyoit.,Beer2014
-bor-0001386,form-00007705,,lexome_tkic-nd,false,,Beer2014
-bor-0001387,form-00007709,,lexome_tkic-nd,false,,Beer2014
-bor-0001388,form-00007710,,lexome_tkic-nd,false,,Beer2014
-bor-0001389,form-00007711,,lexome_tkic-nd,false,,Beer2014
-bor-0001390,form-00007719,,lexome_tkic-nd,false,,Beer2014
-bor-0001391,form-00007725,,lexome_tkic-nd,false,,Beer2014
-bor-0001392,form-00007727,,lexome_tkic-nd,false,,Beer2014
-bor-0001393,form-00007728,,lexome_tkic-nd,false,,Beer2014
-bor-0001394,form-00007735,,lexome_tkic-nd,false,,Beer2014
-bor-0001395,form-00007763,,lexome_tkic-nd,false,Karimojong ɲɛpama.,Beer2014
-bor-0001396,form-00007768,,lexome_tkic-nd,false,Karimojong akipasaar.,Beer2014
-bor-0001397,form-00007775,,lexome_tkic-nd,false,Karimojong nipeyok 'visitors'.,Beer2014
-bor-0001398,form-00007778,,lexome_tkic-nd,false,Karimojong aki-pet.,Beer2014
-bor-0001399,form-00007799,,lexome_tkic-nd,false,Karimojong a-riaŋakin.,Beer2014
-bor-0001400,form-00007814,,lexome_tkic-nd,false,Karimojong aki-rot.,Beer2014
-bor-0001401,form-00007818,,lexome_tkic-nd,false,Karimojong erukotos.,Beer2014
-bor-0001402,form-00007845,,lexome_tkic-nd,false,Karimojong aki-si.,Beer2014
-bor-0001403,form-00007870,,lexome_tkic-nd,false,,Beer2014
-bor-0001404,form-00007871,,lexome_tkic-nd,false,,Beer2014
-bor-0001405,form-00007873,,lexome_tkic-nd,false,,Beer2014
-bor-0001406,form-00007879,,lexome_tkic-nd,false,,Beer2014
-bor-0001407,form-00007898,,lexome_tkic-nd,false,Karimojong etobolait.,Beer2014
-bor-0001408,form-00007899,,lexome_tkic-nd,false,,Beer2014
-bor-0001409,form-00007900,,lexome_tkic-nd,false,,Beer2014
-bor-0001410,form-00007901,,lexome_tkic-nd,false,,Beer2014
-bor-0001411,form-00007905,,lexome_tkic-nd,false,,Beer2014
-bor-0001412,form-00007906,,lexome_tkic-nd,false,,Beer2014
-bor-0001413,form-00007911,,lexome_tstk-nd,false,Added from cognate judgment cog-0000738.,Beer2014
-bor-0001414,form-00007913,,lexome_tkic-nd,false,Cf. Karimojong to-munakin.,Beer2014
-bor-0001415,form-00007920,,lexome_tkic-nd,false,Karimojong a-rwaar.,Beer2014
-bor-0001416,form-00007921,,lexome_tkic-nd,false,,Beer2014
-bor-0001417,form-00007922,,lexome_tkic-nd,false,,Beer2014
-bor-0001418,form-00007923,,lexome_tkic-nd,false,,Beer2014
-bor-0001419,form-00007924,,lexome_tkic-nd,false,Karimojong aki-sub.,Beer2014
-bor-0001420,form-00007925,,lexome_tkic-nd,false,,Beer2014
-bor-0001421,form-00007929,,lexome_tkic-nd,false,Added from cognate judgment cog-0000907.,Beer2014
-bor-0001422,form-00007937,,lexome_tkic-nd,false,,Beer2014
-bor-0001423,form-00007954,,lexome_tkic-nd,false,,Beer2014
-bor-0001424,form-00005455,,lexome_tkic-nd,false,,Heine1987
-bor-0001425,form-00005459,,lexome_tkic-nd,false,,Heine1988
-bor-0001426,form-00005460,,lexome_tkic-nd,false,,Heine1988
-bor-0001427,form-00005462,,lexome_tkic-nd,false,,Heine1987
-bor-0001428,form-00005467,,lexome_tkic-nd,false,,Heine1988
-bor-0001429,form-00005468,,lexome_tkic-nd,false,,Heine1988
-bor-0001430,form-00005469,,lexome_tkic-nd,false,Added from cognate judgment cog-0000258.,Heine1988
-bor-0001431,form-00005487,,lexome_tkic-nd,false,,Heine1988
-bor-0001432,form-00005488,,lexome_tkic-nd,false,,Heine1988
-bor-0001433,form-00005489,,lexome_tkic-nd,false,,Heine1987
-bor-0001434,form-00005490,,lexome_tkic-nd,false,,Heine1987
-bor-0001435,form-00005491,,lexome_tkic-nd,false,,Heine1987
-bor-0001436,form-00005492,,lexome_tkic-nd,false,,Heine1988
-bor-0001437,form-00005495,,lexome_tkic-nd,false,,Heine1987
-bor-0001438,form-00005496,,lexome_tkic-nd,false,,Heine1987
-bor-0001439,form-00005497,,lexome_tkic-nd,false,,Heine1987
-bor-0001440,form-00005500,,lexome_tkic-nd,false,,Heine1987
-bor-0001441,form-00005501,,lexome_tkic-nd,false,Added from cognate judgment cog-0000711.,Heine1987
-bor-0001442,form-00005505,,lexome_tkic-nd,false,,Heine1988
-bor-0001443,form-00005506,,lexome_tkic-nd,false,,Heine1987
-bor-0001444,form-00005507,,lexome_tkic-nd,false,,Heine1987
-bor-0001445,form-00005509,,lexome_tkic-nd,false,,Heine1987
-bor-0001446,form-00005510,,lexome_tkic-nd,false,,Heine1987
-bor-0001447,form-00005516,,lexome_enil-nd,false,Added from cognate judgment cog-0000965.,Heine1987
-bor-0001448,form-00005517,,lexome_pkot-ke,false,,Heine1988
-bor-0001449,form-00005519,,lexome_tkic-nd,false,,Heine1987
-bor-0001450,form-00005526,,lexome_tkic-nd,false,,Heine1988
-bor-0001451,form-00005527,,lexome_tkic-nd,false,Added from cognate judgment cog-0000985.,Heine1987
-bor-0001452,form-00005528,,lexome_tkic-nd,false,Added from cognate judgment cog-0000985.,Heine1987
-bor-0001453,form-00005529,,lexome_tkic-nd,false,Added from cognate judgment cog-0000985.,Heine1987
-bor-0001454,form-00005530,,lexome_tkic-nd,false,Added from cognate judgment cog-0000985.,Heine1987
-bor-0001455,form-00005534,,lexome_pkot-ke,false,,Heine1987
-bor-0001456,form-00005535,,lexome_enil-nd,false,Added from cognate judgment cog-0000997.,Heine1987
-bor-0001457,form-00005536,,lexome_pkot-ke,false,,Heine1988
-bor-0001458,form-00005542,,lexome_tkic-nd,false,,Heine1987
-bor-0001459,form-00005544,,lexome_pkot-ke,false,,Heine1988
-bor-0001460,form-00005545,,lexome_pkot-ke,false,,Heine1988
-bor-0001461,form-00005546,,lexome_tkic-nd,false,Added from cognate judgment cog-0001086.,Heine1988
-bor-0001462,form-00005550,,lexome_tkic-nd,false,,Heine1988
-bor-0001463,form-00005551,,lexome_tkic-nd,false,,Heine1988
-bor-0001464,form-00005552,,lexome_tkic-nd,false,,Heine1988
-bor-0001465,form-00005555,,lexome_tkic-nd,false,,Heine1987
-bor-0001466,form-00005666,,lexome_pkot-ke,false,,Heine1988
-bor-0001467,form-00005667,,lexome_pkot-ke,false,,Heine1988
-bor-0001468,form-00005668,,lexome_pkot-ke,false,,Heine1988
-bor-0001469,form-00005674,,lexome_pkot-ke,false,,Heine1988
-bor-0001470,form-00005684,,lexome_pkot-ke,false,,Heine1988
-bor-0001471,form-00005697,,lexome_swah-tz,true,Resembles Swahili jana but inconclusive.,Heine1987
-bor-0001472,form-00005698,,lexome_swah-tz,true,Resembles Swahili jana but inconclusive.,Heine1987
-bor-0001473,form-00005784,,lexome_tkic-nd,false,,Heine1987
-bor-0001474,form-00005805,,lexome_tkic-nd,false,,Heine1987
-bor-0001475,form-00005808,,lexome_tkic-nd,false,,Heine1987
-bor-0001476,form-00005809,,lexome_tkic-nd,false,,Heine1988
-bor-0001477,form-00005810,,lexome_tkic-nd,false,,Heine1987
-bor-0001478,form-00005814,,lexome_tkic-nd,false,,Heine1987
-bor-0001479,form-00005818,,lexome_tkic-nd,false,,Heine1988
-bor-0001480,form-00005820,,lexome_tkic-nd,false,,Heine1987
-bor-0001481,form-00005821,,lexome_tkic-nd,false,,Heine1987
-bor-0001482,form-00005822,,lexome_tkic-nd,false,,Heine1987
-bor-0001483,form-00005823,,lexome_tkic-nd,false,,Heine1988
-bor-0001484,form-00005827,,lexome_tkic-nd,false,,Heine1987
-bor-0001485,form-00005829,,lexome_tkic-nd,false,,Heine1987
-bor-0001486,form-00005830,,lexome_tstk-nd,false,Added from cognate judgment cog-0000817.,Heine1988
-bor-0001487,form-00005833,,lexome_tkic-nd,false,,Heine1987
-bor-0001488,form-00005837,,lexome_tkic-nd,false,,Heine1988
-bor-0001489,form-00005842,,lexome_tkic-nd,false,,Heine1987
-bor-0001490,form-00005848,,lexome_tkic-nd,false,,Heine1988
-bor-0001491,form-00005849,,lexome_tkic-nd,false,,Heine1987
-bor-0001492,form-00005855,,lexome_tkic-nd,false,,Heine1988
-bor-0001493,form-00005878,,lexome_tkic-nd,false,,Heine1988
-bor-0001494,form-00005880,,lexome_tkic-nd,false,,Heine1987
-bor-0001495,form-00005881,,lexome_tkic-nd,false,,Heine1987
-bor-0001496,form-00005882,,lexome_tkic-nd,false,,Heine1987
-bor-0001497,form-00005883,,lexome_tkic-nd,false,,Heine1988
-bor-0001498,form-00005884,,lexome_tkic-nd,false,,Heine1988
-bor-0001499,form-00005892,,lexome_tkic-nd,false,,Heine1987
-bor-0001500,form-00005897,,lexome_tkic-nd,false,,Heine1987
-bor-0001501,form-00005899,,lexome_tkic-nd,false,,Heine1987
-bor-0001502,form-00005900,,lexome_tkic-nd,false,,Heine1988
-bor-0001503,form-00005906,,lexome_tkic-nd,false,,Heine1987
-bor-0001504,form-00005956,,lexome_swah-tz,false,Added from cognate judgment cog-0000482.,Heine1987
-bor-0001505,form-00006084,,lexome_snil-nd,false,Added from cognate judgment cog-0000166.,Heine1987
-bor-0001506,form-00006085,,lexome_snil-nd,false,Added from cognate judgment cog-0000166.,Heine1987
-bor-0001507,form-00006103,,lexome_snil-nd,false,Added from cognate judgment cog-0000167.,Heine1987
-bor-0001508,form-00006104,,lexome_snil-nd,false,Added from cognate judgment cog-0000167.,Heine1987
-bor-0001509,form-00006107,,lexome_snil-nd,false,Added from cognate judgment cog-0000168.,Heine1987
-bor-0001510,form-00006108,,lexome_snil-nd,false,Added from cognate judgment cog-0000168.,Heine1987
-bor-0001511,form-00006174,,lexome_tkic-nd,false,,Heine1987
-bor-0001512,form-00006175,,lexome_tkic-nd,false,,Heine1987
-bor-0001513,form-00006244,,lexome_tkic-nd,false,,Heine1987
-bor-0001514,form-00006247,,lexome_tkic-nd,false,,Heine1987
-bor-0001515,form-00006248,,lexome_tkic-nd,false,,Heine1987
-bor-0001516,form-00006253,,lexome_tkic-nd,false,,Heine1987
-bor-0001517,form-00006263,,lexome_tkic-nd,false,,Heine1987
-bor-0001518,form-00006264,,lexome_tkic-nd,false,,Heine1987
-bor-0001519,form-00006265,,lexome_tkic-nd,false,,Heine1987
-bor-0001520,form-00006266,,lexome_tkic-nd,false,,Heine1987
-bor-0001521,form-00006267,,lexome_tkic-nd,false,,Heine1987
-bor-0001522,form-00006270,,lexome_tkic-nd,false,,Heine1987
-bor-0001523,form-00006271,,lexome_tkic-nd,false,,Heine1987
-bor-0001524,form-00006273,,lexome_tkic-nd,false,,Heine1987
-bor-0001525,form-00006290,,lexome_tkic-nd,false,,Heine1987
-bor-0001526,form-00006293,,lexome_tkic-nd,false,,Heine1987
-bor-0001527,form-00006308,,lexome_tkic-nd,false,,Heine1987
-bor-0001528,form-00006311,,lexome_tkic-nd,false,,Heine1987
-bor-0001529,form-00006403,,lexome_tkic-nd,false,,Heine1987
-bor-0001530,form-00006404,,lexome_tkic-nd,false,,Heine1987
-bor-0001531,form-00006428,,lexome_tkic-nd,false,,Heine1987
-bor-0001532,form-00006429,,lexome_tkic-nd,false,,Heine1987
-bor-0001533,form-00006445,,lexome_tkic-nd,false,,Heine1987
-bor-0001534,form-00006446,,lexome_enil-nd,false,Added from cognate judgment cog-0000805.,Heine1988
-bor-0001535,form-00006447,,lexome_enil-nd,false,Added from cognate judgment cog-0000806.,Heine1988
-bor-0001536,form-00006448,,lexome_enil-nd,false,Added from cognate judgment cog-0000806.,Heine1988
-bor-0001537,form-00006449,,lexome_enil-nd,false,Added from cognate judgment cog-0000806.,Heine1988
-bor-0001538,form-00006452,,lexome_tkic-nd,false,,Heine1987
-bor-0001539,form-00006453,,lexome_tkic-nd,false,,Heine1987
-bor-0001540,form-00006491,,lexome_tkic-nd,false,,Heine1987
-bor-0001541,form-00006524,,lexome_pkot-ke,false,,Heine1987
-bor-0001542,form-00006542,,lexome_tkic-nd,false,,Heine1987
-bor-0001543,form-00006543,,lexome_enil-nd,false,,Heine1988
-bor-0001544,form-00006547,,lexome_enil-nd,false,,Heine1988
-bor-0001545,form-00006548,,lexome_enil-nd,false,,Heine1988
-bor-0001546,form-00006549,,lexome_enil-nd,false,,Heine1987
-bor-0001547,form-00006550,,lexome_enil-nd,false,,Heine1987
-bor-0001548,form-00006551,,lexome_enil-nd,false,,Heine1987
-bor-0001549,form-00006553,,lexome_enil-nd,false,,Heine1988
-bor-0001550,form-00006556,,lexome_enil-nd,false,,Heine1988
-bor-0001551,form-00006557,,lexome_enil-nd,false,,Heine1988
-bor-0001552,form-00006560,,lexome_enil-nd,false,,Heine1988
-bor-0001553,form-00006561,,lexome_enil-nd,false,,Heine1988
-bor-0001554,form-00006562,,lexome_enil-nd,false,,Heine1988
-bor-0001555,form-00006563,,lexome_enil-nd,false,,Heine1988
-bor-0001556,form-00006565,,lexome_tkic-nd,false,,Heine1987
-bor-0001557,form-00006566,,lexome_tkic-nd,false,Added from cognate judgment cog-0000370.,Heine1987
-bor-0001558,form-00006568,,lexome_tkic-nd,false,,Heine1987
-bor-0001559,form-00006569,,lexome_tkic-nd,false,,Heine1987
-bor-0001560,form-00006570,,lexome_enil-nd,false,,Heine1988
-bor-0001561,form-00006571,,lexome_tkic-nd,false,,Heine1987
-bor-0001562,form-00006573,,lexome_enil-nd,false,,Heine1988
-bor-0001563,form-00006575,,lexome_enil-nd,false,,Heine1987
-bor-0001564,form-00006576,,lexome_enil-nd,false,,Heine1988
-bor-0001565,form-00006577,,lexome_enil-nd,false,,Heine1988
-bor-0001566,form-00006580,,lexome_enil-nd,false,,Heine1988
-bor-0001567,form-00006581,,lexome_enil-nd,false,,Heine1988
-bor-0001568,form-00006582,,lexome_enil-nd,false,,Heine1988
-bor-0001569,form-00006584,,lexome_enil-nd,false,,Heine1987
-bor-0001570,form-00006586,,lexome_tkic-nd,false,Added from cognate judgment cog-0001123.,Heine1987
-bor-0001571,form-00006587,,lexome_enil-nd,false,,Heine1988
-bor-0001572,form-00006588,,lexome_enil-nd,false,,Heine1988
-bor-0001573,form-00006590,,lexome_enil-nd,false,,Heine1987
-bor-0001574,form-00006591,,lexome_enil-nd,false,,Heine1987
-bor-0001575,form-00006592,,lexome_enil-nd,false,,Heine1987
-bor-0001576,form-00006593,,lexome_enil-nd,false,,Heine1988
-bor-0001577,form-00006594,,lexome_enil-nd,false,,Heine1988
-bor-0001578,form-00006595,,lexome_enil-nd,false,,Heine1987
-bor-0001579,form-00006596,,lexome_enil-nd,false,,Heine1987
-bor-0001580,form-00006624,,lexome_tkic-nd,false,Added from cognate judgment cog-0000815.,Heine1987
-bor-0001581,form-00006652,,lexome_tkic-nd,false,,Heine1987
-bor-0001582,form-00006690,,lexome_tkic-nd,false,,Heine1987
-bor-0001583,form-00006700,,lexome_tkic-nd,false,Added from cognate judgment cog-0000181.,Heine1987
-bor-0001584,form-00006750,,lexome_tkic-nd,false,,Heine1987
-bor-0001585,form-00006850,,lexome_tkic-nd,false,,Heine1987
-bor-0001586,form-00006851,,lexome_tkic-nd,false,,Heine1987
-bor-0001587,form-00006936,,lexome_pkot-ke,false,,Heine1987
-bor-0001588,form-00006961,,lexome_pkot-ke,false,,Heine1987
-bor-0001589,form-00006982,,lexome_tkic-nd,false,,Heine1987
-bor-0001590,form-00006984,,lexome_tstk-nd,false,Added from cognate judgment cog-0000602.,Heine1987
-bor-0001591,form-00006988,,lexome_tkic-nd,false,,Heine1987
-bor-0001592,form-00006997,,lexome_tkic-nd,false,,Heine1987
-bor-0001593,form-00006999,,lexome_tkic-nd,false,Added from cognate judgment cog-0001032.,Heine1987
-bor-0001594,form-00007004,,lexome_tkic-nd,false,,Heine1987
-bor-0001595,form-00007006,,lexome_tkic-nd,false,,Heine1987
-bor-0001596,form-00007007,,lexome_tstk-nd,false,Added from cognate judgment cog-0000992.,Heine1987
-bor-0001597,form-00007008,,lexome_tkic-nd,false,Added from cognate judgment cog-0001132.,Heine1987
-bor-0001598,form-00007018,,lexome_tkic-nd,false,,Heine1987
+bor-0001217,form-00007120,,lexome_tstk-nd,false,,
+bor-0001218,form-00007121,,lexome_tstk-nd,false,Karimojong akiɲaŋ.,
+bor-0001219,form-00007123,,lexome_tstk-nd,false,,
+bor-0001220,form-00007132,,lexome_tstk-nd,false,Karimojong àpák.,
+bor-0001221,form-00007133,,lexome_tstk-nd,false,,
+bor-0001222,form-00007134,,lexome_tstk-nd,false,,
+bor-0001223,form-00007138,,lexome_tstk-nd,false,,
+bor-0001224,form-00007139,,lexome_tstk-nd,false,Karimojong arok.,
+bor-0001225,form-00007141,,lexome_tstk-nd,false,,
+bor-0001226,form-00007151,,lexome_tkic-nd,false,Karimojong aki-baŋ.,
+bor-0001227,form-00007152,,lexome_tkic-nd,false,Karimojong aki-bap.,
+bor-0001228,form-00007153,,lexome_tkic-nd,false,Karimojong aki-bap.,
+bor-0001229,form-00007155,,lexome_tkic-nd,false,Karimojong abebenukat 'wing'.,
+bor-0001230,form-00007161,,lexome_tkic-nd,false,Karimojong aki-bele.,
+bor-0001231,form-00007162,,lexome_tkic-nd,false,Karimojong aki-bele.,
+bor-0001232,form-00007166,,lexome_tkic-nd,false,Karimojong aki-biler.,
+bor-0001233,form-00007207,,lexome_tkic-nd,false,Cf. Karimojong jwijwi.,
+bor-0001234,form-00007213,,lexome_tkic-nd,false,Cf. Karimojong aki-curu.,
+bor-0001235,form-00007223,,lexome_tkic-nd,false,Cf. Karimojong aki-dep.,
+bor-0001236,form-00007230,,lexome_tkic-nd,false,Cf. Karimojong aki-dik.,
+bor-0001237,form-00007243,,lexome_tkic-nd,false,Karimojong a-duduŋ.,
+bor-0001238,form-00007256,,lexome_tstk-nd,false,,
+bor-0001239,form-00007258,,lexome_tstk-nd,false,,
+bor-0001240,form-00007259,,lexome_tstk-nd,false,,
+bor-0001241,form-00007265,,lexome_tstk-nd,false,Karimojong ekedon.,
+bor-0001242,form-00007268,,lexome_tstk-nd,false,Karimojong emeret.,
+bor-0001243,form-00007269,,lexome_tstk-nd,false,Karimojong emuja.,
+bor-0001244,form-00007270,,lexome_tstk-nd,false,Karimojong emuron.,
+bor-0001245,form-00007271,,lexome_tstk-nd,false,,
+bor-0001246,form-00007272,,lexome_tstk-nd,false,,
+bor-0001247,form-00007275,,lexome_tstk-nd,false,Karimojong esaa.,
+bor-0001248,form-00007278,,lexome_tstk-nd,false,,
+bor-0001249,form-00007288,,lexome_tstk-nd,false,,
+bor-0001250,form-00007290,,lexome_tstk-nd,false,,
+bor-0001251,form-00007293,,lexome_tkic-nd,false,Karimojong a-es-ikin.,
+bor-0001252,form-00007294,,lexome_tkic-nd,false,Karimojong a-es-ikin.,
+bor-0001253,form-00007296,,lexome_tkic-nd,false,Karimojong a-es-ikin.,
+bor-0001254,form-00007297,,lexome_tkic-nd,false,Karimojong a-es-ikin.,
+bor-0001255,form-00007298,,lexome_tkic-nd,false,Karimojong a-es-ikin.,
+bor-0001256,form-00007325,,lexome_tkic-nd,false,Karimojong aki-gum.,
+bor-0001257,form-00007359,,lexome_swah-tz,false,Ultimately from Swahili sukari 'sugar'.,
+bor-0001258,form-00007372,,lexome_swah-tz,false,Resembles Swahili ɟana but inconclusive.,
+bor-0001259,form-00007379,,lexome_tkic-nd,false,Karimojong akiɟip.,
+bor-0001260,form-00007384,,lexome_tkic-nd,false,Cf. Karimojong aki-joro.,
+bor-0001261,form-00007389,,lexome_tkic-nd,false,,
+bor-0001262,form-00007390,,lexome_tkic-nd,false,,
+bor-0001263,form-00007394,,lexome_tkic-nd,false,Karimojong aki-kad.,
+bor-0001264,form-00007395,,lexome_tkic-nd,false,Karimojong kaikai.,
+bor-0001265,form-00007397,,lexome_tkic-nd,false,Karimojong akakaɲ.,
+bor-0001266,form-00007398,,lexome_tkic-nd,false,Karimojong ekamiciru.,
+bor-0001267,form-00007409,,lexome_tkic-nd,false,Karimojong ekasikout.,
+bor-0001268,form-00007421,,lexome_tkic-nd,false,Karimojong ɲekikep.,
+bor-0001269,form-00007422,,lexome_tkic-nd,false,Karimojong aki-likor.,
+bor-0001270,form-00007425,,lexome_tkic-nd,false,,
+bor-0001271,form-00007429,,lexome_tkic-nd,false,Karimojong ekisiŋit.,
+bor-0001272,form-00007430,,lexome_tkic-nd,false,Karimojong kitete.,
+bor-0001273,form-00007432,,lexome_tkic-nd,false,Karimojong akidikidi.,
+bor-0001274,form-00007443,,lexome_tkic-nd,false,Karimojong a-korodod.,
+bor-0001275,form-00007458,,lexome_tkic-nd,false,Karimojong akoɲait.,
+bor-0001276,form-00007474,,lexome_tkic-nd,false,Karimojong akuri.,
+bor-0001277,form-00007475,,lexome_tkic-nd,false,Karimojong akuri.,
+bor-0001278,form-00007493,,lexome_tkic-nd,false,Karimojong aki-kʷaŋa.,
+bor-0001279,form-00007512,,lexome_tkic-nd,false,,
+bor-0001280,form-00007513,,lexome_enil-nd,false,Karimojong esidepidep.,
+bor-0001281,form-00007514,,lexome_tkic-nd,false,Cf. Karimojong aki-lodakin.,
+bor-0001282,form-00007516,,lexome_enil-nd,false,Cf. Karimojong ɲaodɪt.,
+bor-0001283,form-00007517,,lexome_enil-nd,false,Cf. Karimojong edoketa 'bridge'.,
+bor-0001284,form-00007518,,lexome_enil-nd,false,,
+bor-0001285,form-00007519,,lexome_enil-nd,false,,
+bor-0001286,form-00007520,,lexome_enil-nd,false,,
+bor-0001287,form-00007521,,lexome_enil-nd,false,Karimojong egoluut.,
+bor-0001288,form-00007522,,lexome_enil-nd,false,Karimojong eloit.,
+bor-0001289,form-00007523,,lexome_enil-nd,false,,
+bor-0001290,form-00007524,,lexome_tkic-nd,false,,
+bor-0001291,form-00007525,,lexome_enil-nd,false,,
+bor-0001292,form-00007526,,lexome_enil-nd,false,,
+bor-0001293,form-00007527,,lexome_enil-nd,false,,
+bor-0001294,form-00007528,,lexome_enil-nd,false,,
+bor-0001295,form-00007529,,lexome_enil-nd,false,"Includes Karimojong alede, lokibobo, and ebokobokoliŋa.",
+bor-0001296,form-00007530,,lexome_enil-nd,false,Cf. Karimojong edokole.,
+bor-0001297,form-00007531,,lexome_enil-nd,false,Cf. Karimojong ekitela 'sandy stretch of land'.,
+bor-0001298,form-00007532,,lexome_enil-nd,false,,
+bor-0001299,form-00007533,,lexome_enil-nd,false,,
+bor-0001300,form-00007534,,lexome_enil-nd,false,Karimojong ekulam.,
+bor-0001301,form-00007535,,lexome_enil-nd,false,Karimojong ŋileec.,
+bor-0001302,form-00007536,,lexome_enil-nd,false,Karimojong lokekek.,
+bor-0001303,form-00007537,,lexome_tkic-nd,false,,
+bor-0001304,form-00007538,,lexome_enil-nd,false,Karimojong aki-letete.,
+bor-0001305,form-00007539,,lexome_enil-nd,false,,
+bor-0001306,form-00007542,,lexome_enil-nd,false,,
+bor-0001307,form-00007543,,lexome_enil-nd,false,,
+bor-0001308,form-00007544,,lexome_tkic-nd,false,,
+bor-0001309,form-00007545,,lexome_enil-nd,false,,
+bor-0001310,form-00007546,,lexome_enil-nd,false,,
+bor-0001311,form-00007547,,lexome_enil-nd,false,,
+bor-0001312,form-00007548,,lexome_enil-nd,false,,
+bor-0001313,form-00007549,,lexome_enil-nd,false,,
+bor-0001314,form-00007550,,lexome_enil-nd,false,,
+bor-0001315,form-00007551,,lexome_enil-nd,false,Karimojong apokipok.,
+bor-0001316,form-00007552,,lexome_enil-nd,false,Karimojong ɲopol.,
+bor-0001317,form-00007553,,lexome_enil-nd,false,,
+bor-0001318,form-00007554,,lexome_enil-nd,true,,
+bor-0001319,form-00007556,,lexome_enil-nd,false,,
+bor-0001320,form-00007557,,lexome_enil-nd,false,,
+bor-0001321,form-00007558,,lexome_enil-nd,false,,
+bor-0001322,form-00007559,,lexome_enil-nd,false,,
+bor-0001323,form-00007560,,lexome_enil-nd,false,,
+bor-0001324,form-00007561,,lexome_enil-nd,false,Karimojong eutune.,
+bor-0001325,form-00007562,,lexome_enil-nd,false,,
+bor-0001326,form-00007563,,lexome_enil-nd,false,,
+bor-0001327,form-00007564,,lexome_enil-nd,false,,
+bor-0001328,form-00007565,,lexome_enil-nd,false,,
+bor-0001329,form-00007598,,lexome_tkic-nd,false,Karimojong aki-myelimyel.,
+bor-0001330,form-00007603,,lexome_tkic-nd,false,,
+bor-0001331,form-00007612,,lexome_tkic-nd,false,Karimojong aki-muryakin.,
+bor-0001332,form-00007620,,lexome_enil-nd,false,,
+bor-0001333,form-00007625,,lexome_enil-nd,false,Karimojong naludo.,
+bor-0001334,form-00007627,,lexome_enil-nd,false,Karimojong amukeke.,
+bor-0001335,form-00007629,,lexome_enil-nd,false,Karimojong aŋolemoru.,
+bor-0001336,form-00007632,,lexome_enil-nd,false,,
+bor-0001337,form-00007633,,lexome_enil-nd,false,,
+bor-0001338,form-00007634,,lexome_enil-nd,false,Karimojong apunoka.,
+bor-0001339,form-00007635,,lexome_enil-nd,false,,
+bor-0001340,form-00007638,,lexome_tkic-nd,false,,
+bor-0001341,form-00007644,,lexome_tkic-nd,false,,
+bor-0001342,form-00007645,,lexome_tkic-nd,false,Karimojong nioriain.,
+bor-0001343,form-00007651,,lexome_tkic-nd,false,,
+bor-0001344,form-00007652,,lexome_tkic-nd,false,,
+bor-0001345,form-00007653,,lexome_tkic-nd,false,Karimojong a-bubura.,
+bor-0001346,form-00007654,,lexome_tkic-nd,false,,
+bor-0001347,form-00007655,,lexome_tkic-nd,false,,
+bor-0001348,form-00007657,,lexome_tkic-nd,false,,
+bor-0001349,form-00007658,,lexome_tkic-nd,false,Karimojong akalees.,
+bor-0001350,form-00007659,,lexome_tkic-nd,false,,
+bor-0001351,form-00007661,,lexome_tkic-nd,false,,
+bor-0001352,form-00007662,,lexome_tkic-nd,false,,
+bor-0001353,form-00007663,,lexome_tkic-nd,false,Karimojong emakata.,
+bor-0001354,form-00007664,,lexome_tkic-nd,false,,
+bor-0001355,form-00007665,,lexome_tkic-nd,false,,
+bor-0001356,form-00007666,,lexome_tkic-nd,false,Karimojong amia.,
+bor-0001357,form-00007667,,lexome_tkic-nd,false,,
+bor-0001358,form-00007668,,lexome_tkic-nd,false,Karimojong emuron.,
+bor-0001359,form-00007669,,lexome_tkic-nd,false,,
+bor-0001360,form-00007670,,lexome_tkic-nd,false,Karimojong anam.,
+bor-0001361,form-00007672,,lexome_tkic-nd,false,Karimojong aŋali.,
+bor-0001362,form-00007673,,lexome_tkic-nd,false,,
+bor-0001363,form-00007674,,lexome_tkic-nd,false,,
+bor-0001364,form-00007675,,lexome_tkic-nd,false,,
+bor-0001365,form-00007676,,lexome_tkic-nd,false,Karimojong aporesit.,
+bor-0001366,form-00007677,,lexome_tkic-nd,false,,
+bor-0001367,form-00007678,,lexome_tkic-nd,false,,
+bor-0001368,form-00007679,,lexome_tkic-nd,false,,
+bor-0001369,form-00007680,,lexome_tkic-nd,false,Karimojong apuðerit.,
+bor-0001370,form-00007682,,lexome_tkic-nd,false,Karimojong arira.,
+bor-0001371,form-00007683,,lexome_tkic-nd,false,Karimojong aruba.,
+bor-0001372,form-00007684,,lexome_tkic-nd,false,,
+bor-0001373,form-00007685,,lexome_tkic-nd,false,,
+bor-0001374,form-00007686,,lexome_tkic-nd,false,,
+bor-0001375,form-00007687,,lexome_tkic-nd,false,,
+bor-0001376,form-00007688,,lexome_tkic-nd,false,,
+bor-0001377,form-00007689,,lexome_tkic-nd,false,,
+bor-0001378,form-00007690,,lexome_tkic-nd,false,,
+bor-0001379,form-00007691,,lexome_tkic-nd,false,,
+bor-0001380,form-00007694,,lexome_tkic-nd,false,Karimojong eɲuurui.,
+bor-0001381,form-00007695,,lexome_tkic-nd,false,,
+bor-0001382,form-00007697,,lexome_tkic-nd,false,,
+bor-0001383,form-00007698,,lexome_tkic-nd,false,,
+bor-0001384,form-00007699,,lexome_tkic-nd,false,,
+bor-0001385,form-00007701,,lexome_tkic-nd,false,Karimojong ebulyoit.,
+bor-0001386,form-00007705,,lexome_tkic-nd,false,,
+bor-0001387,form-00007709,,lexome_tkic-nd,false,,
+bor-0001388,form-00007710,,lexome_tkic-nd,false,,
+bor-0001389,form-00007711,,lexome_tkic-nd,false,,
+bor-0001390,form-00007719,,lexome_tkic-nd,false,,
+bor-0001391,form-00007725,,lexome_tkic-nd,false,,
+bor-0001392,form-00007727,,lexome_tkic-nd,false,,
+bor-0001393,form-00007728,,lexome_tkic-nd,false,,
+bor-0001394,form-00007735,,lexome_tkic-nd,false,,
+bor-0001395,form-00007763,,lexome_tkic-nd,false,Karimojong ɲɛpama.,
+bor-0001396,form-00007768,,lexome_tkic-nd,false,Karimojong akipasaar.,
+bor-0001397,form-00007775,,lexome_tkic-nd,false,Karimojong nipeyok 'visitors'.,
+bor-0001398,form-00007778,,lexome_tkic-nd,false,Karimojong aki-pet.,
+bor-0001399,form-00007799,,lexome_tkic-nd,false,Karimojong a-riaŋakin.,
+bor-0001400,form-00007814,,lexome_tkic-nd,false,Karimojong aki-rot.,
+bor-0001401,form-00007818,,lexome_tkic-nd,false,Karimojong erukotos.,
+bor-0001402,form-00007845,,lexome_tkic-nd,false,Karimojong aki-si.,
+bor-0001403,form-00007870,,lexome_tkic-nd,false,,
+bor-0001404,form-00007871,,lexome_tkic-nd,false,,
+bor-0001405,form-00007873,,lexome_tkic-nd,false,,
+bor-0001406,form-00007879,,lexome_tkic-nd,false,,
+bor-0001407,form-00007898,,lexome_tkic-nd,false,Karimojong etobolait.,
+bor-0001408,form-00007899,,lexome_tkic-nd,false,,
+bor-0001409,form-00007900,,lexome_tkic-nd,false,,
+bor-0001410,form-00007901,,lexome_tkic-nd,false,,
+bor-0001411,form-00007905,,lexome_tkic-nd,false,,
+bor-0001412,form-00007906,,lexome_tkic-nd,false,,
+bor-0001413,form-00007911,,lexome_tstk-nd,false,,
+bor-0001414,form-00007913,,lexome_tkic-nd,false,Cf. Karimojong to-munakin.,
+bor-0001415,form-00007920,,lexome_tkic-nd,false,Karimojong a-rwaar.,
+bor-0001416,form-00007921,,lexome_tkic-nd,false,,
+bor-0001417,form-00007922,,lexome_tkic-nd,false,,
+bor-0001418,form-00007923,,lexome_tkic-nd,false,,
+bor-0001419,form-00007924,,lexome_tkic-nd,false,Karimojong aki-sub.,
+bor-0001420,form-00007925,,lexome_tkic-nd,false,,
+bor-0001421,form-00007929,,lexome_tkic-nd,false,,
+bor-0001422,form-00007937,,lexome_tkic-nd,false,,
+bor-0001423,form-00007954,,lexome_tkic-nd,false,,
+bor-0001424,form-00005455,,lexome_tstk-nd,false,,
+bor-0001425,form-00005459,,lexome_tstk-nd,false,,
+bor-0001426,form-00005460,,lexome_tstk-nd,false,,
+bor-0001427,form-00005462,,lexome_tstk-nd,false,,
+bor-0001428,form-00005467,,lexome_tstk-nd,false,,
+bor-0001429,form-00005468,,lexome_tstk-nd,false,,
+bor-0001430,form-00005469,,lexome_tstk-nd,false,,
+bor-0001431,form-00005487,,lexome_tstk-nd,false,,
+bor-0001432,form-00005488,,lexome_tstk-nd,false,,
+bor-0001433,form-00005489,,lexome_tstk-nd,false,,
+bor-0001434,form-00005490,,lexome_tstk-nd,false,,
+bor-0001435,form-00005491,,lexome_tstk-nd,false,,
+bor-0001436,form-00005492,,lexome_tstk-nd,false,,
+bor-0001437,form-00005495,,lexome_tstk-nd,false,,
+bor-0001438,form-00005496,,lexome_tstk-nd,false,,
+bor-0001439,form-00005497,,lexome_tstk-nd,false,,
+bor-0001440,form-00005500,,lexome_tstk-nd,false,,
+bor-0001441,form-00005501,,lexome_tstk-nd,false,,
+bor-0001442,form-00005505,,lexome_tstk-nd,false,,
+bor-0001443,form-00005506,,lexome_tstk-nd,false,,
+bor-0001444,form-00005507,,lexome_tstk-nd,false,,
+bor-0001445,form-00005509,,lexome_tstk-nd,false,,
+bor-0001446,form-00005510,,lexome_tstk-nd,false,,
+bor-0001447,form-00005516,,lexome_tstk-nd,false,,
+bor-0001448,form-00005517,,lexome_pkot-ke,false,,
+bor-0001449,form-00005519,,lexome_tstk-nd,false,,
+bor-0001450,form-00005526,,lexome_tstk-nd,false,,
+bor-0001451,form-00005527,,lexome_tstk-nd,false,,
+bor-0001452,form-00005528,,lexome_tstk-nd,false,,
+bor-0001453,form-00005529,,lexome_tstk-nd,false,,
+bor-0001454,form-00005530,,lexome_tstk-nd,false,,
+bor-0001455,form-00005534,,lexome_pkot-ke,false,,
+bor-0001456,form-00005535,,lexome_tstk-nd,false,,
+bor-0001457,form-00005536,,lexome_pkot-ke,false,,
+bor-0001458,form-00005542,,lexome_tstk-nd,false,,
+bor-0001459,form-00005544,,lexome_pkot-ke,false,,
+bor-0001460,form-00005545,,lexome_pkot-ke,false,,
+bor-0001461,form-00005546,,lexome_tstk-nd,false,,
+bor-0001462,form-00005550,,lexome_tstk-nd,false,,
+bor-0001463,form-00005551,,lexome_tstk-nd,false,,
+bor-0001464,form-00005552,,lexome_tstk-nd,false,,
+bor-0001465,form-00005555,,lexome_tstk-nd,false,,
+bor-0001466,form-00005666,,lexome_pkot-ke,false,,
+bor-0001467,form-00005667,,lexome_pkot-ke,false,,
+bor-0001468,form-00005668,,lexome_pkot-ke,false,,
+bor-0001469,form-00005674,,lexome_pkot-ke,false,,
+bor-0001470,form-00005684,,lexome_pkot-ke,false,,
+bor-0001471,form-00005697,,lexome_swah-tz,true,Resembles Swahili ɟana but inconclusive.,
+bor-0001472,form-00005698,,lexome_swah-tz,true,Resembles Swahili ɟana but inconclusive.,
+bor-0001473,form-00005784,,lexome_tstk-nd,false,,
+bor-0001474,form-00005805,,lexome_tstk-nd,false,,
+bor-0001475,form-00005808,,lexome_tstk-nd,false,,
+bor-0001476,form-00005809,,lexome_tstk-nd,false,,
+bor-0001477,form-00005810,,lexome_tstk-nd,false,,
+bor-0001478,form-00005814,,lexome_tstk-nd,false,,
+bor-0001479,form-00005818,,lexome_tstk-nd,false,,
+bor-0001480,form-00005820,,lexome_tstk-nd,false,,
+bor-0001481,form-00005821,,lexome_tstk-nd,false,,
+bor-0001482,form-00005822,,lexome_tstk-nd,false,,
+bor-0001483,form-00005823,,lexome_tstk-nd,false,,
+bor-0001484,form-00005827,,lexome_tstk-nd,false,,
+bor-0001485,form-00005829,,lexome_tstk-nd,false,,
+bor-0001486,form-00005830,,lexome_tstk-nd,false,,
+bor-0001487,form-00005833,,lexome_tstk-nd,false,,
+bor-0001488,form-00005837,,lexome_tstk-nd,false,,
+bor-0001489,form-00005842,,lexome_tstk-nd,false,,
+bor-0001490,form-00005848,,lexome_tstk-nd,false,,
+bor-0001491,form-00005849,,lexome_tstk-nd,false,,
+bor-0001492,form-00005855,,lexome_tstk-nd,false,,
+bor-0001493,form-00005878,,lexome_tstk-nd,false,,
+bor-0001494,form-00005880,,lexome_tstk-nd,false,,
+bor-0001495,form-00005881,,lexome_tstk-nd,false,,
+bor-0001496,form-00005882,,lexome_tstk-nd,false,,
+bor-0001497,form-00005883,,lexome_tstk-nd,false,,
+bor-0001498,form-00005884,,lexome_tstk-nd,false,,
+bor-0001499,form-00005892,,lexome_tstk-nd,false,,
+bor-0001500,form-00005897,,lexome_tstk-nd,false,,
+bor-0001501,form-00005899,,lexome_tstk-nd,false,,
+bor-0001502,form-00005900,,lexome_tstk-nd,false,,
+bor-0001503,form-00005906,,lexome_tstk-nd,false,,
+bor-0001504,form-00005956,,lexome_swah-tz,false,Resembles Swahili ɟana but inconclusive.,
+bor-0001505,form-00006084,,lexome_snil-nd,false,,
+bor-0001506,form-00006085,,lexome_snil-nd,false,,
+bor-0001507,form-00006103,,lexome_snil-nd,false,,
+bor-0001508,form-00006104,,lexome_snil-nd,false,,
+bor-0001509,form-00006107,,lexome_snil-nd,false,,
+bor-0001510,form-00006108,,lexome_snil-nd,false,,
+bor-0001511,form-00006174,,lexome_tkic-nd,false,,
+bor-0001512,form-00006175,,lexome_tkic-nd,false,,
+bor-0001513,form-00006244,,lexome_tkic-nd,false,,
+bor-0001514,form-00006247,,lexome_tkic-nd,false,,
+bor-0001515,form-00006248,,lexome_tkic-nd,false,,
+bor-0001516,form-00006253,,lexome_tkic-nd,false,,
+bor-0001517,form-00006263,,lexome_tkic-nd,false,,
+bor-0001518,form-00006264,,lexome_tkic-nd,false,,
+bor-0001519,form-00006265,,lexome_tkic-nd,false,,
+bor-0001520,form-00006266,,lexome_tkic-nd,false,,
+bor-0001521,form-00006267,,lexome_tkic-nd,false,,
+bor-0001522,form-00006270,,lexome_tkic-nd,false,,
+bor-0001523,form-00006271,,lexome_tkic-nd,false,,
+bor-0001524,form-00006273,,lexome_tkic-nd,false,,
+bor-0001525,form-00006290,,lexome_tkic-nd,false,,
+bor-0001526,form-00006293,,lexome_tkic-nd,false,,
+bor-0001527,form-00006308,,lexome_tkic-nd,false,,
+bor-0001528,form-00006311,,lexome_tkic-nd,false,,
+bor-0001529,form-00006403,,lexome_tkic-nd,false,,
+bor-0001530,form-00006404,,lexome_tkic-nd,false,,
+bor-0001531,form-00006428,,lexome_tkic-nd,false,,
+bor-0001532,form-00006429,,lexome_tkic-nd,false,,
+bor-0001533,form-00006445,,lexome_tkic-nd,false,,
+bor-0001534,form-00006446,,lexome_enil-nd,false,,
+bor-0001535,form-00006447,,lexome_enil-nd,false,,
+bor-0001536,form-00006448,,lexome_enil-nd,false,,
+bor-0001537,form-00006449,,lexome_enil-nd,false,,
+bor-0001538,form-00006452,,lexome_tkic-nd,false,,
+bor-0001539,form-00006453,,lexome_tkic-nd,false,,
+bor-0001540,form-00006491,,lexome_tkic-nd,false,,
+bor-0001541,form-00006524,,lexome_pkot-ke,false,,
+bor-0001542,form-00006542,,lexome_enil-nd,false,,
+bor-0001543,form-00006543,,lexome_enil-nd,false,,
+bor-0001544,form-00006547,,lexome_enil-nd,false,,
+bor-0001545,form-00006548,,lexome_enil-nd,false,,
+bor-0001546,form-00006549,,lexome_enil-nd,false,,
+bor-0001547,form-00006550,,lexome_enil-nd,false,,
+bor-0001548,form-00006551,,lexome_enil-nd,false,,
+bor-0001549,form-00006553,,lexome_enil-nd,false,,
+bor-0001550,form-00006556,,lexome_enil-nd,false,,
+bor-0001551,form-00006557,,lexome_enil-nd,false,,
+bor-0001552,form-00006560,,lexome_enil-nd,false,,
+bor-0001553,form-00006561,,lexome_enil-nd,false,,
+bor-0001554,form-00006562,,lexome_enil-nd,false,,
+bor-0001555,form-00006563,,lexome_enil-nd,false,,
+bor-0001556,form-00006565,,lexome_enil-nd,false,,
+bor-0001557,form-00006566,,lexome_enil-nd,false,,
+bor-0001558,form-00006568,,lexome_enil-nd,false,,
+bor-0001559,form-00006569,,lexome_enil-nd,false,,
+bor-0001560,form-00006570,,lexome_enil-nd,false,,
+bor-0001561,form-00006571,,lexome_enil-nd,false,,
+bor-0001562,form-00006573,,lexome_enil-nd,false,,
+bor-0001563,form-00006575,,lexome_enil-nd,false,,
+bor-0001564,form-00006576,,lexome_enil-nd,false,,
+bor-0001565,form-00006577,,lexome_enil-nd,false,,
+bor-0001566,form-00006580,,lexome_enil-nd,false,,
+bor-0001567,form-00006581,,lexome_enil-nd,false,,
+bor-0001568,form-00006582,,lexome_enil-nd,false,,
+bor-0001569,form-00006584,,lexome_enil-nd,false,,
+bor-0001570,form-00006586,,lexome_enil-nd,false,,
+bor-0001571,form-00006587,,lexome_enil-nd,false,,
+bor-0001572,form-00006588,,lexome_enil-nd,false,,
+bor-0001573,form-00006590,,lexome_enil-nd,false,,
+bor-0001574,form-00006591,,lexome_enil-nd,false,,
+bor-0001575,form-00006592,,lexome_enil-nd,false,,
+bor-0001576,form-00006593,,lexome_enil-nd,false,,
+bor-0001577,form-00006594,,lexome_enil-nd,false,,
+bor-0001578,form-00006595,,lexome_enil-nd,false,,
+bor-0001579,form-00006596,,lexome_enil-nd,false,,
+bor-0001580,form-00006624,,lexome_tkic-nd,false,,
+bor-0001581,form-00006652,,lexome_tkic-nd,false,,
+bor-0001582,form-00006690,,lexome_tkic-nd,false,,
+bor-0001583,form-00006700,,lexome_wnil-nd,false,,
+bor-0001584,form-00006750,,lexome_tkic-nd,false,,
+bor-0001585,form-00006850,,lexome_tkic-nd,false,,
+bor-0001586,form-00006851,,lexome_tkic-nd,false,,
+bor-0001587,form-00006936,,lexome_pkot-ke,false,,
+bor-0001588,form-00006961,,lexome_pkot-ke,false,,
+bor-0001589,form-00006982,,lexome_tkic-nd,false,,
+bor-0001590,form-00006984,,lexome_tkic-nd,false,,
+bor-0001591,form-00006988,,lexome_tkic-nd,false,,
+bor-0001592,form-00006997,,lexome_tkic-nd,false,,
+bor-0001593,form-00006999,,lexome_tkic-nd,false,,
+bor-0001594,form-00007004,,lexome_tkic-nd,false,,
+bor-0001595,form-00007006,,lexome_tkic-nd,false,,
+bor-0001596,form-00007007,,lexome_tkic-nd,false,,
+bor-0001597,form-00007008,,lexome_tkic-nd,false,,
+bor-0001598,form-00007018,,lexome_tkic-nd,false,,

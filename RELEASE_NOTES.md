@@ -50,6 +50,7 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 - A form links to one meaning (CLDF's `Parameter_ID` takes a single value). The senses of one root are grouped by `Root_ID`, and very specific meanings connect to general ones through `Broader_ID`.
 - Because cognate judgments cover a root's whole range of meaning, a set may contain several senses per language. Filter by meaning if a tool expects one form per language per set.
 - No donor forms are linked in `borrowings.csv` yet (`Source_Form_ID` is empty until donor-language data is imported).
+- In `borrowings.csv`, `Source` cites the work that identifies the borrowing. For Soo and Nyang'i it is left blank in this version: most of these judgments are the maintainer's, and attribution will be added in a later version.
 - The `MeaningRelations` table and the nested comparative wordlist described in SCHEMA.md are not yet exported.
 
 ### Credit and licensing

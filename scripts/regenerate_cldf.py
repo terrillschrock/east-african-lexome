@@ -45,7 +45,8 @@ Export rules
   is in RELEASABLE ('granted', 'not_required') is exported. A blank status
   counts as not releasable. Withheld: forms whose Source is not releasable;
   cognates and borrowings whose own Source is not releasable or whose form
-  was withheld (a withheld donor form is only unlinked); cognate sets left
+  was withheld (a withheld donor form is only unlinked; a borrowing with a
+  blank Source, i.e. an unattributed judgment, is kept); cognate sets left
   with no members; sources.bib entries for non-releasable sources.
   IDs are still assigned to withheld rows, so numbering never collides.
 * Unicode: every value read from the master is normalized to NFC (e.g.
@@ -170,7 +171,10 @@ def release_filter(sheet, rows):
     elif sheet == "CognatesetTable":
         kept = [r for r in rows if r["ID"] in live_sets]
     elif sheet == "BorrowingTable":
-        kept = [r for r in rows if r["Target_Form_ID"] in released_forms and releasable(r.get("Source", ""))]
+        # A blank Source means the borrowing judgment is not attributed yet; the data
+        # itself is cleared through the target form. A cited Source must be cleared.
+        kept = [r for r in rows if r["Target_Form_ID"] in released_forms
+                and (not r.get("Source", "").strip() or releasable(r.get("Source", "")))]
         for r in kept:
             if r.get("Source_Form_ID") and r["Source_Form_ID"] not in released_forms:
                 r["Source_Form_ID"] = ""
