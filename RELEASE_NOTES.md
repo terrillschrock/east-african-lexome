@@ -10,10 +10,10 @@ The first version of EALex that contains lexical data. The dataset is published 
 |---|---|
 | Languages | 446 (Glottolog CLDF v5.4, with documented divergences) |
 | Language nodes | 337 Glottolog families and subfamilies |
-| Forms | 7,902, from 6,494 roots: Ik 5,448 (mainly Schrock 2017, *The Ik Language: Dictionary and Grammar Sketch*, Language Science Press; also Heine 1999); Soo 1,655 (Heine 1987, 1988; Heine & Carlin 2010); Nyang'i 799 (Beer 2014, 2017) |
+| Forms | 7,967, from 6,557 roots: Ik 5,448 (mainly Schrock 2017, *The Ik Language: Dictionary and Grammar Sketch*, Language Science Press; also Heine 1999); Soo 1,660 (Heine 1976, 1987, 1988; Heine & Carlin 2010); Nyang'i 859 (Beer 2014, 2017; Heine 1976) |
 | Meanings | 5,959, of which 4,818 are linked to at least one form |
-| Cognates | 501 cognate sets, 1,328 root-level judgments (Ik 564, Soo 406, Nyang'i 358), exported as 1,793 form rows |
-| Borrowings | 1,557 loanwords (Ik 1,209, Nyang'i 201, Soo 147), each with a donor language or language group |
+| Cognates | 525 cognate sets, 1,432 root-level judgments (Ik 585, Soo 428, Nyang'i 419), exported as 1,923 form rows; 428 judgments are credited to Heine (1976) |
+| Borrowings | 1,598 loanwords (Ik 1,216, Nyang'i 207, Soo 175), each with a donor language or language group |
 | Sources | 21 cleared for publication |
 | Orthographies | 6 |
 | Morphological labels | 45 labels, 55 language-specific uses |
@@ -24,6 +24,7 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 
 - Language inventory reconciled and expanded from 420 to 446 languages
 - Ik, Soo and Nyang'i forms imported; new meanings added for Soo and Nyang'i
+- Heine (1976), *The Kuliak Languages of Eastern Africa*, added as a source: 65 forms (Nyang'i 60, Soo 5), 24 new cognate sets, and Heine's own cognate identifications credited to him in `cognates.csv` (`Source` = `Heine1976`)
 - `Root_ID` groups the forms of each root; cognate judgments are made on roots and exported once per form of the root
 - New `languagenodes.csv` (Glottolog family and subfamily nodes), used for loan donors known only to a group
 - New `morphlabels.csv`: every label used in `Morphological_Analysis`, with its meaning, per language
@@ -35,7 +36,7 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 - New forms columns: `Morphological_Analysis`, `Root_ID`, `Root`, `Segments`, `Plural_Form`, `Source_Plural`, `Singular_Form`, `Source_Singular`, `Part_Of_Speech`, `Source_POS`, `POS_Subcategory`, `Source_Gloss`, `Dialect`
 - Removed forms columns: `LoanSource_Language`, `LoanSource_Form_ID`, `Cognate_ID`, `Cognate_Set_ID`, `Collector`, `Collection_Date`, `Elicitation_Context`, `Data_Source_Type` (now `Data_Stream` per source)
 - New `borrowings.csv` (CLDF BorrowingTable)
-- Cognate model: **etymon-based cognates**. Sets include borrowed reflexes as well as inherited ones, and a `Transmission` column records which is which (`inherited` 494, `borrowed` 209, `unknown` 625). `borrowed` marks known loans, chiefly from Teso-Turkana, Turkanic and other Eastern Nilotic sources, whether they entered the language itself or an ancestor. Filter to `inherited` for an inheritance-only view (see SCHEMA.md). There are no proto-form columns
+- Cognate model: **etymon-based cognates**. Sets include borrowed reflexes as well as inherited ones, and a `Transmission` column records which is which (`inherited` 521, `borrowed` 212, `unknown` 699). `borrowed` marks known loans, chiefly from Teso-Turkana, Turkanic and other Eastern Nilotic sources, whether they entered the language itself or an ancestor. Filter to `inherited` for an inheritance-only view (see SCHEMA.md). There are no proto-form columns
 - New parameters columns: `Broader_ID` (general/specific hierarchy), `Source_Language`; `Semantic_Field` now `ID Label` pairs separated by `; `, and every meaning has at least one
 - New SourceTable fields for tone, ATR/phonation and vowel-length marking
 - Sources and orthographies trimmed (from 475 and 20 to 21 and 6); orthography IDs now lowercase (`ortho-ikkk-lingo`)
