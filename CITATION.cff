@@ -7,6 +7,13 @@ authors:
     given-names: Terrill
     orcid: "https://orcid.org/0009-0004-9035-6461"
 repository-code: "https://github.com/terrillschrock/east-african-lexome"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25631929
+    description: "Concept DOI: all versions of EALex (resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.25631930
+    description: "Version 0.2.0"
 url: "https://github.com/terrillschrock/east-african-lexome"
 abstract: >-
   EALex is a comprehensive, machine-readable comparative lexical database

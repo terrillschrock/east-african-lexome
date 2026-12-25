@@ -55,4 +55,4 @@ Forms are given in IPA, with source spellings kept in `Source_Form`, `Source_Plu
 
 ### Credit and licensing
 
-Data: CC BY 4.0. Ik data: Terrill Schrock. See `CITATION.cff` for how to cite. DOI: *to be added after the Zenodo release.*
+Data: CC BY 4.0. Ik data: Terrill Schrock. See `CITATION.cff` for how to cite. DOI: [10.5281/zenodo.25631930](https://doi.org/10.5281/zenodo.25631930) (all versions: [10.5281/zenodo.25631929](https://doi.org/10.5281/zenodo.25631929)).

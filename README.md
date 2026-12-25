@@ -1,5 +1,7 @@
 # East African Lexome (EALex)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631929.svg)](https://doi.org/10.5281/zenodo.25631929)
+
 A comprehensive, machine-readable lexical database for the languages of Eastern Africa, built as research infrastructure for Africanist etymology and historical linguistics in an age of big — or at least bigger — data and computational methods.
 
 EALex aims to bring "lexomics" to a region whose linguistic richness has long been studied through patchwork sources rather than as an integrated whole. The project is structured as a lexical "genome" or **lexome**: a registry of the lexical roots and stems from which each language's lexicon is generated, rather than a catalog of every form each language has ever produced. The goal is to document the etymological substrate of East African languages, organized for both cross-linguistic comparison and language-specific lexicography.
@@ -97,9 +99,9 @@ For data corrections, new language proposals, source additions, and general ques
 
 ## Citation
 
-> Schrock, Terrill (2026). *East African Lexome (EALex): A Comparative Lexical Database for East African Languages.* Version 0.2.0. https://github.com/terrillschrock/east-african-lexome
+> Schrock, Terrill (2026). *East African Lexome (EALex): A Comparative Lexical Database for East African Languages.* Version 0.2.0. Zenodo. https://doi.org/10.5281/zenodo.25631930
 
-Once a version has a DOI, cite that version's DOI (listed in its release notes).
+This DOI identifies version 0.2.0 exactly; cite it when you need a fixed reference to the data you used. To refer to EALex in general, use the all-versions DOI, which always resolves to the latest version: https://doi.org/10.5281/zenodo.25631929.
 
 ## License
 
