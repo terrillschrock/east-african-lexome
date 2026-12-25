@@ -1,6 +1,6 @@
 # Release notes
 
-## v0.2.0 (draft, December 2026): Kuliak (Ik, Soo, Nyang'i)
+## v0.2.0: Kuliak (Ik, Soo, Nyang'i)
 
 The first version of EALex that contains lexical data. The dataset is published in CLDF; see [README.md](README.md), [SCHEMA.md](SCHEMA.md) and [FIELDS.md](FIELDS.md).
 
