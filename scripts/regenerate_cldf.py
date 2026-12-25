@@ -1,6 +1,6 @@
 """
-EALex CLDF Regeneration Script (v4, December 2026)
-===================================================
+EALex CLDF Regeneration Script (v4.1, December 2026)
+=====================================================
 Reads the master spreadsheet and writes CLDF-format files to the cldf/ folder.
 
 USAGE
@@ -37,6 +37,8 @@ Export rules
   Root_ID, ordered by Form_ID. The exported ID is the judgment's ID plus a
   running number (cog-0000001-1, cog-0000001-2, ...); Root_ID and
   Judgment_ID are exported too.
+* Whole numbers stored as floats in the master (e.g. Pages 80.0) are written
+  without the trailing .0 in every output, sources.bib included.
 * Cached formula values are exported (open and save the master in Excel or
   LibreOffice first, or download it from Google Sheets as .xlsx).
 * Release filter: only data from sources whose SourceTable Permission_Status
@@ -227,6 +229,9 @@ for sheet, fname, exclude, rename in TABLES:
     if sheet == "LanguageTable" and "Macroarea" not in cols:
         cols.insert(cols.index("Family"), "Macroarea")
         for r in rows: r["Macroarea"] = "Africa"
+    if sheet == "OrthoRegistry":  # Name is required by Wordlist-metadata.json
+        unnamed = [r.get("Ortho_ID", "?") for r in rows if not r.get("Name")]
+        if unnamed: print(f"  [WARNING: {len(unnamed)} orthography row(s) have no Name and will fail CLDF validation: {', '.join(unnamed)}]")
     check_private(fname, cols, rows)
     with open(os.path.join(staging, fname), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -297,7 +302,7 @@ bib = []
 for r in sources:
     if not r.get("ID") or r["ID"] not in cleared: continue
     if r.get("Author"): r["Author"] = re.sub(r"\s*;\s*", " and ", r["Author"])  # BibTeX name separator
-    fields = [f"  {b} = {{{esc(r[a])}}}" for a, b in [
+    fields = [f"  {b} = {{{esc(clean(r[a]))}}}" for a, b in [
         ("Author","author"),("Year","year"),("Title","title"),("Publisher","publisher"),
         ("Place","address"),("Journal","journal"),("Volume","volume"),("Pages","pages"),("URL","url")] if r.get(a)]
     note = [f"{k}: {r[k]}" for k in ("Language_Covered","Region_Covered","Source_Type","Data_Stream","License","Comment") if r.get(k)]
@@ -365,7 +370,7 @@ for fname in outputs:
 # sources.bib as a table: the same fields the .bib holds, cleared sources only
 SRC_COLS = ["ID", "Author", "Year", "Title", "Publisher", "Place", "Journal", "Volume", "Pages", "URL",
             "Language_Covered", "Region_Covered", "Source_Type", "License"]
-src_rows = [[r.get(c, "") for c in SRC_COLS] for r in sources if r.get("ID") in cleared]
+src_rows = [[clean(r.get(c, "")) for c in SRC_COLS] for r in sources if r.get("ID") in cleared]
 check_private("sources tab", SRC_COLS, src_rows)
 add_tab("sources", SRC_COLS, src_rows)
 

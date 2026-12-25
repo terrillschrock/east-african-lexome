@@ -16,7 +16,8 @@ What it does:
 - Skips retired meanings (MeaningTable rows with a blank Name).
 - Writes `True`/`False` cells as CLDF `true`/`false`.
 - Writes `morphlabels.csv` from `MorphLabelTable`, one row per language and label, joining the per-language block (`Language_ID`, `Label`, `Notes`) to the master label list (`Name`, `Description`). The `Count` columns are not exported.
-- Writes `sources.bib` from `SourceTable` (multiple authors separated by `;` become BibTeX `and`).
+- Writes `sources.bib` from `SourceTable` (multiple authors separated by `;` become BibTeX `and`). Whole numbers stored as floats (Pages `80.0`) are written as `80` here and in every CSV.
+- Warns about OrthoRegistry rows with no `Name`, which CLDF validation requires.
 - Gives any FormTable, CognateTable or BorrowingTable row with a blank ID the next free `form-NNNNNNNN`, `cog-NNNNNNN` or `bor-NNNNNNN`. Existing IDs are never changed. The master itself is not modified, so paste the printed IDs back into the master when you publish.
 - Reads cached formula values: download the master from Google Sheets as .xlsx (or open and save it in Excel/LibreOffice) first.
 

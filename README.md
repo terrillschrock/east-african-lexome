@@ -42,7 +42,7 @@ The `cldf/` folder contains:
 | `languagenodes.csv` | The Glottolog families and subfamilies above those languages, used for loan donors known only to a group |
 | `parameters.csv` | The meaning registry (called `MeaningTable` in the master spreadsheet; CLDF calls these parameters), with Concepticon IDs and semantic domains where applicable, and `Broader_ID` links from specific to more general meanings |
 | `forms.csv` | Attested lexical forms with their roots (grouped by `Root_ID`), morphological analysis, plurals, segmentations, and source provenance |
-| `cognates.csv` / `cognatesets.csv` | **Etymon-based cognates**: each set groups all reflexes of one etymon, *including borrowed ones*, and a `Transmission` column marks each as inherited, borrowed or unknown (see [SCHEMA.md](SCHEMA.md#etymon-based-cognates)). 501 Kuliak sets so far (1,328 root-level judgments), with segment slices and alignments |
+| `cognates.csv` / `cognatesets.csv` | **Etymon-based cognates**: each set groups all reflexes of one etymon, *including borrowed ones*, and a `Transmission` column marks each as inherited, borrowed or unknown (see [SCHEMA.md](SCHEMA.md#etymon-based-cognates)). 525 Kuliak sets so far (1,432 root-level judgments), with segment slices and alignments |
 | `borrowings.csv` | Loanwords, each linked to its donor language and, when attested, donor form |
 | `morphlabels.csv` | The labels used in morphological analyses, with their meanings, per language |
 | `partsofspeech.csv` | The 15 coarse part-of-speech codes, and how each source's own labels map onto them |
@@ -58,7 +58,7 @@ Semantic domain tagging uses the SIL Rapid Word Collection (RWC) hierarchy under
 
 ## Project status
 
-EALex is in the **early data phase**. The three Kuliak languages of Uganda are in as inaugural datasets: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,655 forms, from Bernd Heine's materials) and Nyang'i (799 forms, from Samuel Beer's materials), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
+EALex is in the **early data phase**. The three Kuliak languages of Uganda are in as inaugural datasets: Ik (5,448 forms, mainly from Schrock 2017), Soo (1,660 forms, from Bernd Heine's materials) and Nyang'i (859 forms, mainly from Samuel Beer's materials, with additions from Heine 1976), with Kuliak cognate sets and loanwords recorded. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for what the current version contains and what is not yet included.
 
 Active work:
 
